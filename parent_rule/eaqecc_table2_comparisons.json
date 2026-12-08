@@ -1,0 +1,110 @@
+[
+  {
+    "N": 30,
+    "k": 6,
+    "c": 24,
+    "d_obtained": 18,
+    "d_reference": 10,
+    "source": "mk",
+    "location": "Table 2, m=15, l=2, k=6"
+  },
+  {
+    "N": 32,
+    "k": 4,
+    "c": 28,
+    "d_obtained": 22,
+    "d_reference": 16,
+    "source": "bd",
+    "location": "Table A1"
+  },
+  {
+    "N": 33,
+    "k": 4,
+    "c": 29,
+    "d_obtained": 23,
+    "d_reference": 16,
+    "source": "bd",
+    "location": "Table A1"
+  },
+  {
+    "N": 34,
+    "k": 5,
+    "c": 29,
+    "d_obtained": 22,
+    "d_reference": 16,
+    "source": "bd",
+    "location": "Table A2"
+  },
+  {
+    "N": 35,
+    "k": 5,
+    "c": 30,
+    "d_obtained": 23,
+    "d_reference": 16,
+    "source": "bd",
+    "location": "Table A2"
+  },
+  {
+    "N": 36,
+    "k": 4,
+    "c": 32,
+    "d_obtained": 25,
+    "d_reference": 18,
+    "source": "bd",
+    "location": "Table A1"
+  },
+  {
+    "N": 36,
+    "k": 5,
+    "c": 31,
+    "d_obtained": 24,
+    "d_reference": 17,
+    "source": "bd",
+    "location": "Table A2"
+  },
+  {
+    "N": 36,
+    "k": 6,
+    "c": 30,
+    "d_obtained": 22,
+    "d_reference": 16,
+    "source": "bd",
+    "location": "Table A3"
+  },
+  {
+    "N": 38,
+    "k": 5,
+    "c": 33,
+    "d_obtained": 25,
+    "d_reference": 18,
+    "source": "bd",
+    "location": "Table A2"
+  },
+  {
+    "N": 39,
+    "k": 4,
+    "c": 35,
+    "d_obtained": 27,
+    "d_reference": 20,
+    "source": "bd",
+    "location": "Table A1"
+  },
+  {
+    "N": 39,
+    "k": 6,
+    "c": 33,
+    "d_obtained": 24,
+    "d_reference": 18,
+    "source": "bd",
+    "location": "Table A3"
+  },
+  {
+    "N": 40,
+    "k": 4,
+    "c": 36,
+    "d_obtained": 28,
+    "d_reference": 20,
+    "source": "bd",
+    "location": "Table A1"
+  }
+]

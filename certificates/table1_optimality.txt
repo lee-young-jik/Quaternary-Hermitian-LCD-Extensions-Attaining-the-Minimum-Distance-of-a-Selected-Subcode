@@ -1,0 +1,37 @@
+Optimality certificates for the dagger entries in Table 1
+
+All bounds are for quaternary linear codes. For a displayed distance d, the argument rules out distance d+1. A hypothetical code of still greater distance can first be punctured one coordinate at a time until its distance is d+1, then padded with zero coordinates to restore its original length.
+
+Write D=d+1. The one-step residual bound sends a code with minimum distance D to length N-D, dimension k-1, and distance at least ceil(D/4), by puncturing on a minimum-weight word. Puncturing by t coordinates lowers distance by at most t. Shortening by one coordinate preserves the distance lower bound and reduces dimension by at most one.
+
+Row  3  [31,5,20]    BDK, dimension-five minimum-length table, which excludes [31,5,21].
+Row  4  [32,4,22]    GH, dimension-four minimum-length result, which excludes [32,4,23].
+Row  5  [32,5,21]    Puncturing one coordinate would give [31,5,≥21], which exceeds the upper bound 20 from BDK.
+Row  7  [33,4,23]    Puncturing one coordinate would give [32,4,≥23], which exceeds the upper bound 22 from GH.
+Row 10  [36,4,25]    The residual would have parameters [10,3,≥7], excluded by GH.
+Row 11  [36,5,24]    The residual would have parameters [11,4,≥7]. Shortening by one coordinate and taking a dimension-three subcode if needed gives [10,3,≥7], excluded by GH.
+Row 13  [37,4,26]    The residual would have parameters [10,3,≥7], excluded by GH.
+Row 21  [40,4,28]    The residual would have parameters [11,3,≥8]. Puncturing one coordinate gives [10,3,≥7], excluded by GH.
+Row 24  [41,4,29]    The residual would have parameters [11,3,≥8]. Puncturing one coordinate gives [10,3,≥7], excluded by GH.
+Row 27  [42,4,30]    The residual would have parameters [11,3,≥8]. Puncturing one coordinate gives [10,3,≥7], excluded by GH.
+Row 34  [45,4,32]    The Griesmer bound requires length at least 46 at distance 33.
+Row 36  [46,4,33]    The Griesmer bound requires length at least 47 at distance 34.
+Row 48  [50,4,36]    The Griesmer bound requires length at least 51 at distance 37.
+Row 51  [51,4,36]    LMH excludes [51,4,37] directly.
+Row 54  [52,4,37]    Puncturing one coordinate would give [51,4,≥37], which exceeds the upper bound 36 from LMH.
+Row 57  [53,4,38]    Puncturing two coordinates would give [51,4,≥37], which exceeds the upper bound 36 from LMH.
+Row 60  [54,4,39]    Puncturing three coordinates would give [51,4,≥37], which exceeds the upper bound 36 from LMH.
+Row 64  [56,4,40]    HL excludes [56,4,41] directly.
+Row 67  [57,4,41]    Puncturing one coordinate would give [56,4,≥41], which exceeds the upper bound 40 from HL.
+Row 70  [58,4,42]    Puncturing two coordinates would give [56,4,≥41], which exceeds the upper bound 40 from HL.
+Row 73  [59,4,43]    Puncturing three coordinates would give [56,4,≥41], which exceeds the upper bound 40 from HL.
+Row 76  [60,4,44]    The Griesmer bound requires length at least 61 at distance 45.
+
+References and bound records
+
+BDK  I. Boukliev, R. Daskalov and S. Kapralov, Optimal quaternary linear codes of dimension five, IEEE Trans. Inf. Theory 42 (1996), 1228–1235. https://doi.org/10.1109/18.508846
+GH  P. P. Greenough and R. Hill, Optimal linear codes over GF(4), Discrete Mathematics 125 (1994), 187–199. https://www.sciencedirect.com/science/article/pii/0012365X94901600
+LMH  I. Landgev, T. Maruta and R. Hill, On the nonexistence of quaternary [51, 4, 37] codes, Finite Fields and Their Applications 2 (1996), 96–110. https://doi.org/10.1006/ffta.1996.0007
+HL  R. Hill and I. Landgev, On the nonexistence of some quaternary codes, Proc. IMA Conf. Finite Fields and their Applications (1994), as indexed by Brouwer and Grassl. https://www.codetables.de/BKLC/BKLC.php?q=4&n=56&k=4
+
+Brouwer entries reproduced by Grassl identify the direct bounds for [31,5], [32,4], [10,3], [51,4], and [56,4]. The bounds for [33,4], [37,4], and [42,4] also provide independent checks of the reduction routes above.

@@ -1,0 +1,464 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{longtable}[=v4.13]
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,caption,hyperref,array,needspace}
+\usepackage{textcomp,xcolor,fontspec}
+\hypersetup{hidelinks,pdftitle={Quaternary Hermitian LCD Extensions Attaining the Minimum Distance of a Selected Subcode}}
+\setcounter{MaxMatrixCols}{30}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{example}{Example}[section]
+\newcommand{\F}{\mathbb F_4}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Hull}{\operatorname{Hull}_{\mathrm H}}
+\newcommand{\PG}{\operatorname{PG}}
+\emergencystretch=3em
+\title{Quaternary Hermitian LCD Extensions Attaining the Minimum Distance of a Selected Subcode}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent The purpose of this work is to construct quaternary Hermitian LCD extensions that increase the minimum distance of a parent code while preserving the weights of a selected subcode. For a parent of dimension $k$, we consider subcodes of dimension $k-3$ that meet the Hermitian hull only in zero and have larger minimum distance than the parent. When such subcodes exist, we choose one, $B$, with the largest minimum distance. Preserving its weights makes $d(B)$ an upper bound on the minimum distance of the extension. We show that this bound is attainable and give an exact criterion for selecting a rank-three block that attains it and gives a Hermitian LCD code. The criterion determines the minimum number of columns under these conditions. Using blocks of ranks one and three, we obtain Hermitian LCD codes for 78 length--dimension pairs with minimum distances exceeding those of Ishizuka's length-30 codes extended by zeros to the same lengths. Of these, 22 are optimal among all quaternary linear codes of the same length and dimension. The resulting binary entanglement-assisted quantum codes have larger minimum distances than the published codes in 12 comparisons at the same length, logical dimension, and entanglement cost.
+\end{abstract}
+\noindent\textbf{Keywords.} Hermitian LCD codes, quaternary linear codes, minimum distance, entanglement-assisted quantum codes.
+
+\section{Introduction}
+Massey introduced linear codes with complementary duals (LCD codes) in 1992 and used the decomposition of the ambient space into a code and its dual to simplify nearest-codeword decoding~\cite{massey}. Over the quaternary field, a code is Hermitian LCD when its intersection with its Hermitian dual, called its Hermitian hull, contains only zero. A central construction problem is to obtain such codes with large minimum distance for a given length and dimension. An explicit construction gives a lower bound on the largest attainable distance. If its distance reaches an upper bound for all quaternary linear codes of those parameters, the construction also proves optimality. Ishizuka gave a method for constructing quaternary Hermitian LCD codes from a given Hermitian LCD code of the same length and dimension~\cite{ish}. These distances also have a quantum application. Through the Hermitian construction, a quaternary Hermitian LCD code yields a binary entanglement-assisted quantum code with the same minimum distance~\cite[Corollary~3.4]{gjg}.
+
+A natural way to construct a longer code is to append columns to a parent generator matrix. Each word keeps its original coordinates and gains one unit of weight for each new nonzero coordinate. Grassl developed computational methods for choosing columns that increase minimum distance~\cite{grassl}. Kohnert studied extensions in which every minimum-weight parent word receives a prescribed number or more of new nonzero coordinates~\cite{kohnert}. The choice of columns also determines the inner products in the extended code. Kim, Kim, and Lee used column extensions to construct shortest self-orthogonal embeddings of binary codes of dimensions three and four~\cite{kim-embedding}. For Hermitian LCD embeddings, An et al. proved that a parent with hull dimension $h$ requires exactly $h$ new columns for a shortest embedding~\cite[Theorem~3.1]{an}. To control the distance of an embedding, one must also account for the words whose weights stay fixed. If the new coordinates vanish on a nonzero subcode $B$, a word of weight $d(B)$ keeps that weight, so the extended minimum distance is at most $d(B)$. Moreover, a nonzero hull word in $B$ would remain orthogonal to the whole extended code. These two observations explain why the choice of $B$ matters.
+
+In this paper, we select a subcode from the parent and construct a Hermitian LCD extension whose minimum distance attains this upper bound. For a parent of dimension $k>3$, an appended block of rank three leaves the weights fixed on a subcode of dimension $k-3$. Among subcodes of this dimension that meet the hull only in zero and have larger minimum distance than the parent, we choose one with the largest minimum distance. Whenever such a subcode $B$ exists, we prove that its distance $d(B)$ is attainable. Words in the same coset of $B$ receive the same new coordinates, so the lightest word in each coset determines the weight that the coset must gain. This gives an exact test for the appended columns and determines their minimum number under the stated conditions. After the preliminaries in Section~\ref{sec:preliminaries}, Section~\ref{sec:method} gives the block construction in~\eqref{eq:output-block} and proves the distance criterion. Section~\ref{sec:results} applies the criterion at ranks one and three. For 78 length--dimension pairs, the resulting distances exceed those obtained by extending Ishizuka's length-30 codes with zero coordinates. Of these, 22 attain the upper bound for all quaternary linear codes of the same length and dimension (Table~\ref{tab:classical}). The associated quantum codes have larger minimum distance in 12 comparisons with published codes at the same length, logical dimension, and entanglement cost (Table~\ref{tab:q}).
+
+\section{Preliminaries}\label{sec:preliminaries}
+Let $C$ be a $k$-dimensional linear code of length $n$ over $\F=\{0,1,\omega,\omega^2\}$, where $\omega^2=\omega+1$. The rows of a generator matrix $G=G(C)$ form a basis of $C$, and each codeword is $uG$ for a unique $u\in\F^k$. For a subcode $B\le C$, we write $G(B)$ for its generator matrix. The Hamming weight $\wt(x)$ counts the nonzero coordinates of $x$. For a nonzero linear code, its minimum distance is
+\[
+ d(C)=\min_{0\ne x\in C}\wt(x).
+\]
+We write $[n,k,d]_4$ for the parameters of $C$ when $d(C)=d$. A distance-optimal code attains the largest minimum distance among all quaternary linear codes of the same length and dimension.
+
+For $a\in\F$, let $\bar a=a^2$. The Hermitian inner product of row vectors $x,y\in\F^n$ is $\langle x,y\rangle_{\mathrm H}=\sum_{i=1}^n x_i\bar y_i$. The Hermitian dual and hull of $C$ are given by
+\[
+ C^{\perp_{\mathrm H}}=\{x\in\F^n:\langle x,c\rangle_{\mathrm H}=0\text{ for all }c\in C\},
+ \qquad H=\Hull(C)=C\cap C^{\perp_{\mathrm H}}.
+\]
+
+\noindent\textbf{Hermitian LCD criterion.}
+Let $\Gamma=GG^\dagger$, where $G^\dagger=\bar G^{\mathsf T}$. A word $uG$ is in $H$ exactly when it is orthogonal to every generator row, that is, when $u\Gamma=0$. Hence $h=\dim H=k-\rk\Gamma$, giving the criterion
+\[
+ C\text{ is Hermitian LCD}
+ \quad\Longleftrightarrow\quad H=\{0\}
+ \quad\Longleftrightarrow\quad GG^\dagger\text{ is invertible}.
+\]
+We denote the parameters of a Hermitian LCD code by $[n,k,d]^H_4$.
+
+\section{Constructing the extension}\label{sec:method}
+Let $C$ have parameters $[n,k,d]_4$ with $k>3$. We start with the nonzero rows of a reduced row-echelon generator matrix $G$ and retain the parent coordinate order. Appending a $k\times s$ block $D$ sends $uG$ to $(uG,uD)$ and gives length $N=n+s$. A word keeps its weight precisely when $uD=0$. For a block of rank three, this kernel has dimension $k-3$, so the subcode receiving only zeros has dimension $k-3$. Suppose that among the subcodes of this dimension meeting $H$ only in zero there is one with minimum distance greater than $d$. Choose a subcode $B$ with the largest such distance and write $d_*=d(B)$. Since $H\cap B=\{0\}$, the rows of $G(H)$ and $G(B)$ together are independent and can be completed to a basis of $C$. The matrix $A$ contains the additional basis rows.
+
+The construction extends $C$ to a Hermitian LCD code whose minimum distance equals that of $B$. In the parent basis above, $D_H$ and $D_A$ are the blocks appended to $G(H)$ and $A$, respectively, and $O$ is the zero block appended to $G(B)$.
+\begin{equation}\label{eq:output-block}
+ \boxed{\underbrace{\left[\begin{array}{c}G(H)\\ A\\ \hline G(B)\end{array}\right]}_{G\,:\ [n,k,d]_4}
+ \quad\xrightarrow{\ \text{append }s\text{ columns}\ }\quad
+ \underbrace{\left[\begin{array}{c|c}G(H)&D_H\\ A&D_A\\ \hline G(B)&O\end{array}\right]}_{\widetilde{G}\,:\ [n+s,k,d(B)]^H_4}}.
+\end{equation}
+\begin{proof}
+Write $\widetilde{G}=[G\mid D]$ for the generator of the extended code $\widetilde{C}$. The original $k$ rows remain independent, so the new code has length $n+s$ and dimension $k$. Every word in $B$ receives only zeros. In particular, a word of weight $d(B)$ keeps that weight.
+
+For each parent word $uG$ outside $B$, the extended word has weight $\wt(uG)+\wt(uD)$. Thus the minimum distance equals $d(B)$ precisely when the new coordinates supply at least $d(B)-\wt(uG)$ units of weight to each such word.
+
+By Section~\ref{sec:preliminaries}, the extension is Hermitian LCD precisely when $\widetilde{G}\widetilde{G}^\dagger=GG^\dagger+DD^\dagger$ is invertible. Theorem~\ref{thm:paired} supplies a rank-three block satisfying both the weight and Gram conditions for every eligible parent.
+\end{proof}
+\subsection{Structure of the parent code}\label{sec:inputs}
+\begin{definition}[Eligible parent]
+For $k>3$, form the family of protected subcode candidates
+\[
+ \mathcal B=\{B\le C:\dim B=k-3,\ B\cap H=\{0\},\ d(B)>d(C)\}.
+\]
+The parent $C$ is eligible if $\mathcal B\ne\varnothing$.
+\end{definition}
+The other two conditions are necessary to improve the distance while protecting $B$. A word $b\in B\cap H$ extends to $(b,0)$ and remains orthogonal to every extended word, so an LCD extension requires $B\cap H=\{0\}$. Since every word in $B$ keeps its weight, the new minimum distance is at most $d(B)$ and can exceed $d(C)$ only if $d(B)>d(C)$. For an eligible parent $C$, the target distance and the subcodes attaining it are
+\[
+ d_*=\max_{B\in\mathcal B}d(B),\qquad
+ \mathcal B_*=\{B\in\mathcal B:d(B)=d_*\}.
+\]
+
+For a selected $B$, let $\mathcal K=\{u:uG\in B\}$ be its message space. To obtain the possible new columns, solve $uv=0$ for each basis row $u$ of $\mathcal K$. Use as the columns of $V$ the transposes of the reduced row-echelon basis of the solution space written as rows. There are three such columns because $B$ has codimension three. Thus $uV=0$ exactly when $uG\in B$. The same description works for a block of rank $r$.
+
+
+Choose a full-column-rank $V\in\F^{k\times r}$ with $1\le r\le k$. The protected subcode consists of parent words that receive only zero coordinates:
+\[
+C_0=\{uG:uV=0\}.
+\]
+Its dimension is $k-r$. Put $d_0=d(C_0)$, taking $d_0=+\infty$ for the zero code. A target $D=d+t$, $t\ge1$, requires
+\begin{equation}\label{eq:parent-test}
+ d_0\ge D,\qquad C_0\cap H=\{0\}.
+\end{equation}
+\begin{theorem}[Parent structure]\label{thm:parent}
+Let $\Gamma=GG^\dagger$ and let the rows of $U_h$ form a basis of its left kernel of dimension $h$. There is an invertible change-of-basis matrix $T$ such that
+\[
+ TG=\binom{B_0}{R},\qquad TV=\binom{O}{I_r}.
+\]
+The rows of $B_0$ generate precisely $C_0$. Moreover $C_0\cap H=\{0\}$ if and only if $\rk(U_hV)=h$. Any LCD extension in this space with distance at least $D$ satisfies~\eqref{eq:parent-test}.
+\end{theorem}\begin{proof}
+Protected words retain their weight. A protected hull word remains orthogonal to every extended generator row.
+
+Form an invertible matrix $T$ from a basis of $\ker(u\mapsto uV)$ followed by preimages of the standard basis vectors of $\F^r$. In any linear relation among these rows, multiplication by $V$ shows that the last $r$ coefficients vanish. The kernel basis is independent, so the remaining coefficients also vanish. Then $TG=\binom{B_0}{R}$, $TV=\binom{O}{I_r}$, and the rows of $B_0$ generate $C_0$. Multiplying by $T$ preserves the extended row space.
+Every hull message has the unique form $yU_h$. It is protected exactly when $yU_hV=0$, so the protected hull is trivial exactly when $U_hV$ has full row rank. A protected word keeps its weight in every extension. This also gives $d_0\ge D$.
+\end{proof}
+
+\subsection{Choosing the columns and bounding their number}\label{sec:columns}
+Fix a protected subcode. Two words in the same coset of this subcode receive the same new coordinates. To choose the columns, it is enough to track the lightest word in each coset.
+In the basis of Theorem~\ref{thm:parent}, the parent generator and its extension have the forms
+\[
+ TG=\begin{bmatrix}B_0\\ R\end{bmatrix},
+ \qquad T\widetilde{G}=\left[\begin{array}{c|c} B_0&O\\\hline R&F\end{array}\right].
+\]
+The rows of $B_0$ generate the protected subcode. The vertical rule marks the appended coordinates; the horizontal rule separates the protected rows from the rows extended by $F$.
+
+In the original basis the appended block is $VF$, since $T(VF)=(TV)F=\binom{O}{F}$. Choosing the columns of $F$ therefore determines the coordinates appended to each parent word.
+
+Group nonzero triples (or $r$-tuples) that differ by a nonzero scalar into one direction. Represent each direction by the vector whose first nonzero entry is 1. List the column representatives lexicographically as $Q_r=(q_1,\dots,q_{N_r})$, $N_r=(4^r-1)/3$. At rank three this gives just $(4^3-1)/3=21$ column directions to consider for each $B$. For each normalized row direction $x$, define the directional minimum parent weight by
+\begin{equation}\label{eq:delta}
+\delta_x=\min\{\wt(uG):uV\in\F^*x\}.
+\end{equation}
+Surjectivity of $u\mapsto uV$ supplies every direction. Scaling $u$ preserves parent weight, so restricting to $uV=x$ gives the same minimum. Both $d_0$ and the directional minima can be obtained structurally or by message enumeration.
+
+Let $a_j$ count copies of $Vq_j$. Set $s(a)=\sum_j a_j$, $w_x(a)=\sum_{j:xq_j\ne0}a_j$, and $M(a)=\sum_j(a_j\bmod2)q_jq_j^\dagger$. Let $\mathcal A(G,V)$ consist of nonnegative integer vectors whose selected directions span $\F^r$ and for which $\Gamma+VM(a)V^\dagger$ is invertible. All words in direction $x$ gain the same weight $w_x(a)$. Its lightest word therefore has weight $\delta_x+w_x(a)$ after extension. Taking the minimum over these directions and the protected words gives the exact distance
+\begin{equation}\label{eq:exact}
+ \Delta(a)=\min\{d_0,\ \min_x(\delta_x+w_x(a))\}.
+\end{equation}
+For a target $D\le d_0$, direction $x$ needs at least $b_x=\max(0,D-\delta_x)$ additional nonzero coordinates.
+\begin{proposition}[Column selection]
+Suppose $d_0\ge D$. Appending $a_j$ copies of $Vq_j$ gives a block spanning $\operatorname{im}V$ and an LCD code of distance at least $D$ if and only if
+\begin{equation}\label{eq:main}
+\begin{aligned}
+ \sum_{j:\,xq_j\ne0}a_j &\ge b_x &&\text{for every direction }x,\\
+ \det\!\left(\Gamma+VM(a)V^\dagger\right)&\ne0,\\
+ \operatorname{span}\{q_j:a_j>0\}&=\F^r .
+\end{aligned}
+\end{equation}
+\end{proposition}\begin{proof}
+In direction $x$, precisely the copies with $xq_j\ne0$ add weight. The lightest parent word in this direction therefore reaches $D$ exactly under the first inequality. Protected words already meet $D$. Each copy contributes $Vq_jq_j^\dagger V^\dagger$ to the Gram matrix, and equal contributions cancel in pairs. Since the parent has full row rank, the second condition is equivalent to a trivial hull. The injectivity of $V$ identifies the last condition with column rank $r$.
+\end{proof}
+
+Let $\mathcal A_D(G,V)$ be the set of all nonnegative integer solutions of~\eqref{eq:main}. A solution uses exactly $s$ columns when $\sum_j a_j=s$. The minimum number of appended columns is
+\begin{equation}\label{eq:length}
+ \ell_D(G,V)=\min_{a\in\mathcal A_D(G,V)}\sum_j a_j .
+\end{equation}
+\paragraph{Counting the required columns.}
+A column $Vq_j$ contributes one to exactly $4^{r-1}$ projective row directions. Each such direction has one representative with $xq_j=1$, an affine equation with $4^{r-1}$ solutions. Summing the deficits gives
+\[
+ s\ \ge\ \max\!\left\{r,\ D-d,       \left\lceil\frac{\sum_x b_x}{4^{r-1}}\right\rceil\right\}.
+\]
+Spanning requires $s\ge r$, and a minimum-weight parent word gains at most $s$.
+
+Break ties among minimum-length solutions by lexicographic order on $(a_{N_r},\ldots,a_1)$.
+
+\paragraph{From coefficients to appended columns.}
+For the parent-derived target $D=d_*$, write $V=[v_1\ v_2\ v_3]$. A candidate $q=(\alpha,\beta,\gamma)^{\mathsf T}$ specifies one new column $Vq=\alpha v_1+\beta v_2+\gamma v_3$. On a word $uG$ this column adds the symbol $(uV)q$. It contributes one unit of weight precisely when this symbol is nonzero. Select multiplicities by~\eqref{eq:main} and~\eqref{eq:length}, then list each selected $q_j$ in index order with its prescribed multiplicity. Writing this list as $F(a)$ gives
+\[
+ F(a)=[q_{j_1}\ \cdots\ q_{j_s}],\qquad
+ \widetilde{G}=\left[\,\underbrace{G}_{k\times n}\ \middle|\ 
+ \underbrace{Vq_{j_1}\ \cdots\ Vq_{j_s}}_{VF(a)\,\in\,\F^{k\times s}}\,\right].
+ \]
+
+For the rank-three construction, several subcodes can give the same target $d_*$. The following bound applies to all of them.
+\begin{theorem}[A lower bound on appended length from the parent]\label{thm:parent-length}
+Let $C$ satisfy Definition 3.1. For each $B\in\mathcal B_*$, let $V_B$ be its matrix from Section~\ref{sec:inputs} and write $\delta_x(B)$ for its directional minimum~\eqref{eq:delta}. Define
+\begin{equation}\label{eq:parent-length-bound}
+ T(B)=\sum_x \max\{0,d_*-\delta_x(B)\},
+ \qquad
+ \underline{s}(C)=
+ \max\left\{3,d_*-d,\left\lceil\frac{\min_{B\in\mathcal B_*}T(B)}{16}\right\rceil\right\}.
+\end{equation}
+Every rank-three Hermitian LCD extension attaining $d_*$ with protected subcode in $\mathcal B_*$ uses at least $\underline{s}(C)$ columns. If an appended block of this length satisfies~\eqref{eq:main} for any $B\in\mathcal B_*$, it has minimum possible length and yields an $[n+\underline{s}(C),k,d_*]^H_4$ code. In general the exact minimum is $s_*(C)=\min_{B\in\mathcal B_*}\ell_{d_*}(G,V_B)$.
+\end{theorem}
+\begin{proof}
+A rank-three block requires at least three columns, and a parent word of weight $d$ can gain at most one per column. For any fixed $B$, one column contributes one unit to $4^{3-1}=16$ directions. Thus $s$ columns supply at most $16s$ units toward the total deficit $T(B)$. Taking the minimum of $T(B)$ gives a lower bound valid for every candidate. For a block satisfying~\eqref{eq:main}, all nonzero weights are at least $d_*$ and the Gram matrix is nonsingular. A weight-$d_*$ word of $B$ keeps its weight, so the extended distance equals $d_*$. The paired construction in Theorem~\ref{thm:paired} guarantees feasibility for every $B$ and~\eqref{eq:length} gives the exact minimum within its space.
+\end{proof}
+
+\Needspace{17\baselineskip}
+\subsection{The extended code and its parameters}\label{sec:mainstatement}
+\begin{example}[A five-column extension]\label{sec:rankthree}
+For this $[35,5,23]_4$ parent, the largest eligible $d(B)$ is 27. The first row generates the hull and the last two generate $B$. In the basis of~\eqref{eq:output-block}, with $2=\omega$ and $3=\omega^2$, the extension is
+\[
+ \widetilde{G}=\left[\,
+ \underbrace{\begin{array}{@{}c@{}}\mathtt{11313\,11313\,12210\,13220\,32121\,33022\,21222}\\ \hline \mathtt{01322\,21011\,12320\,23120\,03310\,01111\,11131}\\ \mathtt{20121\,01230\,01100\,21001\,03121\,22111\,31211}\\ \hline \mathtt{02123\,21223\,00222\,23202\,31001\,32332\,02121}\\ \mathtt{30101\,31012\,33122\,30323\,21213\,01100\,03321}\end{array}}_{G\; (35\text{ parent columns})}
+ \;\middle|\;
+ \underbrace{\begin{array}{@{}c@{}}\mathtt{22222}\\ \hline \mathtt{00011}\\ \mathtt{12301}\\ \hline \mathtt{00000}\\ \mathtt{00000}\end{array}}_{D\; (5\text{ new columns})}
+ \,\right].
+\]
+The zero rows of $D$ preserve $B$. A minimum-weight parent word extends as follows:
+\[
+ \bigl(\underbrace{\mathtt{03010\,22323\,10022\,12120\,10000\,21323\,21100}}_{23}
+ \mid \underbrace{\mathtt{32031}}_{4}\bigr)
+ \qquad \text{weight }23+4=27 .
+\]
+Every direction reaches weight 27 or more, and $\rk(\widetilde{G}\widetilde{G}^\dagger)=5$. For this $B$, the directional minima are 23 in 11 directions, 24 in nine, and 25 in one. Their total deficit is
+\[
+ T(B)=11(27-23)+9(27-24)+1(27-25)=73.
+\]
+This is the smallest total among the 21 eligible subcodes attaining 27. Each column helps 16 directions, so the displayed block attains the lower bound:
+\[
+ [35,5,23]_4 \xrightarrow{\ s=\lceil 73/16\rceil=5\ } [40,5,27]^H_4 .
+\]
+\end{example}
+
+\subsubsection*{A construction for every eligible parent}
+The five-column example attains the lower bound. For an arbitrary eligible parent, the following block guarantees the target distance and gives an upper bound on the required length.
+\begin{theorem}[Attaining the distance of the selected subcode]\label{thm:paired}
+For an eligible parent and $B\in\mathcal B_*$, scan the three columns of $U_h V$ from left to right, retaining each column that increases the rank. Let $W$ consist of the corresponding columns of $V$. Put $m_*=\lceil(d_*-d)/2\rceil$ and form
+\[
+ A_*=[\,W\mid\underbrace{V\mid V\mid\cdots\mid V\mid V}_{m_*\text{ pairs}}\,],\qquad \widetilde{G}=[G\mid A_*].
+\]
+Then $\widetilde{G}$ generates an $[n+h+6m_*,k,d_*]^H_4$ code. The new coordinates of $uG$ are $uA_*$.
+\end{theorem}
+\begin{proof}
+Two copies of $V$ contribute $2VV^\dagger=0$ to the Gram matrix over $\F$. Thus $\widetilde{G}\widetilde{G}^\dagger=\Gamma+WW^\dagger$.
+
+
+The parent condition gives $\rk(U_h V)=h$, so $U_h W$ is invertible. If $(\Gamma+WW^\dagger)z=0$, multiplication by $U_h$ gives $W^\dagger z=0$ and hence $\Gamma z=0$. Thus $z^\dagger=yU_h$ for some $y$, and $yU_h W=0$ forces $z=0$. This also covers $h=0$ with $W$ empty. The parent rows remain independent. On $B$ every appended coordinate vanishes; off $B$ each pair contributes at least two to the weight. These words have weight at least $d+2m_*\ge d_*$, and a word in $B$ attains $d_*$.
+\end{proof}
+
+\subsubsection*{Exact parameters for arbitrary rank}
+The same directional weights determine the exact distance for each choice of columns at any rank $r$.
+\begin{theorem}[Extension by directional minimum weights]\label{thm:profile}
+Let $G$ generate an $[n,k,d]_4$ code and let $V$ have column rank $1\le r\le k$. For Hermitian LCD extensions whose appended columns are nonzero and span $\operatorname{im}V$, the attainable pairs of added length and exact distance form the set
+\[
+ \{(s(a),\Delta(a)):a\in\mathcal A(G,V)\}.
+\]
+For each admissible $a$, the generator $\widetilde{G}=[G\mid VF(a)]$ gives parameters $[n+s(a),k,\Delta(a)]^H_4$, with $\Delta(a)$ as in~\eqref{eq:exact}.
+If $\mathcal A_s=\{a\in\mathcal A(G,V):s(a)=s\}$ is nonempty, the best distance is $D^*(s)=\max_{a\in\mathcal A_s}\Delta(a)$.
+
+With unrestricted length an extension exists exactly when $C_0\cap H=\{0\}$. In that case the greatest attainable distance is $d_0$ for $r<k$, and the distance is unbounded for $r=k$. An extension of minimum distance at least $D=d+t$, $t\ge1$, exists exactly when~\eqref{eq:parent-test} holds. Its shortest added length is $\min\{s:\mathcal A_s\ne\varnothing,\ D^*(s)\ge D\}$. When~\eqref{eq:parent-test} holds, put $h=\dim H$ and $m=\lceil t/2\rceil$. Then
+\[
+ \max\!\left\{r,t,\left\lceil\frac{\sum_x b_x}{4^{r-1}}\right\rceil\right\}
+ \ \le\ \ell_D(G,V)\ \le\ h+2rm .
+\]
+\end{theorem}
+\begin{proof}
+\emph{Exact distance and fixed-length feasibility.}
+A message gives $(uG,(uV)F)$, nonzero exactly for $u\ne0$. Partition by $uV=0$ and by the projective direction of each nonzero $uV$. The first class has minimum $d_0$, with the stated empty-class convention. In direction $x$ the added weight is constant at $\wt(xF)$, and a message attaining $\delta_x$ gives the exact class minimum. Taking the least class minimum proves~\eqref{eq:exact} and the directional inequalities.
+
+Since $\widetilde{G}\widetilde{G}^\dagger=\Gamma+VM(a)V^\dagger$, the invertibility test in~\eqref{eq:main} is equivalent to the LCD condition. The appended block has rank $r$ precisely when the selected directions span $\F^r$.
+
+\smallskip\noindent
+\emph{Existence and a finite construction.}
+Every protected hull word persists in the hull after extension, proving necessity.
+
+Conversely, a trivial protected hull gives $\rk(U_h V)=h$ by Theorem~\ref{thm:parent}. Select the columns $W$ of $V$ corresponding to $h$ independent columns of $U_h V$. The kernel argument in the proof of Theorem~\ref{thm:paired} uses only invertibility of $U_h W$, so $\Gamma+WW^\dagger$ is nonsingular for every $r$.
+
+For every integer $m\ge1$ form
+\[
+ \widetilde{G}_m=[\,G\mid W\mid
+\underbrace{V\mid V\mid\cdots\mid V\mid V}_{m\text{ pairs}}\,].
+\]
+Each pair adds zero to the Gram matrix in characteristic two. All columns of $V$ occur, and the output weight is $\wt(uG)+\wt(uW)+2m\wt(uV)$. Protected words have weight at least $d_0$. Every other word gains at least $2m$. Thus
+\[
+ d(\widetilde{G}_m)\ge\min\{d_0,d+2m\},\qquad s(\widetilde{G}_m)=h+2rm,
+\]
+Here $s(\widetilde{G}_m)$ counts the new coordinates. For $r<k$ a protected word of weight $d_0$ persists, and $m\ge\max(1,\lceil(d_0-d)/2\rceil)$ attains this ceiling. For $r=k$ every nonzero message gains at least $2m$. At each length only finitely many multiplicity vectors occur, so the maximum is attained and the shortest-length formula follows.
+
+Combining~\eqref{eq:length} and the column count in Section~\ref{sec:columns} with the length of this construction gives both bounds on $\ell_D(G,V)$.
+\end{proof}
+
+
+\subsection{From a Hermitian LCD code to an EAQECC}\label{sec:checks}
+
+An EAQECC uses preshared entangled pairs to protect transmitted qubits. The notation $[[N,K,d';c]]_2$ specifies the transmitted length, logical qubits, distance and ebits. Set $N=n+s$ and $K=k$. 
+\begin{corollary}[Entanglement-assisted parameters]
+For the Hermitian LCD output of Theorem~\ref{thm:profile}, let $s=s(a)$ and $d'=\Delta(a)$. The Hermitian construction~\cite[Corollary 3.4]{gjg} gives
+\begin{equation}\label{eq:codes}
+ [n+s,k,d']_4^H\quad\Longrightarrow\quad [[n+s,k,d';n+s-k]]_2.
+\end{equation}
+\end{corollary}\begin{proof}
+Choose the rows of $H_\perp$ as a basis for the Hermitian dual. Triviality of the hull gives~\cite[Corollary 3.4]{gjg}
+\[
+ \widetilde{G} H_\perp^\dagger=0,\qquad
+ c=\rk(H_\perp H_\perp^\dagger)=N-K,\qquad
+ 2K-N+c=K.
+\]
+
+For every row $b$ of $H_\perp$, take $b$ and $\omega b$ to span the checks over $\mathbb F_2$. In the basis $x+\omega z$, map $0,1,\omega,\omega^2$ to $I,X,Z,Y$ modulo phase~\cite{wb}. Two checks anticommute when their binary symplectic product $[(x,z),(x',z')]=x\cdot z'+z\cdot x'$ is one. Choose such a pair $p,q$ and replace each remaining $v$ by $v+[v,q]p+[v,p]q$. Repetition gives $c$ independent pairs because the trace form on the dual is nondegenerate. Append $X$ and $Z$ on receiver qubit $i$ to the two checks of pair $i$. The resulting $2c$ checks commute. A transmitted-only error with zero syndrome belongs to $\widetilde{C}$ by trace orthogonality to $H_\perp$ and $\omega H_\perp$. Every nonidentity stabilizer product acts on a receiver qubit. Hence the quantum distance is the smallest nonzero weight in $\widetilde{C}$, namely $d'$.
+
+To see why the binary pairing used here is nondegenerate, let $v$ be a dual check orthogonal in the trace pairing to every dual check. For each basis row $b$ the two equations $\operatorname{Tr}(vb^\dagger)=\operatorname{Tr}(v(\omega b)^\dagger)=0$ force $vb^\dagger=0$ by nondegeneracy of the field trace pairing. Hence $v\in (\widetilde{C}^{\perp_{\mathrm H}})^{\perp_{\mathrm H}}=\widetilde{C}$. Its membership in both spaces forces $v=0$. Each of the $2c$ completed generators has its own independent binary receiver component. The joint code on $N+c$ qubits consequently encodes $N+c-2c=K$ logical qubits.
+\end{proof}
+For Example~\ref{sec:rankthree}, the construction specializes to
+\[
+ [35,5,23]_4\ \xrightarrow{\ 5\text{ columns}\ }\ [40,5,27]^H_4
+ \ \xrightarrow{\ c=40-5\ }\ [[40,5,27;35]]_2.
+\]
+\section{Certified Hermitian LCD codes and EAQECCs}\label{sec:results}
+
+\subsection{Distances of the Hermitian LCD extensions}
+We use the directional formula of Theorem~\ref{thm:profile} to compute the distance of each extension in Table~\ref{tab:classical}. The appended block has rank three in 65 rows and rank one in 13. Row 22 is the construction in Example~\ref{sec:rankthree}.
+
+\paragraph{Comparison with literature bounds.}
+For dimensions $k=4,5,6$, Ishizuka~\cite{ish} gives length-30 Hermitian LCD codes of respective distances $19,19,17$. Appending $N-30$ zero coordinates preserves both distance and the Hermitian Gram matrix. We use the resulting distance as the comparison value $L$ at length $N$. Thus $L$ measures performance against this particular published construction. The upper bound $U$ concerns unrestricted quaternary linear codes~\cite{kanda,bdk,bgv}. For $k=4$ we use the minimum-length formula in Theorem~1.1 of~\cite{kanda}. For $k=6$ we use the quaternary Griesmer bound.
+
+\begin{proposition}
+For the 78 length--dimension pairs in Table~\ref{tab:classical}, the displayed
+Hermitian LCD codes have $d'>L$. The 22 codes marked $\dagger$ attain $U$.
+\end{proposition}
+\begin{proof}
+For each reported generator pair, we factored the appended matrix as $D=VF$
+using a basis of its column space for $V$. We checked the exact distance from
+the directional formula against enumeration of nonzero messages and verified
+that the extended Gram matrix has rank $k$. Within the 341 saved generator
+pairs, we used the largest verified distance at each reported $(N,k)$.
+Comparing those distances with $L$ and $U$ gives the claim.
+\end{proof}
+
+\paragraph{Equal distances at successive lengths.}
+The table records a construction at each reported length and dimension.
+In 16 rows the same distance can also be attained by appending zeros to a
+shorter table code of the same dimension. For example, padding row 22 by one
+coordinate gives the parameters of row 25. Both rows provide witnesses for
+their respective comparisons with $L$, and padding already accounts for the
+distance attained at the longer length.
+
+\begingroup\small\setlength{\tabcolsep}{8pt}
+\begin{longtable}{rccc}
+\caption{Hermitian LCD extensions compared with the padded Ishizuka codes}\label{tab:classical}\\
+\toprule No. & Parent code & Hermitian LCD code obtained & Current ($L$--$U$)\\\midrule
+\endfirsthead
+\multicolumn{4}{l}{\textbf{Table~\ref{tab:classical} (continued)}}\\
+\toprule No. & Parent code & Hermitian LCD code obtained & Current ($L$--$U$)\\\midrule
+\endhead
+\bottomrule\endfoot
+1 & $[29,6,17]_4$ & $[30,6,18]_4^H$ & 17--20\cite{ish}\\
+2 & $[27,4,17]_4$ & $[31,4,21]_4^H$ & 19--22\cite{ish}\\
+3 & $[28,5,17]_4$ & $[31,5,20]_4^H\,{}^{\dagger}$ & 19--20\cite{ish}\\
+4 & $[27,4,17]_4$ & $[32,4,22]_4^H\,{}^{\dagger}$ & 19--22\cite{ish}\\
+5 & $[31,5,20]_4$ & $[32,5,21]_4^H\,{}^{\dagger}$ & 19--21\cite{ish}\\
+6 & $[31,6,18]_4$ & $[32,6,19]_4^H$ & 17--21\cite{ish}\\
+7 & $[32,4,22]_4$ & $[33,4,23]_4^H\,{}^{\dagger}$ & 19--23\cite{ish}\\
+8 & $[28,5,17]_4$ & $[34,5,22]_4^H$ & 19--23\cite{ish}\\
+9 & $[31,5,20]_4$ & $[35,5,23]_4^H$ & 19--24\cite{ish}\\
+10 & $[30,4,20]_4$ & $[36,4,25]_4^H\,{}^{\dagger}$ & 19--25\cite{ish}\\
+11 & $[35,5,23]_4$ & $[36,5,24]_4^H\,{}^{\dagger}$ & 19--24\cite{ish}\\
+12 & $[35,6,21]_4$ & $[36,6,22]_4^H$ & 17--24\cite{ish}\\
+13 & $[26,4,16]_4$ & $[37,4,26]_4^H\,{}^{\dagger}$ & 19--26\cite{ish}\\
+14 & $[33,5,22]_4$ & $[37,5,24]_4^H$ & 19--25\cite{ish}\\
+15 & $[32,6,19]_4$ & $[37,6,22]_4^H$ & 17--25\cite{ish}\\
+16 & $[32,5,21]_4$ & $[38,5,25]_4^H$ & 19--26\cite{ish}\\
+17 & $[37,6,22]_4$ & $[38,6,23]_4^H$ & 17--26\cite{ish}\\
+18 & $[33,4,23]_4$ & $[39,4,27]_4^H$ & 19--28\cite{ish}\\
+19 & $[35,5,23]_4$ & $[39,5,26]_4^H$ & 19--27\cite{ish}\\
+20 & $[36,6,22]_4$ & $[39,6,24]_4^H$ & 17--27\cite{ish}\\
+21 & $[32,4,22]_4$ & $[40,4,28]_4^H\,{}^{\dagger}$ & 19--28\cite{ish}\\
+22 & $[35,5,23]_4$ & $[40,5,27]_4^H$ & 19--28\cite{ish}\\
+23 & $[36,6,22]_4$ & $[40,6,24]_4^H$ & 17--28\cite{ish}\\
+24 & $[29,4,20]_4$ & $[41,4,29]_4^H\,{}^{\dagger}$ & 19--29\cite{ish}\\
+25 & $[35,5,23]_4$ & $[41,5,27]_4^H$ & 19--28\cite{ish}\\
+26 & $[38,6,23]_4$ & $[41,6,25]_4^H$ & 17--28\cite{ish}\\
+27 & $[41,4,29]_4$ & $[42,4,30]_4^H\,{}^{\dagger}$ & 19--30\cite{ish}\\
+28 & $[36,5,24]_4$ & $[42,5,28]_4^H$ & 19--29\cite{ish}\\
+29 & $[38,6,23]_4$ & $[42,6,26]_4^H$ & 17--29\cite{ish}\\
+30 & $[34,4,23]_4$ & $[43,4,30]_4^H$ & 19--31\cite{ish}\\
+31 & $[40,5,27]_4$ & $[43,5,29]_4^H$ & 19--30\cite{ish}\\
+32 & $[38,6,23]_4$ & $[43,6,26]_4^H$ & 17--30\cite{ish}\\
+33 & $[35,4,24]_4$ & $[44,4,31]_4^H$ & 19--32\cite{ish}\\
+34 & $[40,4,28]_4$ & $[45,4,32]_4^H\,{}^{\dagger}$ & 19--32\cite{ish}\\
+35 & $[39,5,26]_4$ & $[45,5,30]_4^H$ & 19--31\cite{ish}\\
+36 & $[41,4,29]_4$ & $[46,4,33]_4^H\,{}^{\dagger}$ & 19--33\cite{ish}\\
+37 & $[42,5,28]_4$ & $[46,5,31]_4^H$ & 19--32\cite{ish}\\
+38 & $[45,6,28]_4$ & $[46,6,29]_4^H$ & 17--32\cite{ish}\\
+39 & $[41,4,29]_4$ & $[47,4,33]_4^H$ & 19--34\cite{ish}\\
+40 & $[41,5,27]_4$ & $[47,5,31]_4^H$ & 19--32\cite{ish}\\
+41 & $[42,6,26]_4$ & $[47,6,29]_4^H$ & 17--32\cite{ish}\\
+42 & $[42,4,30]_4$ & $[48,4,34]_4^H$ & 19--35\cite{ish}\\
+43 & $[42,5,28]_4$ & $[48,5,32]_4^H$ & 19--33\cite{ish}\\
+44 & $[47,6,29]_4$ & $[48,6,30]_4^H$ & 17--33\cite{ish}\\
+45 & $[40,4,28]_4$ & $[49,4,35]_4^H$ & 19--36\cite{ish}\\
+46 & $[43,5,29]_4$ & $[49,5,33]_4^H$ & 19--34\cite{ish}\\
+47 & $[46,6,29]_4$ & $[49,6,31]_4^H$ & 17--34\cite{ish}\\
+48 & $[36,4,24]_4$ & $[50,4,36]_4^H\,{}^{\dagger}$ & 19--36\cite{ish}\\
+49 & $[42,5,28]_4$ & $[50,5,33]_4^H$ & 19--35\cite{ish}\\
+50 & $[46,6,29]_4$ & $[50,6,31]_4^H$ & 17--35\cite{ish}\\
+51 & $[42,4,30]_4$ & $[51,4,36]_4^H\,{}^{\dagger}$ & 19--36\cite{ish}\\
+52 & $[45,5,30]_4$ & $[51,5,34]_4^H$ & 19--36\cite{ish}\\
+53 & $[47,6,29]_4$ & $[51,6,32]_4^H$ & 17--36\cite{ish}\\
+54 & $[46,4,33]_4$ & $[52,4,37]_4^H\,{}^{\dagger}$ & 19--37\cite{ish}\\
+55 & $[44,5,29]_4$ & $[52,5,35]_4^H$ & 19--36\cite{ish}\\
+56 & $[49,6,31]_4$ & $[52,6,33]_4^H$ & 17--36\cite{ish}\\
+57 & $[41,4,29]_4$ & $[53,4,38]_4^H\,{}^{\dagger}$ & 19--38\cite{ish}\\
+58 & $[49,5,33]_4$ & $[53,5,36]_4^H$ & 19--37\cite{ish}\\
+59 & $[48,6,30]_4$ & $[53,6,33]_4^H$ & 17--37\cite{ish}\\
+60 & $[39,4,24]_4$ & $[54,4,39]_4^H\,{}^{\dagger}$ & 19--39\cite{ish}\\
+61 & $[53,5,36]_4$ & $[54,5,37]_4^H$ & 19--38\cite{ish}\\
+62 & $[42,4,30]_4$ & $[55,4,39]_4^H$ & 19--40\cite{ish}\\
+63 & $[52,6,33]_4$ & $[55,6,35]_4^H$ & 17--39\cite{ish}\\
+64 & $[44,4,31]_4$ & $[56,4,40]_4^H\,{}^{\dagger}$ & 19--40\cite{ish}\\
+65 & $[51,5,34]_4$ & $[56,5,38]_4^H$ & 19--40\cite{ish}\\
+66 & $[55,6,35]_4$ & $[56,6,36]_4^H$ & 17--40\cite{ish}\\
+67 & $[45,4,32]_4$ & $[57,4,41]_4^H\,{}^{\dagger}$ & 19--41\cite{ish}\\
+68 & $[53,5,36]_4$ & $[57,5,39]_4^H$ & 19--40\cite{ish}\\
+69 & $[52,6,33]_4$ & $[57,6,36]_4^H$ & 17--40\cite{ish}\\
+70 & $[46,4,33]_4$ & $[58,4,42]_4^H\,{}^{\dagger}$ & 19--42\cite{ish}\\
+71 & $[52,5,35]_4$ & $[58,5,39]_4^H$ & 19--41\cite{ish}\\
+72 & $[55,6,35]_4$ & $[58,6,37]_4^H$ & 17--41\cite{ish}\\
+73 & $[43,4,28]_4$ & $[59,4,43]_4^H\,{}^{\dagger}$ & 19--43\cite{ish}\\
+74 & $[55,5,37]_4$ & $[59,5,40]_4^H$ & 19--42\cite{ish}\\
+75 & $[55,6,35]_4$ & $[59,6,38]_4^H$ & 17--42\cite{ish}\\
+76 & $[44,4,28]_4$ & $[60,4,44]_4^H\,{}^{\dagger}$ & 19--44\cite{ish}\\
+77 & $[56,5,38]_4$ & $[60,5,41]_4^H$ & 19--43\cite{ish}\\
+78 & $[59,6,38]_4$ & $[60,6,39]_4^H$ & 17--43\cite{ish}\\
+\end{longtable}\endgroup
+\subsection{EAQECCs obtained and comparison with published codes}
+Each generator in Table~\ref{tab:classical} yields $[[N,k,d';N-k]]_2$. Table~\ref{tab:q} compares 12 outputs with explicit codes at equal length, logical dimension and entanglement cost in Tables A1--A3 of~\cite{bd} and Table 2 of~\cite{mk}. The last column gives the increase in minimum distance over the cited code.
+\begin{center}\begin{minipage}{\linewidth}\centering\small\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}rcccc@{}}\toprule
+No. & Hermitian LCD code & EAQECC obtained & Code in~\cite{bd,mk} & Improvement\\\midrule
+1 & $[30,6,18]_4^H$ & $[[30,6,18;24]]_2$ & $[[30,6,10;24]]_2$~\cite{mk} & $+8$\\
+2 & $[32,4,22]_4^H\,{}^{\dagger}$ & $[[32,4,22;28]]_2$ & $[[32,4,16;28]]_2$~\cite{bd} & $+6$\\
+3 & $[33,4,23]_4^H\,{}^{\dagger}$ & $[[33,4,23;29]]_2$ & $[[33,4,16;29]]_2$~\cite{bd} & $+7$\\
+4 & $[34,5,22]_4^H$ & $[[34,5,22;29]]_2$ & $[[34,5,16;29]]_2$~\cite{bd} & $+6$\\
+5 & $[35,5,23]_4^H$ & $[[35,5,23;30]]_2$ & $[[35,5,16;30]]_2$~\cite{bd} & $+7$\\
+6 & $[36,4,25]_4^H\,{}^{\dagger}$ & $[[36,4,25;32]]_2$ & $[[36,4,18;32]]_2$~\cite{bd} & $+7$\\
+7 & $[36,5,24]_4^H\,{}^{\dagger}$ & $[[36,5,24;31]]_2$ & $[[36,5,17;31]]_2$~\cite{bd} & $+7$\\
+8 & $[36,6,22]_4^H$ & $[[36,6,22;30]]_2$ & $[[36,6,16;30]]_2$~\cite{bd} & $+6$\\
+9 & $[38,5,25]_4^H$ & $[[38,5,25;33]]_2$ & $[[38,5,18;33]]_2$~\cite{bd} & $+7$\\
+10 & $[39,4,27]_4^H$ & $[[39,4,27;35]]_2$ & $[[39,4,20;35]]_2$~\cite{bd} & $+7$\\
+11 & $[39,6,24]_4^H$ & $[[39,6,24;33]]_2$ & $[[39,6,18;33]]_2$~\cite{bd} & $+6$\\
+12 & $[40,4,28]_4^H\,{}^{\dagger}$ & $[[40,4,28;36]]_2$ & $[[40,4,20;36]]_2$~\cite{bd} & $+8$\\
+\bottomrule\end{tabular}\captionof{table}{Distance gains over binary EAQECCs at equal length, logical dimension and entanglement cost}\label{tab:q}\end{minipage}\end{center}
+\section{Conclusion}\label{sec:conclusion}
+The parent determines both the target distance and which words need more weight. We preserve a subcode of minimum distance $d_*$ and choose new columns that bring every other word to at least $d_*$. The Gram matrix test enforces the Hermitian LCD condition. For the $[35,5,23]_4$ parent, counting the missing weight rules out four columns, and the displayed five columns attain distance 27. For any specified block rank, the same distance formula gives the exact parameters of the extension.
+The Lean proofs of the length bound, Gram identities, and distance formula are available on \href{https://github.com/lee-young-jik/Quaternary-Hermitian-LCD-Extensions-Attaining-the-Minimum-Distance-of-a-Selected-Subcode/blob/ebb5344d87e8796e7c697f703c6eea3def3bb40b/certificates/lean/Profile.lean}{GitHub}.
+
+\begin{thebibliography}{99}
+\bibitem{massey} J. L. Massey, Linear codes with complementary duals, Discrete Mathematics 106--107 (1992), 337--342. \url{https://doi.org/10.1016/0012-365X(92)90563-U}.
+\bibitem{kim-embedding} J.-L. Kim, Y.-H. Kim and N. Lee, Embedding linear codes into self-orthogonal codes and their optimal minimum distances, IEEE Transactions on Information Theory 67 (2021), 3701--3707. \url{https://doi.org/10.1109/TIT.2021.3066599}.
+\bibitem{grassl} M. Grassl, Computing extensions of linear codes, Proceedings of the 2007 IEEE International Symposium on Information Theory (2007), 476--480. \url{https://doi.org/10.1109/ISIT.2007.4557095}.
+
+\bibitem{kohnert} A. Kohnert, $(l,s)$-extension of linear codes, Discrete Mathematics 309 (2009), 412--417. \url{https://doi.org/10.1016/j.disc.2007.12.028}.
+
+\bibitem{an} J. An, J.-H. Hong, J.-L. Kim, and H. Lim, Shortest LCD embeddings of binary, ternary and quaternary linear codes, Advances in Mathematics of Communications 25 (2026), 192--202. \url{https://doi.org/10.3934/amc.2026048}.
+
+\bibitem{gjg} K. Guenda, S. Jitman, and T. A. Gulliver, Constructions of good entanglement-assisted quantum error correcting codes, Designs, Codes and Cryptography 86 (2018), 121--136. \url{https://doi.org/10.1007/s10623-017-0330-z}.
+
+\bibitem{wb} M. M. Wilde and T. A. Brun, Optimal entanglement formulas for entanglement-assisted quantum coding, Physical Review A 77 (2008), 064302. \url{https://doi.org/10.1103/PhysRevA.77.064302}.
+
+\bibitem{ish} K. Ishizuka, Construction of quaternary Hermitian LCD codes, Cryptography and Communications 15 (2023), 455--467. \url{https://doi.org/10.1007/s12095-022-00614-2}.
+
+\bibitem{kanda} H. Kanda, The non-existence of $[383,5,286]$ and $[447,5,334]$ quaternary linear codes, Serdica Mathematical Journal 46 (2020), 207--220. \url{https://serdica.math.bas.bg/index.php/serdica/article/view/184}.
+
+\bibitem{bdk} I. Boukliev, R. Daskalov and S. Kapralov, Optimal quaternary linear codes of dimension five, IEEE Transactions on Information Theory 42 (1996), 1228--1235. \url{https://doi.org/10.1109/18.508846}.
+
+\bibitem{bgv} I. Bouyukliev, M. Grassl and Z. Varbanov, New bounds for $n_4(k,d)$ and classification of some optimal codes over GF(4), Discrete Mathematics 281 (2004), 43--66. \url{https://doi.org/10.1016/j.disc.2003.11.003}.
+
+\bibitem{bd} S. Bouyuklieva and M. Dzhumalieva-Stoeva, From optimal linear codes to entanglement-assisted quantum codes, Axioms 15 (2026), 848. \url{https://doi.org/10.3390/axioms15110848}.
+
+\bibitem{mk} H. Matsui and K. Kaneko, Entanglement-assisted quantum error-correcting codes via quasi-cyclic codes with complementary duals, Designs, Codes and Cryptography 93 (2025), 3575--3591. \url{https://doi.org/10.1007/s10623-025-01650-8}.
+\end{thebibliography}
+
+\end{document}
