@@ -29,7 +29,7 @@
 \maketitle
 
 \begin{abstract}
-\noindent The purpose of this work is to extend a quaternary linear code to a Hermitian LCD code of larger minimum distance. The parent code determines the distance we aim to attain. We consider subcodes of a prescribed dimension whose minimum distance exceeds that of the parent and whose only codeword orthogonal to the entire parent under the Hermitian inner product is zero. If such subcodes exist, we select one with the largest minimum distance. We prove that columns can be appended to the parent generator matrix so that the selected subcode keeps all its codeword weights, while every word outside it gains enough weight to reach at least the selected minimum distance. The extended code is Hermitian LCD and its minimum distance equals that of the selected subcode. By appending three columns, we construct 416 pairwise inequivalent codes at four length--dimension pairs. At each pair the minimum distance exceeds the lower bound reported by Araya and Harada in 2024. At length 27 and dimension 6 the extension attains the upper bound, giving minimum distance 16.
+\noindent The purpose of this work is to extend a quaternary linear code to a Hermitian LCD code of larger minimum distance. The parent code determines the distance we aim to attain. We consider subcodes of a prescribed dimension whose minimum distance exceeds that of the parent and whose only codeword orthogonal to the entire parent under the Hermitian inner product is zero. If such subcodes exist, we select one with the largest minimum distance. We prove that columns can be appended to the parent generator matrix so that the selected subcode keeps all its codeword weights, while every word outside it gains enough weight to reach at least the selected minimum distance. The extended code is Hermitian LCD and its minimum distance equals that of the selected subcode. By appending three columns, we construct 417 pairwise inequivalent codes at five length--dimension pairs. At each pair the minimum distance exceeds the lower bound reported by Araya and Harada in 2024. At length 27 and dimension 6 we attain the upper bound of 16. At eight length--dimension pairs up to length 60, our extensions also exceed the distances of the corresponding codes listed by Abdukhalikov, Ho and Shat.
 \end{abstract}
 \noindent\textbf{Keywords.} Hermitian LCD codes, quaternary linear codes, minimum distance, entanglement-assisted quantum codes.
 
@@ -298,9 +298,9 @@ For Example~\ref{sec:rankthree}, the construction specializes to
 \section{Hermitian LCD extensions and distance bounds}\label{sec:results}
 For each of the 78 parent inputs, we enumerated all message subspaces of dimension $k-3$ by their reduced row-echelon bases. There are 85 such subspaces for $k=4$, 5,797 for $k=5$, and 376,805 for $k=6$. Among the subcodes meeting the hull only in zero, we selected one with the largest minimum distance $d_*$. In every case $d_*>d(C)$.
 
-All 78 extensions attain the largest eligible subcode distance for their respective parents. Ten attain the quaternary linear upper bound~\cite{codetables}. At four pairs their distance exceeds that of the same-length, same-dimension code in Appendix~A of~\cite{ahs}.
+All 78 extensions attain the largest eligible subcode distance for their respective parents. These inputs give 50 distinct output length--dimension pairs. For the distance comparisons below, we count each output pair once per table. Ten attain the quaternary linear upper bound~\cite{codetables}. At four pairs their distance exceeds that of the same-length, same-dimension code in Appendix~A of~\cite{ahs}.
 
-Table~\ref{tab:attained} addresses the distance bounds themselves. Starting with the parent generator $G$, append the three columns of $A$ supplied with the generator matrices. For row~1 we use the length-24 prefix of the stored length-27 construction as the parent. Let $B=\{uG:uA=0\}$. In each row $A$ has rank three, $B$ meets the parent hull only in zero, and $d(B)>d(C)$. For every word outside $B$, the new coordinates supply at least $d(B)-\wt(uG)$ additional units of weight. The Hermitian Gram matrix of $[G\mid A]$ is nonsingular. Thus the column criterion gives $d(\widetilde C)=d(B)$. For this search we use the exhibited $B$ and verify its distance directly. We tested independent triples of new columns and retained one extension for each distinct weight distribution at a given length and dimension. Since equivalence preserves weight, the resulting 416 codes are pairwise inequivalent.
+Table~\ref{tab:attained} addresses the distance bounds themselves. Starting with the parent generator $G$, append the three columns of $A$ supplied with the generator matrices. For row~1 we use the length-24 prefix of the stored length-27 construction as the parent. Let $B=\{uG:uA=0\}$. In each row $A$ has rank three, $B$ meets the parent hull only in zero, and $d(B)>d(C)$. For every word outside $B$, the new coordinates supply at least $d(B)-\wt(uG)$ additional units of weight. The Hermitian Gram matrix of $[G\mid A]$ is nonsingular. Thus the column criterion gives $d(\widetilde C)=d(B)$. For this search we use the exhibited $B$ and verify its distance directly. We tested independent triples of new columns and retained one extension for each distinct weight distribution at a given length and dimension. Since equivalence preserves weight, the resulting 417 codes are pairwise inequivalent.
 
 \Needspace{15\baselineskip}
 \begin{center}
@@ -314,12 +314,33 @@ Table~\ref{tab:attained} addresses the distance bounds themselves. Starting with
 2 & $[26,7,14]_4$ & 3 & $[29,7,16]^H_4$ & 15--17 & 16--17 & 179\\
 3 & $[26,8,13]_4$ & 3 & $[29,8,15]^H_4$ & 14--16 & 15--16 & 2\\
 4 & $[27,6,16]_4$ & 3 & $[30,6,18]^H_4$ & 17--19 & 18--19 & 224\\
+5 & $[27,8,13]_4$ & 3 & $[30,8,16]^H_4$ & 15--17 & 16--17 & 1\\
 \bottomrule\end{tabular*}
 \end{center}
 Each row gives one representative parent, the number of columns added, and the common output parameters. The two ranges use the same upper bound. The last column counts verified codes with distinct weight distributions for that row, allowing different parents. The repository contains their full generators and weight distributions. In row~1 the two ends coincide, so the largest minimum distance of a quaternary Hermitian LCD $[27,6]$ code is exactly 16.
 
+In a further search through length 60, we tested rank-three blocks on parents obtained from published generators and from a search over quasi-cyclic codes. Table~\ref{tab:recent-search} gives direct comparisons with Appendix~A of~\cite{ahs}. For each output length and dimension, $d_{\rm ref}$ is the distance printed in that appendix. The column $L$ gives the strongest lower bound we verified in our comparison, including bounds obtained from other generators by shortening, puncturing, or taking a Hermitian LCD subcode. We include a row only when $d(B)>L$. The final column combines the distance attained by our extension with the available upper bound~\cite{codetables,araya-harada}. For each row, the parent, its exhibited protected subcode, and the extension were checked by enumerating codewords. The first row also appears in Table~\ref{tab:attained}. The last row has its own three-column witness. Its lower bound also follows by appending a zero coordinate to the length-54 code of dimension six.
+
+\begin{center}
+\captionof{table}{Three-column extensions compared with Hermitian LCD codes listed in~\cite[Appendix~A]{ahs}.}\label{tab:recent-search}
+\medskip
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rccccc@{}}
+\toprule No. & Parent & Hermitian LCD extension & $d_{\rm ref}$ & $L$ & Resulting range\\
+\midrule
+1 & $[27,8,13]_4$ & $[30,8,16]^H_4$ & 15 & 15 & 16--17\\
+2 & $[32,7,17]_4$ & $[35,7,20]^H_4$ & 19 & 19 & 20--22\\
+3 & $[33,8,17]_4$ & $[36,8,20]^H_4$ & 19 & 19 & 20--22\\
+4 & $[42,6,26]_4$ & $[45,6,29]^H_4$ & 28 & 28 & 29--30\\
+5 & $[42,9,21]_4$ & $[45,9,24]^H_4$ & 23 & 23 & 24--28\\
+6 & $[46,7,27]_4$ & $[49,7,30]^H_4$ & 28 & 29 & 30--32\\
+7 & $[51,6,33]_4$ & $[54,6,36]^H_4$ & 34 & 35 & 36--37\\
+8 & $[52,6,34]_4$ & $[55,6,36]^H_4$ & 34 & 35 & 36--38\\
+\bottomrule\end{tabular*}
+\end{center}
+
 \section{Conclusion}\label{sec:conclusion}
-For an eligible parent $C$, the selected subcode $B$ determines the target $d_*=d(B)$. The construction in~\eqref{eq:output-block} attains this distance while giving a nonsingular Hermitian Gram matrix. The four families in Table~\ref{tab:attained} improve the lower endpoints in~\cite[Table~6]{araya-harada}, with equality at the upper endpoint for length 27 and dimension 6. For the $[35,5,23]_4$ parent, counting the missing weight rules out four columns, and the displayed five columns attain distance 27. For any specified block rank, the same distance formula gives the exact parameters of the extension.
+For an eligible parent $C$, the selected subcode $B$ determines the target $d_*=d(B)$. The construction in~\eqref{eq:output-block} attains this distance while giving a nonsingular Hermitian Gram matrix. The five families in Table~\ref{tab:attained} improve the lower endpoints in~\cite[Table~6]{araya-harada}, with equality at the upper endpoint for length 27 and dimension 6. Table~\ref{tab:recent-search} records eight comparisons with the 2026 constructions in~\cite{ahs}. For the $[35,5,23]_4$ parent, counting the missing weight rules out four columns, and the displayed five columns attain distance 27. For any specified block rank, the same distance formula gives the exact parameters of the extension.
 
 \begin{thebibliography}{99}
 \bibitem{massey} J. L. Massey, Linear codes with complementary duals, Discrete Mathematics 106--107 (1992), 337--342. \url{https://doi.org/10.1016/0012-365X(92)90563-U}.

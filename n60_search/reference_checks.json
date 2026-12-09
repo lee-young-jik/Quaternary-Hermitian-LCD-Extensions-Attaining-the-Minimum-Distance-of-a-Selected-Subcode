@@ -1,0 +1,1137 @@
+[
+  {
+    "n": 31,
+    "k": 8,
+    "d": 16,
+    "evidence": {
+      "n": 31,
+      "k": 8,
+      "source": [
+        33,
+        10,
+        16
+      ],
+      "shortened": [
+        11,
+        17
+      ],
+      "punctured": [],
+      "guaranteed_distance": 16,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 31,
+    "k": 9,
+    "d": 15,
+    "evidence": {
+      "n": 31,
+      "k": 9,
+      "source": [
+        33,
+        10,
+        16
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        1
+      ],
+      "guaranteed_distance": 15,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 32,
+    "k": 10,
+    "d": 15,
+    "evidence": {
+      "n": 32,
+      "k": 10,
+      "source": [
+        33,
+        10,
+        16
+      ],
+      "shortened": [],
+      "punctured": [
+        0
+      ],
+      "guaranteed_distance": 15,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 33,
+    "k": 8,
+    "d": 17,
+    "evidence": {
+      "n": 33,
+      "k": 8,
+      "source": [
+        34,
+        8,
+        18
+      ],
+      "shortened": [],
+      "punctured": [
+        0
+      ],
+      "guaranteed_distance": 17,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 36,
+    "k": 7,
+    "d": 20,
+    "evidence": {
+      "n": 36,
+      "k": 7,
+      "source": [
+        38,
+        9,
+        20
+      ],
+      "shortened": [
+        7,
+        22
+      ],
+      "punctured": [],
+      "guaranteed_distance": 20,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 37,
+    "k": 7,
+    "d": 21,
+    "evidence": {
+      "n": 37,
+      "k": 7,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        11,
+        13,
+        24,
+        27,
+        33,
+        40
+      ],
+      "guaranteed_distance": 21,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 37,
+    "k": 8,
+    "d": 20,
+    "evidence": {
+      "n": 37,
+      "k": 8,
+      "source": [
+        38,
+        9,
+        20
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [],
+      "guaranteed_distance": 20,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 37,
+    "k": 9,
+    "d": 19,
+    "evidence": {
+      "n": 37,
+      "k": 9,
+      "source": [
+        38,
+        9,
+        20
+      ],
+      "shortened": [],
+      "punctured": [
+        19
+      ],
+      "guaranteed_distance": 19,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 38,
+    "k": 7,
+    "d": 22,
+    "evidence": {
+      "n": 38,
+      "k": 7,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        8,
+        15,
+        18,
+        20,
+        26
+      ],
+      "guaranteed_distance": 22,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 38,
+    "k": 8,
+    "d": 21,
+    "evidence": {
+      "n": 38,
+      "k": 8,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [],
+      "punctured": [
+        6,
+        18,
+        22,
+        23,
+        25,
+        40
+      ],
+      "guaranteed_distance": 21,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 39,
+    "k": 7,
+    "d": 23,
+    "evidence": {
+      "n": 39,
+      "k": 7,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        4,
+        13,
+        32,
+        34
+      ],
+      "guaranteed_distance": 23,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 39,
+    "k": 8,
+    "d": 22,
+    "evidence": {
+      "n": 39,
+      "k": 8,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [],
+      "punctured": [
+        7,
+        15,
+        19,
+        32,
+        35
+      ],
+      "guaranteed_distance": 22,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 40,
+    "k": 7,
+    "d": 24,
+    "evidence": {
+      "n": 40,
+      "k": 7,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        3,
+        5,
+        26
+      ],
+      "guaranteed_distance": 24,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 40,
+    "k": 8,
+    "d": 23,
+    "evidence": {
+      "n": 40,
+      "k": 8,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [],
+      "punctured": [
+        4,
+        11,
+        16,
+        27
+      ],
+      "guaranteed_distance": 23,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 41,
+    "k": 6,
+    "d": 26,
+    "evidence": {
+      "n": 41,
+      "k": 6,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [
+        11,
+        40
+      ],
+      "punctured": [
+        0
+      ],
+      "guaranteed_distance": 26,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 41,
+    "k": 7,
+    "d": 25,
+    "evidence": {
+      "n": 41,
+      "k": 7,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        8,
+        18
+      ],
+      "guaranteed_distance": 25,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 41,
+    "k": 8,
+    "d": 24,
+    "evidence": {
+      "n": 41,
+      "k": 8,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [],
+      "punctured": [
+        14,
+        17,
+        21
+      ],
+      "guaranteed_distance": 24,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 42,
+    "k": 6,
+    "d": 27,
+    "evidence": {
+      "n": 42,
+      "k": 6,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [
+        27,
+        35
+      ],
+      "punctured": [],
+      "guaranteed_distance": 27,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 42,
+    "k": 7,
+    "d": 26,
+    "evidence": {
+      "n": 42,
+      "k": 7,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        3
+      ],
+      "guaranteed_distance": 26,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 42,
+    "k": 8,
+    "d": 25,
+    "evidence": {
+      "n": 42,
+      "k": 8,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [],
+      "punctured": [
+        19,
+        41
+      ],
+      "guaranteed_distance": 25,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 42,
+    "k": 9,
+    "d": 22,
+    "evidence": {
+      "n": 42,
+      "k": 9,
+      "source": [
+        51,
+        9,
+        31
+      ],
+      "shortened": [],
+      "punctured": [
+        6,
+        15,
+        18,
+        19,
+        20,
+        24,
+        31,
+        49,
+        50
+      ],
+      "guaranteed_distance": 22,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=44&k=9"
+    }
+  },
+  {
+    "n": 43,
+    "k": 7,
+    "d": 27,
+    "evidence": {
+      "n": 43,
+      "k": 7,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [],
+      "guaranteed_distance": 27,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 43,
+    "k": 8,
+    "d": 26,
+    "evidence": {
+      "n": 43,
+      "k": 8,
+      "source": [
+        44,
+        8,
+        27
+      ],
+      "shortened": [],
+      "punctured": [
+        0
+      ],
+      "guaranteed_distance": 26,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=8"
+    }
+  },
+  {
+    "n": 43,
+    "k": 9,
+    "d": 23,
+    "evidence": {
+      "n": 43,
+      "k": 9,
+      "source": [
+        51,
+        9,
+        31
+      ],
+      "shortened": [],
+      "punctured": [
+        6,
+        8,
+        14,
+        15,
+        25,
+        29,
+        34,
+        50
+      ],
+      "guaranteed_distance": 23,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=44&k=9"
+    }
+  },
+  {
+    "n": 43,
+    "k": 10,
+    "d": 20,
+    "evidence": {
+      "n": 43,
+      "k": 10,
+      "source": [
+        44,
+        10,
+        21
+      ],
+      "shortened": [],
+      "punctured": [
+        0
+      ],
+      "guaranteed_distance": 20,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 47,
+    "k": 7,
+    "d": 28,
+    "evidence": {
+      "n": 47,
+      "k": 7,
+      "source": [
+        55,
+        7,
+        36
+      ],
+      "shortened": [],
+      "punctured": [
+        0,
+        2,
+        4,
+        28,
+        29,
+        30,
+        34,
+        37
+      ],
+      "guaranteed_distance": 28,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=54&k=7"
+    }
+  },
+  {
+    "n": 48,
+    "k": 7,
+    "d": 29,
+    "evidence": {
+      "n": 48,
+      "k": 7,
+      "source": [
+        55,
+        7,
+        36
+      ],
+      "shortened": [],
+      "punctured": [
+        4,
+        8,
+        18,
+        31,
+        36,
+        39,
+        46
+      ],
+      "guaranteed_distance": 29,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=54&k=7"
+    }
+  },
+  {
+    "n": 48,
+    "k": 9,
+    "d": 25,
+    "evidence": {
+      "n": 48,
+      "k": 9,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [],
+      "punctured": [
+        8,
+        14,
+        18,
+        20,
+        21,
+        32,
+        33,
+        42,
+        50
+      ],
+      "guaranteed_distance": 25,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 49,
+    "k": 9,
+    "d": 26,
+    "evidence": {
+      "n": 49,
+      "k": 9,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [],
+      "punctured": [
+        1,
+        13,
+        17,
+        19,
+        25,
+        28,
+        36,
+        43
+      ],
+      "guaranteed_distance": 26,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 50,
+    "k": 9,
+    "d": 27,
+    "evidence": {
+      "n": 50,
+      "k": 9,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [],
+      "punctured": [
+        10,
+        14,
+        19,
+        22,
+        35,
+        41,
+        51
+      ],
+      "guaranteed_distance": 27,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 51,
+    "k": 8,
+    "d": 29,
+    "evidence": {
+      "n": 51,
+      "k": 8,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        3,
+        7,
+        25,
+        33,
+        54
+      ],
+      "guaranteed_distance": 29,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 51,
+    "k": 9,
+    "d": 28,
+    "evidence": {
+      "n": 51,
+      "k": 9,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [],
+      "punctured": [
+        0,
+        1,
+        3,
+        17,
+        32,
+        50
+      ],
+      "guaranteed_distance": 28,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 52,
+    "k": 8,
+    "d": 30,
+    "evidence": {
+      "n": 52,
+      "k": 8,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        2,
+        33,
+        39,
+        56
+      ],
+      "guaranteed_distance": 30,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 52,
+    "k": 9,
+    "d": 29,
+    "evidence": {
+      "n": 52,
+      "k": 9,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [],
+      "punctured": [
+        8,
+        21,
+        24,
+        50,
+        54
+      ],
+      "guaranteed_distance": 29,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 53,
+    "k": 7,
+    "d": 32,
+    "evidence": {
+      "n": 53,
+      "k": 7,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [
+        42,
+        45
+      ],
+      "punctured": [
+        32,
+        38
+      ],
+      "guaranteed_distance": 32,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 53,
+    "k": 8,
+    "d": 31,
+    "evidence": {
+      "n": 53,
+      "k": 8,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        1,
+        7,
+        30
+      ],
+      "guaranteed_distance": 31,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 53,
+    "k": 9,
+    "d": 30,
+    "evidence": {
+      "n": 53,
+      "k": 9,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [],
+      "punctured": [
+        6,
+        47,
+        55,
+        56
+      ],
+      "guaranteed_distance": 30,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 53,
+    "k": 10,
+    "d": 27,
+    "evidence": {
+      "n": 53,
+      "k": 10,
+      "source": [
+        55,
+        10,
+        29
+      ],
+      "shortened": [],
+      "punctured": [
+        14,
+        37
+      ],
+      "guaranteed_distance": 27,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 54,
+    "k": 7,
+    "d": 33,
+    "evidence": {
+      "n": 54,
+      "k": 7,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [
+        5,
+        43
+      ],
+      "punctured": [
+        3
+      ],
+      "guaranteed_distance": 33,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 54,
+    "k": 8,
+    "d": 32,
+    "evidence": {
+      "n": 54,
+      "k": 8,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        7,
+        31
+      ],
+      "guaranteed_distance": 32,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 54,
+    "k": 9,
+    "d": 31,
+    "evidence": {
+      "n": 54,
+      "k": 9,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [],
+      "punctured": [
+        2,
+        13,
+        16
+      ],
+      "guaranteed_distance": 31,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 54,
+    "k": 10,
+    "d": 28,
+    "evidence": {
+      "n": 54,
+      "k": 10,
+      "source": [
+        55,
+        10,
+        29
+      ],
+      "shortened": [],
+      "punctured": [
+        0
+      ],
+      "guaranteed_distance": 28,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 55,
+    "k": 7,
+    "d": 34,
+    "evidence": {
+      "n": 55,
+      "k": 7,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [
+        19,
+        44
+      ],
+      "punctured": [],
+      "guaranteed_distance": 34,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 55,
+    "k": 8,
+    "d": 33,
+    "evidence": {
+      "n": 55,
+      "k": 8,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [
+        1
+      ],
+      "guaranteed_distance": 33,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 55,
+    "k": 9,
+    "d": 32,
+    "evidence": {
+      "n": 55,
+      "k": 9,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [],
+      "punctured": [
+        44,
+        56
+      ],
+      "guaranteed_distance": 32,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 56,
+    "k": 8,
+    "d": 34,
+    "evidence": {
+      "n": 56,
+      "k": 8,
+      "source": [
+        57,
+        9,
+        34
+      ],
+      "shortened": [
+        0
+      ],
+      "punctured": [],
+      "guaranteed_distance": 34,
+      "source_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=9"
+    }
+  },
+  {
+    "n": 33,
+    "k": 7,
+    "d": 18,
+    "evidence": {
+      "n": 33,
+      "k": 7,
+      "source": [
+        38,
+        9,
+        20
+      ],
+      "shortened": [
+        1,
+        2
+      ],
+      "punctured": [
+        5,
+        8,
+        31
+      ],
+      "distance": 18,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 34,
+    "k": 7,
+    "d": 19,
+    "evidence": {
+      "n": 34,
+      "k": 7,
+      "source": [
+        38,
+        9,
+        20
+      ],
+      "shortened": [
+        1,
+        2
+      ],
+      "punctured": [
+        10,
+        30
+      ],
+      "distance": 19,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  },
+  {
+    "n": 35,
+    "k": 8,
+    "d": 19,
+    "evidence": {
+      "n": 35,
+      "k": 8,
+      "source": [
+        38,
+        9,
+        20
+      ],
+      "shortened": [
+        5
+      ],
+      "punctured": [
+        24,
+        37
+      ],
+      "distance": 19,
+      "source_url": "https://arxiv.org/html/2609.31300v1"
+    }
+  }
+]

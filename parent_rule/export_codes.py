@@ -32,7 +32,7 @@ def main():
         parents[family, i] = p
         archive.append(code_record(family, i, p, a, params))
     source = (HERE.parent / "deterministic_hermitian_lcd_en.tex").read_text()
-    printed = [line for line in source.splitlines() if re.match(r"^\d+ & \$\[", line)]
+    printed = [line for line in source.split(r"\label{tab:attained}", 1)[1].split(r"\bottomrule", 1)[0].splitlines() if re.match(r"^\d+ & \$\[", line)]
     benchmark = json.loads((HERE / "literature_comparison.json").read_text())
     bounds = {(r["n"], r["k"]): r for r in benchmark["cells"]}
     upper = {(r["n"], r["k"]): r["upper"] for r in json.loads((HERE / "attained_distance_bounds.json").read_text())}
@@ -95,7 +95,7 @@ def main():
     worked = dict(parent=check["parent"], output=check["output"],
                   generator=matrix_rows([p+a for p,a in zip(digits[:5],digits[5:])]))
     (HERE.parent / "codes" / "example.json").write_text(json.dumps(worked,indent=2)+"\n")
-    print(len(table), "table generators,", len(final), "survey inputs and", len(archive), "archive records verified")
+    print(len(interval_rows), "Table 1 generators,", len(final), "survey inputs and", len(archive), "archive records verified")
 
 
 if __name__ == "__main__":

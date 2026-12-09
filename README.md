@@ -10,7 +10,13 @@ Each JSONL line is one JSON object. `parent` and `output` are length, dimension 
 
 Rebuild the catalogs with `python3 parent_rule/export_codes.py` (Python 3 and NumPy). The exporter checks minimum distances and Hermitian Gram ranks, and checks the protected subcode and the printed parameters for each table entry.
 
-[All 416 inequivalent extensions in Table 1](codes/table1_families.jsonl) include full generator rows and the number of words at each weight, starting at weight zero. The last three symbols of each generator row are the appended coordinates. Run `python3 parent_rule/verify_table_family.py` to enumerate the words, verify the distances of the parent, protected subcode and output, check the Hermitian LCD condition, and check distinct weight distributions within each row.
+[All 417 inequivalent extensions in Table 1](codes/table1_families.jsonl) include full generator rows and the number of words at each weight, starting at weight zero. The last three symbols of each generator row are the appended coordinates. Run `python3 parent_rule/verify_table_family.py` to enumerate the words, verify the distances of the parent, protected subcode and output, check the Hermitian LCD condition, and check distinct weight distributions within each row.
+
+## Search through length 60
+
+[Extension generators and comparison sources](codes/length60_extensions.jsonl) give one verified generator per retained parameter pair. The last three symbols in each row form the appended block. The field `reported_in_comparison_table` selects the 8 rows compared directly with Appendix A of Abdukhalikov, Ho and Shat (2026). The two comparison tables overlap at (30,8). For that pair, the Hermitian LCD interval 15–17 becomes 16–17. The status field distinguishes cases matched by a checked reference construction from those for which we found no same-parameter entry in the direct-comparison appendix. Run `python3 parent_rule/verify_length60_extensions.py` to check the parent, protected and output distances and the Hermitian LCD condition.
+
+[Coverage](n60_search/coverage.json) records the finite block trials by length and dimension. [Comparison bounds](n60_search/comparison.json) and [checks on published generators](n60_search/reference_checks.json) describe the reference values used for screening. In the latter file, coordinate indices start at zero in the recorded source generator. The search certifies the displayed protected subcode; maximum distance among all eligible subcodes was checked separately for the original 78 inputs.
 
 ## GitHub upload contents
 
