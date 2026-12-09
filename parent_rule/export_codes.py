@@ -33,7 +33,7 @@ def main():
         archive.append(code_record(family, i, p, a, params))
     source = (HERE.parent / "deterministic_hermitian_lcd_en.tex").read_text()
     printed = [line for line in source.splitlines() if re.match(r"^\d+ & \$\[", line)]
-    benchmark = json.loads((HERE / "original_comparison_bounds.json").read_text())
+    benchmark = json.loads((HERE / "literature_comparison.json").read_text())
     bounds = {(r["n"], r["k"]): r for r in benchmark["cells"]}
     upper = {(r["n"], r["k"]): r["upper"] for r in json.loads((HERE / "attained_distance_bounds.json").read_text())}
     final = []
@@ -62,11 +62,11 @@ def main():
         n, k, d = code["output"]
         assert lo < d <= hi == upper[key]
         added = n - code["parent"][0]
-        after = [d] if d == hi else [d, hi]
+        ref = bounds[key]
         numbers = list(map(int, re.findall(r"\d+", printed[i-1])))
-        assert numbers == [i, *code["parent"], 4, added, n, k, d, 4, lo, hi, *after]
+        assert numbers == [i, *code["parent"], 4, added, n, k, d, 4, lo, int(ref["paper_table"][1:]), ref["paper_row"], hi]
         code["table1_row"] = i
-        table.append(dict(original_bounds=[lo, hi], updated_bounds=[d, hi], **code))
+        table.append(dict(comparison_distance=lo, paper_table=ref["paper_table"], paper_row=ref["paper_row"], upper=hi, **code))
     write_file("table1.jsonl", table)
     write_file("all_extensions.jsonl", final)
     write_file("supporting_archive.jsonl", archive)

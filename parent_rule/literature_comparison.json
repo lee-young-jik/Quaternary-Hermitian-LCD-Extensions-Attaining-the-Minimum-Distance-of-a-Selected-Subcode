@@ -1,0 +1,86 @@
+{
+  "source": "Abdukhalikov, Ho and Shat (2026), Appendix A, Tables A1\u2013A7",
+  "url": "https://arxiv.org/html/2609.31300v1",
+  "cells": [
+    {
+      "n": 44,
+      "k": 5,
+      "lower_d": 29,
+      "upper_d": 31,
+      "paper_table": "A4",
+      "paper_row": 66
+    },
+    {
+      "n": 44,
+      "k": 6,
+      "lower_d": 28,
+      "upper_d": 30,
+      "paper_table": "A4",
+      "paper_row": 67
+    },
+    {
+      "n": 45,
+      "k": 4,
+      "lower_d": 30,
+      "upper_d": 32,
+      "paper_table": "A5",
+      "paper_row": 73
+    },
+    {
+      "n": 45,
+      "k": 5,
+      "lower_d": 29,
+      "upper_d": 31,
+      "paper_table": "A5",
+      "paper_row": 74
+    },
+    {
+      "n": 50,
+      "k": 4,
+      "lower_d": 30,
+      "upper_d": 36,
+      "paper_table": "A2",
+      "paper_row": 38
+    },
+    {
+      "n": 50,
+      "k": 5,
+      "lower_d": 25,
+      "upper_d": 35,
+      "paper_table": "A2",
+      "paper_row": 39
+    },
+    {
+      "n": 54,
+      "k": 4,
+      "lower_d": 36,
+      "upper_d": 39,
+      "paper_table": "A6",
+      "paper_row": 87
+    },
+    {
+      "n": 54,
+      "k": 6,
+      "lower_d": 34,
+      "upper_d": 37,
+      "paper_table": "A6",
+      "paper_row": 89
+    },
+    {
+      "n": 55,
+      "k": 5,
+      "lower_d": 37,
+      "upper_d": 39,
+      "paper_table": "A5",
+      "paper_row": 79
+    },
+    {
+      "n": 63,
+      "k": 5,
+      "lower_d": 42,
+      "upper_d": 45,
+      "paper_table": "A7",
+      "paper_row": 98
+    }
+  ]
+}
