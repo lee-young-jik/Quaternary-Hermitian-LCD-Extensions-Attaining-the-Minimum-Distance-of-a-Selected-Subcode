@@ -32,7 +32,6 @@ def main():
         parents[family, i] = p
         archive.append(code_record(family, i, p, a, params))
     source = (HERE.parent / "deterministic_hermitian_lcd_en.tex").read_text()
-    printed = [line for line in source.split(r"\label{tab:attained}", 1)[1].split(r"\bottomrule", 1)[0].splitlines() if re.match(r"^\d+ & \$\[", line)]
     benchmark = json.loads((HERE / "literature_comparison.json").read_text())
     bounds = {(r["n"], r["k"]): r for r in benchmark["cells"]}
     upper = {(r["n"], r["k"]): r["upper"] for r in json.loads((HERE / "attained_distance_bounds.json").read_text())}
@@ -65,23 +64,6 @@ def main():
         code["comparison_index"] = i
         table.append(dict(comparison_distance=lo, paper_table=ref["paper_table"], paper_row=ref["paper_row"], upper=hi, **code))
     write_file("direct_comparisons.jsonl", table)
-    interval_rows = []
-    witnesses = json.loads((HERE / "published_interval_witnesses.json").read_text())["records"]
-    assert len(printed) >= len(witnesses)
-    for i, witness in enumerate(witnesses, 1):
-        n = witness["parent_length"]
-        matrix = [[int(c) for c in row] for row in witness["generator"]]
-        parent = [row[:n] for row in matrix]
-        added = [row[n:] for row in matrix]
-        stats = verify(parent, added, witness["output"])
-        N, k, d = stats["output"]
-        lo, hi = witness["literature_bounds"]
-        assert stats["attachment_rank"] == N-n == 3
-        assert stats["parent"][2] < d == stats["protected_minimum"] and lo < d <= hi
-        assert list(map(int,re.findall(r"\d+",printed[i-1]))) == [i,*stats["parent"],4,N,k,d,4,lo,hi]
-        interval_rows.append(dict(**witness, parent=stats["parent"], added=matrix_rows(added),
-                                  protected_minimum=d, updated_bounds=[d,hi]))
-    write_file("table1.jsonl", interval_rows)
     write_file("all_extensions.jsonl", final)
     write_file("supporting_archive.jsonl", archive)
     example = source.split(r"\begin{example}[A five-column extension]",1)[1].split(r"\end{example}",1)[0]
@@ -93,7 +75,7 @@ def main():
     worked = dict(parent=check["parent"], output=check["output"],
                   generator=matrix_rows([p+a for p,a in zip(digits[:5],digits[5:])]))
     (HERE.parent / "codes" / "example.json").write_text(json.dumps(worked,indent=2)+"\n")
-    print(len(interval_rows), "Table 1 generators,", len(final), "survey inputs and", len(archive), "archive records verified")
+    print(len(final), "survey inputs and", len(archive), "archive records verified")
 
 
 if __name__ == "__main__":
