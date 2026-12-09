@@ -32,21 +32,43 @@ def main():
         parents[family, i] = p
         archive.append(code_record(family, i, p, a, params))
     source = (HERE.parent / "deterministic_hermitian_lcd_en.tex").read_text()
-    table = re.findall(r"^\$\[([\d,]+)\]_4\$ & \$\[([\d,]+)\]", source, re.M)
+    printed = [line for line in source.splitlines() if re.match(r"^\d+ & \$\[", line)]
+    benchmark = json.loads((HERE / "original_comparison_bounds.json").read_text())
+    bounds = {(r["n"], r["k"]): r for r in benchmark["cells"]}
+    upper = {(r["n"], r["k"]): r["upper"] for r in json.loads((HERE / "attained_distance_bounds.json").read_text())}
     final = []
+    best = {}
     for row in json.loads((HERE / "maximum_distance_extensions.json").read_text()):
         p = parents[row["source"], row["record"]]
         code = code_record(row["source"], row["record"], p, row["added"], row["output"])
         index = row["row"]
         assert index == len(final)+1
-        assert [list(map(int, t.split(","))) for t in table[index-1]] == [code["parent"],code["output"]]
+        assert code["parent"] == row["parent"]
         basis = np.asarray(row["basis_messages"], dtype=np.uint8)
         assert not mm(basis,np.asarray(row["added"], dtype=np.uint8)).any()
         protected = mm(basis,np.asarray(p, dtype=np.uint8)).tolist()
         assert distance(protected) == row["target"] == code["output"][2]
-        final.append(dict(table1_row=index, protected_generator=matrix_rows(protected), **code))
-    assert len(final) == len(table)
-    write_file("table1.jsonl", final)
+        code.update(input_record=index, protected_generator=matrix_rows(protected), table1_row=None)
+        final.append(code)
+        n, k, d = code["output"]
+        key = n, k
+        cell = bounds.get(key)
+        if cell and d > cell["lower_d"] and (key not in best or d > best[key]["output"][2]):
+            best[key] = code
+    assert len(best) == len(printed)
+    table = []
+    for i, (key, code) in enumerate(sorted(best.items()), 1):
+        lo, hi = bounds[key]["lower_d"], bounds[key]["upper_d"]
+        n, k, d = code["output"]
+        assert lo < d <= hi == upper[key]
+        added = n - code["parent"][0]
+        after = [d] if d == hi else [d, hi]
+        numbers = list(map(int, re.findall(r"\d+", printed[i-1])))
+        assert numbers == [i, *code["parent"], 4, added, n, k, d, 4, lo, hi, *after]
+        code["table1_row"] = i
+        table.append(dict(original_bounds=[lo, hi], updated_bounds=[d, hi], **code))
+    write_file("table1.jsonl", table)
+    write_file("all_extensions.jsonl", final)
     write_file("supporting_archive.jsonl", archive)
     example = source.split(r"\begin{example}[A five-column extension]",1)[1].split(r"\end{example}",1)[0]
     strings = re.findall(r"\\mathtt\{([0-3,\\]+)\}", example)
@@ -57,7 +79,7 @@ def main():
     worked = dict(parent=check["parent"], output=check["output"],
                   generator=matrix_rows([p+a for p,a in zip(digits[:5],digits[5:])]))
     (HERE.parent / "codes" / "example.json").write_text(json.dumps(worked,indent=2)+"\n")
-    print(len(final), "table generators and", len(archive), "archive records verified")
+    print(len(table), "table generators,", len(final), "survey inputs and", len(archive), "archive records verified")
 
 
 if __name__ == "__main__":

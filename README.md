@@ -4,9 +4,9 @@
 
 ## Code generators
 
-[Table 1 generators](codes/table1.jsonl) contains all 78 constructions in printed order. [Five-column example](codes/example.json) uses the generator basis displayed in the paper. [Supporting generators](codes/supporting_archive.jsonl) contains the 341 archived construction records used for comparison and verification. Some constructions appear in both collections.
+[Table 1 generators](codes/table1.jsonl) lists the 31 improving output length–dimension pairs in printed order. [All 78 survey constructions](codes/all_extensions.jsonl) are also available. [Five-column example](codes/example.json) uses the generator basis displayed in the paper. [Supporting generators](codes/supporting_archive.jsonl) contains the 341 archived construction records used for comparison and verification. Some constructions appear in both collections.
 
-Each JSONL line is one JSON object. `parent` and `output` are length, dimension and minimum distance. The strings in `generator` are rows of the complete extension matrix. For a parent of length n, the first n symbols of each row give the parent generator and the rest give the appended columns. The field symbols 2 and 3 stand for ω and ω² in GF(4), with ω² = ω + 1. In the table catalog, `protected_generator` gives the rows of the selected parent subcode B, and `table1_row` is the one-based printed row index.
+Each JSONL line is one JSON object. `parent` and `output` are length, dimension and minimum distance. The strings in `generator` are rows of the complete extension matrix. For a parent of length n, the first n symbols of each row give the parent generator and the rest give the appended columns. The field symbols 2 and 3 stand for ω and ω² in GF(4), with ω² = ω + 1. In the table catalog, `protected_generator` gives the rows of the selected parent subcode B, and `table1_row` is the one-based printed row index. The table compares the constructed distances with the dated CICAGO snapshot; the original and updated intervals are provided per row.
 
 Rebuild the catalogs with `python3 parent_rule/export_codes.py` (Python 3 and NumPy). The exporter checks minimum distances and Hermitian Gram ranks, and checks the protected subcode and the printed parameters for each table entry.
 
@@ -15,8 +15,8 @@ Rebuild the catalogs with `python3 parent_rule/export_codes.py` (Python 3 and Nu
 | Material | Files |
 |---|---|
 | Manuscript and formalization | English PDF and TeX source, [Lean project](certificates/lean/) with the formal proofs of the extension formulas, toolchain and dependency manifest |
-| Table 1 | [Maximum eligible distances and attaining extension matrices](parent_rule/maximum_distance_extensions.json) for all 78 inputs |
-| Distance bounds | [Lower-bound generator records and upper-bound sources for each output length and dimension](parent_rule/attained_distance_bounds.json) |
+| Full survey | [Maximum eligible distances and attaining extension matrices](parent_rule/maximum_distance_extensions.json) for all 78 inputs |
+| Distance bounds | [Original CICAGO comparison intervals, November 13, 2026](parent_rule/original_comparison_bounds.json), [verified generator bounds and Grassl upper bounds](parent_rule/attained_distance_bounds.json) |
 | Construction and verification | [Parent matrices, appended blocks and verification scripts](parent_rule/), supporting records and arithmetic routines in `certificates/` and `n60_search/` |
 | File inventory | [SHA-256 checksums](SHA256SUMS.txt) |
 
