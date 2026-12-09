@@ -55,7 +55,6 @@ def main():
         cell = bounds.get(key)
         if cell and d > cell["lower_d"] and (key not in best or d > best[key]["output"][2]):
             best[key] = code
-    assert len(best) == len(printed)
     table = []
     for i, (key, code) in enumerate(sorted(best.items()), 1):
         lo, hi = bounds[key]["lower_d"], bounds[key]["upper_d"]
@@ -63,11 +62,27 @@ def main():
         assert lo < d <= hi == upper[key]
         added = n - code["parent"][0]
         ref = bounds[key]
-        numbers = list(map(int, re.findall(r"\d+", printed[i-1])))
-        assert numbers == [i, *code["parent"], 4, added, n, k, d, 4, lo, int(ref["paper_table"][1:]), ref["paper_row"], hi]
-        code["table1_row"] = i
+        code["comparison_index"] = i
         table.append(dict(comparison_distance=lo, paper_table=ref["paper_table"], paper_row=ref["paper_row"], upper=hi, **code))
-    write_file("table1.jsonl", table)
+    write_file("direct_comparisons.jsonl", table)
+    interval_rows = []
+    witnesses = json.loads((HERE / "published_interval_witnesses.json").read_text())["records"]
+    assert len(printed) == len(witnesses)
+    for i, witness in enumerate(witnesses, 1):
+        n = witness["parent_length"]
+        matrix = [[int(c) for c in row] for row in witness["generator"]]
+        parent = [row[:n] for row in matrix]
+        added = [row[n:] for row in matrix]
+        stats = verify(parent, added, witness["output"])
+        N, k, d = stats["output"]
+        lo, hi = witness["literature_bounds"]
+        assert stats["attachment_rank"] == N-n == 3
+        assert stats["parent"][2] < d == stats["protected_minimum"] and lo < d <= hi
+        updated = [d] if d == hi else [d, hi]
+        assert list(map(int,re.findall(r"\d+",printed[i-1]))) == [i,*stats["parent"],4,N-n,N,k,d,4,lo,hi,*updated]
+        interval_rows.append(dict(**witness, parent=stats["parent"], added=matrix_rows(added),
+                                  protected_minimum=d, updated_bounds=[d,hi]))
+    write_file("table1.jsonl", interval_rows)
     write_file("all_extensions.jsonl", final)
     write_file("supporting_archive.jsonl", archive)
     example = source.split(r"\begin{example}[A five-column extension]",1)[1].split(r"\end{example}",1)[0]
