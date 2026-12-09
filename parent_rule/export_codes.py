@@ -1,0 +1,64 @@
+"""Export complete GF(4) generators and check their distances and Hermitian Gram ranks."""
+import json
+import re
+
+import numpy as np
+
+from construct import HERE, distance, mm
+from verify_directional_archive import archived_blocks, verify
+
+
+def matrix_rows(matrix):
+    return ["".join(map(str, row)) for row in matrix]
+
+
+def code_record(source, index, parent, added, expected):
+    result = verify(parent, added, expected)
+    generator = [p + a for p, a in zip(parent, added)]
+    return dict(source=source, record=index, parent=result["parent"], output=expected,
+                generator=matrix_rows(generator))
+
+
+def write_file(name, records):
+    path = HERE.parent / "codes" / name
+    path.parent.mkdir(exist_ok=True)
+    path.write_text("".join(json.dumps(row, separators=(",", ":"))+"\n" for row in records))
+
+
+def main():
+    parents = {}
+    archive = []
+    for family, i, p, a, params in archived_blocks():
+        parents[family, i] = p
+        archive.append(code_record(family, i, p, a, params))
+    source = (HERE.parent / "deterministic_hermitian_lcd_en.tex").read_text()
+    table = re.findall(r"^\$\[([\d,]+)\]_4\$ & \$\[([\d,]+)\]", source, re.M)
+    final = []
+    for row in json.loads((HERE / "maximum_distance_extensions.json").read_text()):
+        p = parents[row["source"], row["record"]]
+        code = code_record(row["source"], row["record"], p, row["added"], row["output"])
+        index = row["row"]
+        assert index == len(final)+1
+        assert [list(map(int, t.split(","))) for t in table[index-1]] == [code["parent"],code["output"]]
+        basis = np.asarray(row["basis_messages"], dtype=np.uint8)
+        assert not mm(basis,np.asarray(row["added"], dtype=np.uint8)).any()
+        protected = mm(basis,np.asarray(p, dtype=np.uint8)).tolist()
+        assert distance(protected) == row["target"] == code["output"][2]
+        final.append(dict(table1_row=index, protected_generator=matrix_rows(protected), **code))
+    assert len(final) == len(table)
+    write_file("table1.jsonl", final)
+    write_file("supporting_archive.jsonl", archive)
+    example = source.split(r"\begin{example}[A five-column extension]",1)[1].split(r"\end{example}",1)[0]
+    strings = re.findall(r"\\mathtt\{([0-3,\\]+)\}", example)
+    digits = [[int(c) for c in word if c.isdigit()] for word in strings[:10]]
+    assert [len(word) for word in digits] == [35]*5 + [5]*5
+    check = verify(digits[:5], digits[5:], [40,5,27])
+    assert check["protected_minimum"] == 27
+    worked = dict(parent=check["parent"], output=check["output"],
+                  generator=matrix_rows([p+a for p,a in zip(digits[:5],digits[5:])]))
+    (HERE.parent / "codes" / "example.json").write_text(json.dumps(worked,indent=2)+"\n")
+    print(len(final), "table generators and", len(archive), "archive records verified")
+
+
+if __name__ == "__main__":
+    main()

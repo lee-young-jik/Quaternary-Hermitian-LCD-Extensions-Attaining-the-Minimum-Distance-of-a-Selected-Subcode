@@ -1,0 +1,502 @@
+[
+  {
+    "n": 34,
+    "k": 5,
+    "lower": 22,
+    "source": "target",
+    "record": 8,
+    "witness_length": 34,
+    "upper": 23,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=34&k=5"
+  },
+  {
+    "n": 37,
+    "k": 4,
+    "lower": 26,
+    "source": "target",
+    "record": 13,
+    "witness_length": 37,
+    "upper": 26,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=37&k=4"
+  },
+  {
+    "n": 37,
+    "k": 5,
+    "lower": 24,
+    "source": "repeated",
+    "record": 88,
+    "witness_length": 37,
+    "upper": 25,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=37&k=5"
+  },
+  {
+    "n": 37,
+    "k": 6,
+    "lower": 22,
+    "source": "repeated",
+    "record": 89,
+    "witness_length": 37,
+    "upper": 24,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=37&k=6"
+  },
+  {
+    "n": 38,
+    "k": 5,
+    "lower": 25,
+    "source": "target",
+    "record": 16,
+    "witness_length": 38,
+    "upper": 26,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=38&k=5"
+  },
+  {
+    "n": 40,
+    "k": 4,
+    "lower": 28,
+    "source": "repeated",
+    "record": 96,
+    "witness_length": 40,
+    "upper": 28,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=40&k=4"
+  },
+  {
+    "n": 40,
+    "k": 5,
+    "lower": 27,
+    "source": "target",
+    "record": 22,
+    "witness_length": 40,
+    "upper": 28,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=40&k=5"
+  },
+  {
+    "n": 40,
+    "k": 6,
+    "lower": 24,
+    "source": "repeated",
+    "record": 98,
+    "witness_length": 40,
+    "upper": 27,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=40&k=6"
+  },
+  {
+    "n": 41,
+    "k": 4,
+    "lower": 29,
+    "source": "target",
+    "record": 24,
+    "witness_length": 41,
+    "upper": 29,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=41&k=4"
+  },
+  {
+    "n": 41,
+    "k": 5,
+    "lower": 27,
+    "source": "target",
+    "record": 22,
+    "witness_length": 40,
+    "upper": 28,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=41&k=5"
+  },
+  {
+    "n": 42,
+    "k": 5,
+    "lower": 28,
+    "source": "target",
+    "record": 28,
+    "witness_length": 42,
+    "upper": 29,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=42&k=5"
+  },
+  {
+    "n": 43,
+    "k": 4,
+    "lower": 30,
+    "source": "target",
+    "record": 30,
+    "witness_length": 43,
+    "upper": 31,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=43&k=4"
+  },
+  {
+    "n": 43,
+    "k": 6,
+    "lower": 26,
+    "source": "repeated",
+    "record": 107,
+    "witness_length": 43,
+    "upper": 29,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=43&k=6"
+  },
+  {
+    "n": 44,
+    "k": 5,
+    "lower": 29,
+    "source": "repeated",
+    "record": 109,
+    "witness_length": 44,
+    "upper": 31,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=44&k=5"
+  },
+  {
+    "n": 44,
+    "k": 6,
+    "lower": 27,
+    "source": "repeated",
+    "record": 110,
+    "witness_length": 44,
+    "upper": 30,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=44&k=6"
+  },
+  {
+    "n": 45,
+    "k": 4,
+    "lower": 32,
+    "source": "repeated",
+    "record": 111,
+    "witness_length": 45,
+    "upper": 32,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=45&k=4"
+  },
+  {
+    "n": 45,
+    "k": 5,
+    "lower": 30,
+    "source": "target",
+    "record": 35,
+    "witness_length": 45,
+    "upper": 31,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=45&k=5"
+  },
+  {
+    "n": 46,
+    "k": 6,
+    "lower": 29,
+    "source": "repeated",
+    "record": 116,
+    "witness_length": 46,
+    "upper": 31,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=46&k=6"
+  },
+  {
+    "n": 47,
+    "k": 5,
+    "lower": 31,
+    "source": "repeated",
+    "record": 118,
+    "witness_length": 47,
+    "upper": 32,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=47&k=5"
+  },
+  {
+    "n": 48,
+    "k": 5,
+    "lower": 32,
+    "source": "target",
+    "record": 43,
+    "witness_length": 48,
+    "upper": 33,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=48&k=5"
+  },
+  {
+    "n": 49,
+    "k": 4,
+    "lower": 35,
+    "source": "repeated",
+    "record": 123,
+    "witness_length": 49,
+    "upper": 36,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=49&k=4"
+  },
+  {
+    "n": 49,
+    "k": 5,
+    "lower": 33,
+    "source": "target",
+    "record": 46,
+    "witness_length": 49,
+    "upper": 34,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=49&k=5"
+  },
+  {
+    "n": 50,
+    "k": 4,
+    "lower": 36,
+    "source": "target",
+    "record": 48,
+    "witness_length": 50,
+    "upper": 36,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=50&k=4"
+  },
+  {
+    "n": 50,
+    "k": 5,
+    "lower": 33,
+    "source": "target",
+    "record": 49,
+    "witness_length": 50,
+    "upper": 35,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=50&k=5"
+  },
+  {
+    "n": 50,
+    "k": 6,
+    "lower": 31,
+    "source": "repeated",
+    "record": 128,
+    "witness_length": 50,
+    "upper": 34,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=50&k=6"
+  },
+  {
+    "n": 52,
+    "k": 5,
+    "lower": 35,
+    "source": "target",
+    "record": 55,
+    "witness_length": 52,
+    "upper": 36,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=52&k=5"
+  },
+  {
+    "n": 53,
+    "k": 4,
+    "lower": 38,
+    "source": "target",
+    "record": 57,
+    "witness_length": 53,
+    "upper": 38,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=53&k=4"
+  },
+  {
+    "n": 53,
+    "k": 5,
+    "lower": 36,
+    "source": "repeated",
+    "record": 136,
+    "witness_length": 53,
+    "upper": 37,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=53&k=5"
+  },
+  {
+    "n": 53,
+    "k": 6,
+    "lower": 33,
+    "source": "repeated",
+    "record": 137,
+    "witness_length": 53,
+    "upper": 36,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=53&k=6"
+  },
+  {
+    "n": 54,
+    "k": 4,
+    "lower": 39,
+    "source": "target",
+    "record": 60,
+    "witness_length": 54,
+    "upper": 39,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=54&k=4"
+  },
+  {
+    "n": 54,
+    "k": 6,
+    "lower": 34,
+    "source": "repeated",
+    "record": 140,
+    "witness_length": 54,
+    "upper": 37,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=54&k=6"
+  },
+  {
+    "n": 55,
+    "k": 4,
+    "lower": 39,
+    "source": "target",
+    "record": 62,
+    "witness_length": 55,
+    "upper": 40,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=4"
+  },
+  {
+    "n": 55,
+    "k": 5,
+    "lower": 37,
+    "source": "repeated",
+    "record": 142,
+    "witness_length": 55,
+    "upper": 39,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=55&k=5"
+  },
+  {
+    "n": 56,
+    "k": 4,
+    "lower": 40,
+    "source": "target",
+    "record": 64,
+    "witness_length": 56,
+    "upper": 40,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=56&k=4"
+  },
+  {
+    "n": 57,
+    "k": 4,
+    "lower": 41,
+    "source": "target",
+    "record": 67,
+    "witness_length": 57,
+    "upper": 41,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=57&k=4"
+  },
+  {
+    "n": 57,
+    "k": 6,
+    "lower": 36,
+    "source": "repeated",
+    "record": 149,
+    "witness_length": 57,
+    "upper": 40,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=57&k=6"
+  },
+  {
+    "n": 58,
+    "k": 4,
+    "lower": 42,
+    "source": "target",
+    "record": 70,
+    "witness_length": 58,
+    "upper": 42,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=58&k=4"
+  },
+  {
+    "n": 58,
+    "k": 6,
+    "lower": 37,
+    "source": "repeated",
+    "record": 152,
+    "witness_length": 58,
+    "upper": 40,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=58&k=6"
+  },
+  {
+    "n": 59,
+    "k": 4,
+    "lower": 43,
+    "source": "target",
+    "record": 73,
+    "witness_length": 59,
+    "upper": 43,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=59&k=4"
+  },
+  {
+    "n": 59,
+    "k": 5,
+    "lower": 40,
+    "source": "repeated",
+    "record": 154,
+    "witness_length": 59,
+    "upper": 42,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=59&k=5"
+  },
+  {
+    "n": 60,
+    "k": 4,
+    "lower": 44,
+    "source": "target",
+    "record": 76,
+    "witness_length": 60,
+    "upper": 44,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=60&k=4"
+  },
+  {
+    "n": 62,
+    "k": 5,
+    "lower": 41,
+    "source": "repeated",
+    "record": 157,
+    "witness_length": 60,
+    "upper": 44,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=62&k=5"
+  },
+  {
+    "n": 62,
+    "k": 6,
+    "lower": 39,
+    "source": "repeated",
+    "record": 158,
+    "witness_length": 60,
+    "upper": 43,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=62&k=6"
+  },
+  {
+    "n": 63,
+    "k": 5,
+    "lower": 41,
+    "source": "target",
+    "record": 68,
+    "witness_length": 63,
+    "upper": 45,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=63&k=5"
+  },
+  {
+    "n": 64,
+    "k": 4,
+    "lower": 44,
+    "source": "target",
+    "record": 76,
+    "witness_length": 60,
+    "upper": 48,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=64&k=4"
+  },
+  {
+    "n": 64,
+    "k": 5,
+    "lower": 41,
+    "source": "target",
+    "record": 71,
+    "witness_length": 64,
+    "upper": 46,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=64&k=5"
+  },
+  {
+    "n": 64,
+    "k": 6,
+    "lower": 40,
+    "source": "target",
+    "record": 66,
+    "witness_length": 64,
+    "upper": 44,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=64&k=6"
+  },
+  {
+    "n": 65,
+    "k": 6,
+    "lower": 40,
+    "source": "target",
+    "record": 75,
+    "witness_length": 65,
+    "upper": 45,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=65&k=6"
+  },
+  {
+    "n": 66,
+    "k": 5,
+    "lower": 44,
+    "source": "target",
+    "record": 77,
+    "witness_length": 66,
+    "upper": 48,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=66&k=5"
+  },
+  {
+    "n": 69,
+    "k": 6,
+    "lower": 43,
+    "source": "target",
+    "record": 78,
+    "witness_length": 69,
+    "upper": 48,
+    "upper_url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=69&k=6"
+  }
+]
