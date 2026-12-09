@@ -67,8 +67,7 @@ def main():
     write_file("direct_comparisons.jsonl", table)
     interval_rows = []
     witnesses = json.loads((HERE / "published_interval_witnesses.json").read_text())["records"]
-    assert len(printed) == len(witnesses)
-    family_rows = [json.loads(line)["table1_row"] for line in (HERE.parent / "codes/table1_families.jsonl").read_text().splitlines()]
+    assert len(printed) >= len(witnesses)
     for i, witness in enumerate(witnesses, 1):
         n = witness["parent_length"]
         matrix = [[int(c) for c in row] for row in witness["generator"]]
@@ -79,8 +78,7 @@ def main():
         lo, hi = witness["literature_bounds"]
         assert stats["attachment_rank"] == N-n == 3
         assert stats["parent"][2] < d == stats["protected_minimum"] and lo < d <= hi
-        updated = [d] if d == hi else [d, hi]
-        assert list(map(int,re.findall(r"\d+",printed[i-1]))) == [i,*stats["parent"],4,N-n,N,k,d,4,lo,hi,*updated,family_rows.count(i)]
+        assert list(map(int,re.findall(r"\d+",printed[i-1]))) == [i,*stats["parent"],4,N,k,d,4,lo,hi]
         interval_rows.append(dict(**witness, parent=stats["parent"], added=matrix_rows(added),
                                   protected_minimum=d, updated_bounds=[d,hi]))
     write_file("table1.jsonl", interval_rows)

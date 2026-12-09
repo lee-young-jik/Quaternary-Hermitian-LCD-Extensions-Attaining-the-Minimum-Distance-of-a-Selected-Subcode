@@ -14,9 +14,15 @@ Rebuild the catalogs with `python3 parent_rule/export_codes.py` (Python 3 and Nu
 
 ## Search through length 60
 
-[Extension generators and comparison sources](codes/length60_extensions.jsonl) give one verified generator per retained parameter pair. The last three symbols in each row form the appended block. The field `reported_in_comparison_table` selects the 8 rows compared directly with Appendix A of Abdukhalikov, Ho and Shat (2026). The two comparison tables overlap at (30,8). For that pair, the Hermitian LCD interval 15–17 becomes 16–17. The status field distinguishes cases matched by a checked reference construction from those for which we found no same-parameter entry in the direct-comparison appendix. Run `python3 parent_rule/verify_length60_extensions.py` to check the parent, protected and output distances and the Hermitian LCD condition.
+[Extension generators and comparison sources](codes/length60_extensions.jsonl) give one verified generator per retained parameter pair. The last three symbols in each row form the appended block. The field `reported_in_comparison_table` selects the 8 rows compared directly with Appendix A of Abdukhalikov, Ho and Shat (2026). The comparisons appear in one manuscript table. At (30,8), the Hermitian LCD interval 15–17 becomes 16–17. The status field distinguishes cases matched by a checked reference construction from those for which we found no same-parameter entry in the direct-comparison appendix. Run `python3 parent_rule/verify_length60_extensions.py` to check the parent, protected and output distances and the Hermitian LCD condition.
 
 [Coverage](n60_search/coverage.json) records the finite block trials by length and dimension. [Comparison bounds](n60_search/comparison.json) and [checks on published generators](n60_search/reference_checks.json) describe the reference values used for screening. In the latter file, coordinate indices start at zero in the recorded source generator. The search certifies the displayed protected subcode; maximum distance among all eligible subcodes was checked separately for the original 78 inputs.
+
+## Search beyond length 60
+
+[Three-column extensions](codes/length-over-60-extensions.jsonl) give the best verified generator found for each of 106 output length–dimension pairs beyond length 60. Their last three columns form the appended blocks. The search baseline in that file is internal to the campaign. The [additional length-60 results](codes/additional-rank-three-extensions.json) also record the reference check for each trial.
+
+[Two optimal dimension-four families](codes/simplex-optimal-families.json) retain the original appended blocks and add \(t\) projective simplex blocks to the parents. Every nonzero message gains \(64t\) in weight. The simplex Gram matrix vanishes and the appended block retains its kernel, so the protected and output distances increase together. The Griesmer sum increases by \(85t\) at dimension four, preserving the optimality certificates. The file gives explicit examples for \(t=1,2\). For the simplex block and its Gram identity see [Optimal Quaternary Hermitian LCD Codes](https://doi.org/10.3390/e26050373).
 
 ## GitHub upload contents
 
