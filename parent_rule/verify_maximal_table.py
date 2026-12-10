@@ -50,15 +50,18 @@ def main():
                 assert "[" + ",".join(map(str, record[key])) + "]" in line
             current = record["published_hermitian_lcd"]
             cell = line.split(" & ")[-1].removesuffix(r"\\")
-            if current is None:
-                assert cell == "---"
-            elif current["upper"] is None:
-                assert cell.startswith(r"$\ge " + str(current["lower"]) + "$")
-            else:
-                assert cell.startswith(f"{current['lower']}--{current['upper']}")
+            N, k, d = record["output"]
+            lo, hi = current["lower"], current["upper"]
+            assert lo < d <= hi and current["interval_source"]
+            assert cell == rf"${lo}\le d_4^{{H}}({N},{k})\le {hi}$~\cite[Table~6]{{araya-harada}}"
             assert (r"\dagger" in line) == record["dagger"]
+        archive = [json.loads(line) for line in (HERE.parent / "codes/maximal_extensions.jsonl").read_text().splitlines()]
+        indexed = {record["construction_id"]: record for record in archive}
+        for row in rows:
+            assert indexed[row["construction_id"]] == {k: v for k, v in row.items() if k != "table1_row"}
+        for record in archive:
             check(record, checker)
-    print(f"Verified {len(rows)} rows, including each protected maximum and dagger.")
+    print(f"Verified {len(rows)} cited intervals and {len(archive)} maximal-subcode constructions.")
 
 
 if __name__ == "__main__":
