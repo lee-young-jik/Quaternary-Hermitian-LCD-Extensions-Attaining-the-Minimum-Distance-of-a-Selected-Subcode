@@ -48,17 +48,19 @@ def main():
             assert record["table1_row"] == i and line.startswith(f"{i} & ")
             for key in ["parent", "output"]:
                 assert "[" + ",".join(map(str, record[key])) + "]" in line
-            current = record["published_hermitian_lcd"]
-            cell = line.split(" & ")[-1].removesuffix(r"\\")
+            comp = record["literature_comparator"]
             N, k, d = record["output"]
-            lo, hi = current["lower"], current["upper"]
-            assert lo < d <= hi and current["interval_source"]
-            assert cell == rf"${lo}\le d_4^{{H}}({N},{k})\le {hi}$~\cite[Table~6]{{araya-harada}}"
+            m, dim, lower = comp["parameters"]
+            upper = record["linear_upper_bound"]
+            assert dim == k and N - m == comp["zero_coordinates"] >= 0 and lower < d <= upper
+            cell = line.split(" & ")[-1]
+            assert cell.startswith(f"${lower}" + r"\text{--}" + str(upper))
+            assert comp["reference"] in cell and f"Table~{comp['table']}" in cell
             assert (r"\dagger" in line) == record["dagger"]
         archive = [json.loads(line) for line in (HERE.parent / "codes/maximal_extensions.jsonl").read_text().splitlines()]
         indexed = {record["construction_id"]: record for record in archive}
         for row in rows:
-            assert indexed[row["construction_id"]] == {k: v for k, v in row.items() if k != "table1_row"}
+            assert indexed[row["construction_id"]] == {k: v for k, v in row.items() if k not in ("table1_row", "literature_comparator")}
         for record in archive:
             check(record, checker)
     print(f"Verified {len(rows)} cited intervals and {len(archive)} maximal-subcode constructions.")
