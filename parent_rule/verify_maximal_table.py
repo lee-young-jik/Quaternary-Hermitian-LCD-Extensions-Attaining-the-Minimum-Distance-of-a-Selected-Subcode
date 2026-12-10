@@ -54,8 +54,8 @@ def main():
             upper = record["linear_upper_bound"]
             assert dim == k and N - m == comp["zero_coordinates"] >= 0 and lower < d <= upper
             cell = line.split(" & ")[-1]
-            assert cell.startswith(f"${lower}" + r"\text{--}" + str(upper))
-            assert comp["reference"] in cell and f"Table~{comp['table']}" in cell
+            expected = f"{lower}--{upper}" + r"~\cite{" + comp["reference"] + "}"
+            assert cell.removesuffix(r"\\") == expected
             assert (r"\dagger" in line) == record["dagger"]
         archive = [json.loads(line) for line in (HERE.parent / "codes/maximal_extensions.jsonl").read_text().splitlines()]
         indexed = {record["construction_id"]: record for record in archive}

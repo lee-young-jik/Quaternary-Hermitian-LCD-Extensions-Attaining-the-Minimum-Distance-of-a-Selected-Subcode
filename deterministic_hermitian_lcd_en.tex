@@ -280,45 +280,47 @@ Combining~\eqref{eq:length} and the column count in Section~\ref{sec:columns} wi
 
 
 \section{Hermitian LCD extensions and distance bounds}\label{sec:results}
-We verified 23 extensions attaining the distance of a maximizing eligible subcode. Their generators are available in the repository. Table~\ref{tab:attained} compares their distances with Hermitian LCD codes in the cited literature. The four direct comparisons use published codes of the same length and dimension. For the other comparisons, $(+t)$ indicates that we append $t$ zero coordinates to the reference code. This preserves its dimension, distance and Hermitian Gram matrix.
+We verified 23 extensions attaining the distance of a maximizing eligible subcode. Their generators are available in the repository. Table~\ref{tab:attained} compares their distances with Hermitian LCD codes in the cited literature. Rows 1, 9, 13 and 19 compare published codes of the same length and dimension. In the other rows we extend the cited Hermitian LCD code to the output length by appending zeros, preserving its dimension, distance and Hermitian Gram matrix.
 \begin{center}
 
 \captionof{table}{Distances obtained and cited comparison intervals $L$--$U$. Each extension has distance greater than $L$. A dagger marks equality with $U$.}\label{tab:attained}
 \medskip
 \renewcommand{\arraystretch}{1.10}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rccc@{}}
-\toprule No. & Parent & Hermitian LCD code obtained & Current / reference bounds\\
+\toprule No. & Parent & Hermitian LCD code obtained & Current\\
 \midrule
-1 & $[27,8,13]_4$ & $[30,8,16]^H_4$ & $15\text{--}17$~\cite[Table~6]{araya-harada}\\
-2 & $[26,7,14]_4$ & $[31,7,17]^H_4$ & $16\text{--}19\,({+}1)$~\cite[Table~6]{araya-harada}\,\cite{codetables}\\
-3 & $[27,7,15]_4$ & $[32,7,18]^H_4$ & $16\text{--}20\,({+}2)$~\cite[Table~6]{araya-harada}\,\cite{codetables}\\
-4 & $[26,4,16]_4$ & $[37,4,26]^H_4\,{}^{\dagger}$ & $24\text{--}26\,({+}2)$~\cite[Table~A7]{ahs}\,\cite{codetables}\\
-5 & $[33,6,20]_4$ & $[39,6,24]^H_4$ & $21\text{--}26\,({+}3)$~\cite[Table~A4]{ahs}\,\cite{codetables}\\
-6 & $[44,8,27]_4$ & $[47,8,28]^H_4$ & $25\text{--}30\,({+}2)$~\cite[Table~A5]{ahs}\,\cite{codetables}\\
-7 & $[43,9,23]_4$ & $[47,9,26]^H_4$ & $23\text{--}29\,({+}2)$~\cite[Table~A5]{ahs}\,\cite{codetables}\\
-8 & $[44,9,24]_4$ & $[49,9,27]^H_4$ & $23\text{--}31\,({+}4)$~\cite[Table~A5]{ahs}\,\cite{codetables}\\
-9 & $[36,4,24]_4$ & $[50,4,36]^H_4\,{}^{\dagger}$ & $30\text{--}36$~\cite[Table~A2]{ahs}\,\cite{codetables}\\
-10 & $[40,4,28]_4$ & $[52,4,37]^H_4\,{}^{\dagger}$ & $30\text{--}37\,({+}2)$~\cite[Table~A2]{ahs}\,\cite{codetables}\\
-11 & $[41,4,29]_4$ & $[53,4,38]^H_4\,{}^{\dagger}$ & $30\text{--}38\,({+}3)$~\cite[Table~A2]{ahs}\,\cite{codetables}\\
-12 & $[48,6,31]_4$ & $[53,6,34]^H_4$ & $30\text{--}36\,({+}4)$~\cite[Table~A7]{ahs}\,\cite{codetables}\\
-13 & $[39,4,24]_4$ & $[54,4,39]^H_4\,{}^{\dagger}$ & $36\text{--}39$~\cite[Table~A6]{ahs}\,\cite{codetables}\\
-14 & $[51,6,33]_4$ & $[56,6,37]^H_4$ & $34\text{--}39\,({+}1)$~\cite[Table~A5]{ahs}\,\cite{codetables}\\
-15 & $[52,6,34]_4$ & $[58,6,38]^H_4$ & $34\text{--}40\,({+}3)$~\cite[Table~A5]{ahs}\,\cite{codetables}\\
-16 & $[53,5,36]_4$ & $[60,5,41]^H_4$ & $37\text{--}43\,({+}5)$~\cite[Table~A5]{ahs}\,\cite{codetables}\\
-17 & $[54,7,33]_4$ & $[60,7,37]^H_4$ & $32\text{--}40\,({+}6)$~\cite[Table~A6]{ahs}\,\cite{codetables}\\
-18 & $[55,6,35]_4$ & $[62,6,40]^H_4$ & $34\text{--}43\,({+}7)$~\cite[Table~A5]{ahs}\,\cite{codetables}\\
-19 & $[56,8,32]_4$ & $[63,8,37]^H_4$ & $36\text{--}42$~\cite[Table~A7]{ahs}\,\cite{codetables}\\
-20 & $[57,6,36]_4$ & $[64,6,41]^H_4$ & $40\text{--}44\,({+}1)$~\cite[Table~A7]{ahs}\,\cite{codetables}\\
-21 & $[58,6,37]_4$ & $[65,6,42]^H_4$ & $40\text{--}45\,({+}2)$~\cite[Table~A7]{ahs}\,\cite{codetables}\\
-22 & $[59,6,38]_4$ & $[67,6,43]^H_4$ & $40\text{--}47\,({+}4)$~\cite[Table~A7]{ahs}\,\cite{codetables}\\
-23 & $[68,8,39]_4$ & $[76,8,45]^H_4$ & $36\text{--}52\,({+}13)$~\cite[Table~A7]{ahs}\,\cite{codetables}\\
+1 & $[27,8,13]_4$ & $[30,8,16]^H_4$ & 15--17~\cite{araya-harada}\\
+2 & $[26,7,14]_4$ & $[31,7,17]^H_4$ & 16--19~\cite{araya-harada}\\
+3 & $[27,7,15]_4$ & $[32,7,18]^H_4$ & 16--20~\cite{araya-harada}\\
+4 & $[26,4,16]_4$ & $[37,4,26]^H_4\,{}^{\dagger}$ & 24--26~\cite{ahs}\\
+5 & $[33,6,20]_4$ & $[39,6,24]^H_4$ & 21--26~\cite{ahs}\\
+6 & $[44,8,27]_4$ & $[47,8,28]^H_4$ & 25--30~\cite{ahs}\\
+7 & $[43,9,23]_4$ & $[47,9,26]^H_4$ & 23--29~\cite{ahs}\\
+8 & $[44,9,24]_4$ & $[49,9,27]^H_4$ & 23--31~\cite{ahs}\\
+9 & $[36,4,24]_4$ & $[50,4,36]^H_4\,{}^{\dagger}$ & 30--36~\cite{ahs}\\
+10 & $[40,4,28]_4$ & $[52,4,37]^H_4\,{}^{\dagger}$ & 30--37~\cite{ahs}\\
+11 & $[41,4,29]_4$ & $[53,4,38]^H_4\,{}^{\dagger}$ & 30--38~\cite{ahs}\\
+12 & $[48,6,31]_4$ & $[53,6,34]^H_4$ & 30--36~\cite{ahs}\\
+13 & $[39,4,24]_4$ & $[54,4,39]^H_4\,{}^{\dagger}$ & 36--39~\cite{ahs}\\
+14 & $[51,6,33]_4$ & $[56,6,37]^H_4$ & 34--39~\cite{ahs}\\
+15 & $[52,6,34]_4$ & $[58,6,38]^H_4$ & 34--40~\cite{ahs}\\
+16 & $[53,5,36]_4$ & $[60,5,41]^H_4$ & 37--43~\cite{ahs}\\
+17 & $[54,7,33]_4$ & $[60,7,37]^H_4$ & 32--40~\cite{ahs}\\
+18 & $[55,6,35]_4$ & $[62,6,40]^H_4$ & 34--43~\cite{ahs}\\
+19 & $[56,8,32]_4$ & $[63,8,37]^H_4$ & 36--42~\cite{ahs}\\
+20 & $[57,6,36]_4$ & $[64,6,41]^H_4$ & 40--44~\cite{ahs}\\
+21 & $[58,6,37]_4$ & $[65,6,42]^H_4$ & 40--45~\cite{ahs}\\
+22 & $[59,6,38]_4$ & $[67,6,43]^H_4$ & 40--47~\cite{ahs}\\
+23 & $[68,8,39]_4$ & $[76,8,45]^H_4$ & 36--52~\cite{ahs}\\
 \bottomrule
 \end{tabular*}
 \end{center}
 
+In the Current column, the cited Hermitian LCD source gives the reference for $L$. Row 1 uses both endpoints of Araya and Harada's interval. In rows 2--23, $U$ is Grassl's upper bound for all quaternary linear codes at the output length and dimension~\cite{codetables}. Every quaternary Hermitian LCD code belongs to that class.
+
 For each of the 23 parents, we first determined the largest $d(B)$ among its eligible subcodes. We then chose columns that vanish on a maximizing $B$, supply the missing weight in every direction, and give a nonsingular Hermitian Gram matrix. We verified the minimum distance of the parent, of $B$, and of the extension by enumerating codewords. To check maximality, we tested whether any subspace of dimension $k-3$ has all its nonzero words outside the parent hull and of weight greater than $d(B)$. In a reduced row-echelon basis search, a partial span containing a hull word or a word of weight at most $d(B)$ can be discarded. No larger eligible distance was possible in any of these parents.
 
-At $(30,8)$ the distance rises from the published lower bound 15 to 16, narrowing the interval 15--17 to 16--17~\cite[Table~6]{araya-harada}. At $(50,4)$, $(54,4)$ and $(63,8)$, our distances of 36, 39 and 37 exceed the respective distances 30, 36 and 36 of the codes in Tables A2, A6 and A7 of~\cite{ahs}. The first two meet the quaternary linear upper bounds~\cite{codetables}. In each remaining row, $L$ is the distance of the specified reference code after zero extension. These comparisons establish gains over those explicit constructions. The upper endpoint $U$ is taken from the quaternary linear bounds~\cite{codetables}, except in row 1, where the cited Hermitian LCD table gives both endpoints.
+At $(30,8)$ the distance rises from the published lower bound 15 to 16, narrowing the interval 15--17 to 16--17~\cite[Table~6]{araya-harada}. At $(50,4)$, $(54,4)$ and $(63,8)$, our distances of 36, 39 and 37 exceed the respective distances 30, 36 and 36 of the codes in Tables A2, A6 and A7 of~\cite{ahs}. The first two meet the quaternary linear upper bounds~\cite{codetables}. In each remaining row, $L$ is the distance of the specified reference code after zero extension. These comparisons establish gains over those explicit constructions.
 
 \section{Conclusion}\label{sec:conclusion}
 For every eligible parent, we can preserve the weights in a selected subcode $B$ and extend the parent to a Hermitian LCD code of minimum distance exactly $d(B)$. The lightest word in each coset determines how much weight the new columns must supply. This also gives a lower bound on the number of columns, attained by the five-column extension in Example~\ref{sec:rankthree}. At dimension four, the codes of lengths 37, 50, 52, 53, and 54 attain minimum distances 26, 36, 37, 38, and 39, respectively. Each distance meets the quaternary linear upper bound for that length and dimension~\cite{codetables}.
