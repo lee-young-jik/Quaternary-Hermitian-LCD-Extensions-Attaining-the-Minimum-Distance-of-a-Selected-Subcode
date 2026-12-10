@@ -280,10 +280,10 @@ Combining~\eqref{eq:length} and the column count in Section~\ref{sec:columns} wi
 
 
 \section{Hermitian LCD extensions and distance bounds}\label{sec:results}
-We verified 23 extensions attaining the distance of a maximizing eligible subcode. Their generators are available in the repository. Table~\ref{tab:attained} compares their distances with Hermitian LCD codes in the cited literature. Rows 1, 9, 13 and 19 compare published codes of the same length and dimension. In the other rows we extend the cited Hermitian LCD code to the output length by appending zeros, preserving its dimension, distance and Hermitian Gram matrix.
+Table~\ref{tab:attained} lists the 23 Hermitian LCD codes obtained by our construction. \emph{No.} identifies each construction. \emph{Parent} gives the length, dimension and minimum distance of the starting code. \emph{Hermitian LCD code obtained} gives the same three parameters after columns are appended. The increase in length is the number of appended columns. \emph{Current} gives the lower and upper bounds used for comparison at the new length and dimension. For example, in row 1 we append three columns to a $[27,8,13]_4$ parent and obtain distance 16 within the published range 15--17.
 \begin{center}
 
-\captionof{table}{Distances obtained and cited comparison intervals $L$--$U$. Each extension has distance greater than $L$. A dagger marks equality with $U$.}\label{tab:attained}
+\captionof{table}{Quaternary Hermitian LCD codes constructed from the listed parents. A dagger marks a code whose minimum distance attains the upper bound.}\label{tab:attained}
 \medskip
 \renewcommand{\arraystretch}{1.10}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rccc@{}}
@@ -316,11 +316,11 @@ We verified 23 extensions attaining the distance of a maximizing eligible subcod
 \end{tabular*}
 \end{center}
 
-In the Current column, the cited Hermitian LCD source gives the reference for $L$. Row 1 uses both endpoints of Araya and Harada's interval. In rows 2--23, $U$ is Grassl's upper bound for all quaternary linear codes at the output length and dimension~\cite{codetables}. Every quaternary Hermitian LCD code belongs to that class.
+The first number in \emph{Current} is the distance of the cited Hermitian LCD code. In rows 1, 9, 13 and 19, it has the same length and dimension as our code. In the other rows, appending zero coordinates gives a reference code of the required length with the same distance. The second number in row 1 comes from Araya and Harada's Hermitian LCD table~\cite[Table~6]{araya-harada}. In rows 2--23 it comes from Grassl's upper bound for all quaternary linear codes of the indicated length and dimension~\cite{codetables}.
 
 For each of the 23 parents, we first determined the largest $d(B)$ among its eligible subcodes. We then chose columns that vanish on a maximizing $B$, supply the missing weight in every direction, and give a nonsingular Hermitian Gram matrix. We verified the minimum distance of the parent, of $B$, and of the extension by enumerating codewords. To check maximality, we tested whether any subspace of dimension $k-3$ has all its nonzero words outside the parent hull and of weight greater than $d(B)$. In a reduced row-echelon basis search, a partial span containing a hull word or a word of weight at most $d(B)$ can be discarded. No larger eligible distance was possible in any of these parents.
 
-At $(30,8)$ the distance rises from the published lower bound 15 to 16, narrowing the interval 15--17 to 16--17~\cite[Table~6]{araya-harada}. At $(50,4)$, $(54,4)$ and $(63,8)$, our distances of 36, 39 and 37 exceed the respective distances 30, 36 and 36 of the codes in Tables A2, A6 and A7 of~\cite{ahs}. The first two meet the quaternary linear upper bounds~\cite{codetables}. In each remaining row, $L$ is the distance of the specified reference code after zero extension. These comparisons establish gains over those explicit constructions.
+At $(30,8)$ the distance rises from the published lower bound 15 to 16, narrowing the interval 15--17 to 16--17~\cite[Table~6]{araya-harada}. At $(50,4)$, $(54,4)$ and $(63,8)$, our distances of 36, 39 and 37 exceed the respective distances 30, 36 and 36 of the codes in Tables A2, A6 and A7 of~\cite{ahs}. The first two meet the quaternary linear upper bounds~\cite{codetables}.
 
 \section{Conclusion}\label{sec:conclusion}
 For every eligible parent, we can preserve the weights in a selected subcode $B$ and extend the parent to a Hermitian LCD code of minimum distance exactly $d(B)$. The lightest word in each coset determines how much weight the new columns must supply. This also gives a lower bound on the number of columns, attained by the five-column extension in Example~\ref{sec:rankthree}. At dimension four, the codes of lengths 37, 50, 52, 53, and 54 attain minimum distances 26, 36, 37, 38, and 39, respectively. Each distance meets the quaternary linear upper bound for that length and dimension~\cite{codetables}.
