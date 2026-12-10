@@ -4,7 +4,7 @@
 
 ## Table 1
 
-[The catalog](codes/table1.jsonl) contains one generator per printed row, in order. The parent occupies the first `parent[0]` coordinates. The remaining columns form the appended rank-three block. Symbols 2 and 3 denote ω and ω². Each record includes the output parameters, the maximum eligible subcode distance, the comparison interval and its provenance, and the source for the upper bound. A dagger in the manuscript marks equality with that upper bound. Some lower endpoints come from a construction in this study, as specified in the manuscript and catalog.
+[The catalog](codes/table1.jsonl) contains one generator per printed row, in order. The parent occupies the first `parent[0]` coordinates. The remaining columns form the appended rank-three block. Symbols 2 and 3 denote ω and ω². Each record identifies the directly reported Hermitian LCD bound at matching parameters, when verified. A null entry corresponds to a dash in Current. The separate linear upper bound certifies the dagger when attained.
 
 Run `python3 parent_rule/verify_maximal_table.py` with Python 3, NumPy and a C++17 compiler. The verifier enumerates all messages to check the parent, protected and extended minimum distances and the Hermitian Gram rank. It then checks that no codimension-three subspace disjoint from the parent hull has larger minimum distance. All printed parameters, intervals and dagger marks are compared with the catalog.
 

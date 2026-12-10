@@ -30,8 +30,8 @@ def check(record, checker):
     weights[hull] = 0
     data = f"{k} {target}\n" + " ".join(map(str, weights))
     subprocess.run([checker], input=data, text=True, check=True)
-    lower, upper = record["literature_bounds"]
-    assert lower < target <= upper and record["dagger"] == (target == upper)
+    upper = record["linear_upper_bound"]
+    assert target <= upper and record["dagger"] == (target == upper)
 
 
 def main():
@@ -48,7 +48,14 @@ def main():
             assert record["table1_row"] == i and line.startswith(f"{i} & ")
             for key in ["parent", "output"]:
                 assert "[" + ",".join(map(str, record[key])) + "]" in line
-            assert "--".join(map(str, record["literature_bounds"])) in line
+            current = record["published_hermitian_lcd"]
+            cell = line.split(" & ")[-1].removesuffix(r"\\")
+            if current is None:
+                assert cell == "---"
+            elif current["upper"] is None:
+                assert cell.startswith(r"$\ge " + str(current["lower"]) + "$")
+            else:
+                assert cell.startswith(f"{current['lower']}--{current['upper']}")
             assert (r"\dagger" in line) == record["dagger"]
             check(record, checker)
     print(f"Verified {len(rows)} rows, including each protected maximum and dagger.")
