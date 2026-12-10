@@ -1,7 +1,12 @@
 name = "hermitian_lcd_certificates"
 version = "0.1.0"
+defaultTargets = ["PaperProofs"]
 
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
 rev = "v4.29.0-rc6"
+
+[[lean_lib]]
+name = "PaperProofs"
+roots = ["PackedWeight", "Profile", "Quantum"]

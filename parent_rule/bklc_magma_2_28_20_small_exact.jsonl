@@ -1,0 +1,288 @@
+{"n": 4, "k": 4, "parent_distance": 1, "maximum_eligible_distance": 4, "status": "verified_maximum_extension", "output": [12, 4, 4], "protected_basis_messages": [[1, 1, 1, 1]], "suffix": [[0, 0, 0, 0, 1, 1, 1, 1], [0, 0, 1, 1, 1, 1, 0, 0], [1, 1, 2, 2, 0, 0, 0, 0], [1, 1, 3, 3, 0, 0, 1, 1]]}
+{"n": 5, "k": 4, "parent_distance": 2, "maximum_eligible_distance": 5, "status": "verified_maximum_extension", "output": [13, 4, 5], "protected_basis_messages": [[1, 2, 1, 1]], "suffix": [[0, 0, 1, 1, 1, 1, 0, 0], [0, 0, 0, 0, 2, 2, 1, 1], [1, 1, 2, 2, 0, 0, 0, 0], [1, 1, 3, 3, 2, 2, 2, 2]]}
+{"n": 5, "k": 5, "parent_distance": 1, "maximum_eligible_distance": 4, "status": "verified_maximum_extension", "output": [13, 5, 4], "protected_basis_messages": [[1, 0, 3, 2, 1], [0, 1, 1, 1, 1]], "suffix": [[0, 0, 0, 0, 1, 1, 1, 1], [0, 0, 1, 1, 1, 1, 0, 0], [1, 1, 1, 1, 0, 0, 0, 0], [3, 3, 1, 1, 0, 0, 2, 2], [2, 2, 1, 1, 1, 1, 2, 2]]}
+{"n": 6, "k": 4, "parent_distance": 2, "maximum_eligible_distance": 5, "status": "verified_maximum_extension", "output": [14, 4, 5], "protected_basis_messages": [[1, 2, 1, 1]], "suffix": [[0, 0, 1, 1, 1, 1, 0, 0], [0, 0, 0, 0, 2, 2, 1, 1], [1, 1, 2, 2, 0, 0, 0, 0], [1, 1, 3, 3, 2, 2, 2, 2]]}
+{"n": 6, "k": 5, "parent_distance": 2, "maximum_eligible_distance": 4, "status": "verified_maximum_extension", "output": [11, 5, 4], "protected_basis_messages": [[1, 0, 1, 0, 1], [0, 1, 1, 1, 0]], "suffix": [[0, 0, 0, 1, 1], [0, 1, 1, 0, 0], [1, 2, 2, 0, 0], [1, 3, 3, 0, 0], [1, 2, 2, 1, 1]]}
+{"n": 6, "k": 6, "parent_distance": 1, "maximum_eligible_distance": 4, "status": "verified_maximum_extension", "output": [14, 6, 4], "protected_basis_messages": [[1, 0, 0, 2, 3, 1], [0, 1, 0, 3, 2, 1], [0, 0, 1, 1, 1, 1]], "suffix": [[0, 0, 0, 0, 1, 1, 1, 1], [0, 0, 1, 1, 1, 1, 0, 0], [1, 1, 0, 0, 1, 1, 0, 0], [1, 1, 2, 2, 0, 0, 3, 3], [1, 1, 3, 3, 0, 0, 2, 2], [1, 1, 1, 1, 1, 1, 1, 1]]}
+{"n": 7, "k": 4, "parent_distance": 3, "maximum_eligible_distance": 7, "status": "verified_maximum_extension", "output": [15, 4, 7], "protected_basis_messages": [[1, 1, 1, 1]], "suffix": [[0, 0, 0, 0, 1, 1, 1, 1], [0, 0, 1, 1, 1, 1, 0, 0], [1, 1, 3, 3, 3, 3, 0, 0], [1, 1, 2, 2, 3, 3, 1, 1]]}
+{"n": 7, "k": 5, "parent_distance": 2, "maximum_eligible_distance": 4, "status": "verified_maximum_extension", "output": [12, 5, 4], "protected_basis_messages": [[1, 0, 1, 0, 1], [0, 1, 1, 1, 0]], "suffix": [[0, 0, 0, 1, 1], [0, 1, 1, 0, 0], [1, 2, 2, 0, 0], [1, 3, 3, 0, 0], [1, 2, 2, 1, 1]]}
+{"n": 7, "k": 6, "parent_distance": 2, "maximum_eligible_distance": 4, "status": "verified_maximum_extension", "output": [13, 6, 4], "protected_basis_messages": [[1, 0, 0, 0, 1, 1], [0, 1, 0, 1, 0, 1], [0, 0, 1, 1, 1, 0]], "suffix": [[0, 0, 1, 1, 0, 0], [1, 1, 0, 0, 0, 0], [1, 1, 1, 1, 0, 0], [2, 2, 0, 0, 1, 1], [3, 3, 1, 1, 1, 1], [3, 3, 0, 0, 1, 1]]}
+{"n": 8, "k": 4, "parent_distance": 4, "maximum_eligible_distance": 8, "status": "verified_maximum_extension", "output": [16, 4, 8], "protected_basis_messages": [[1, 3, 1, 1]], "suffix": [[0, 0, 1, 1, 0, 0, 1, 1], [1, 1, 1, 1, 0, 0, 0, 0], [3, 3, 1, 1, 1, 1, 0, 0], [0, 0, 3, 3, 1, 1, 1, 1]]}
+{"n": 8, "k": 5, "parent_distance": 3, "maximum_eligible_distance": 6, "status": "verified_maximum_extension", "output": [16, 5, 6], "protected_basis_messages": [[1, 0, 3, 0, 1], [0, 1, 2, 1, 0]], "suffix": [[1, 1, 1, 1, 0, 0, 0, 0], [3, 3, 0, 0, 1, 1, 0, 0], [2, 2, 1, 1, 2, 2, 1, 1], [0, 0, 2, 2, 2, 2, 2, 2], [0, 0, 2, 2, 1, 1, 3, 3]]}
+{"n": 8, "k": 6, "parent_distance": 2, "maximum_eligible_distance": 4, "status": "verified_maximum_extension", "output": [14, 6, 4], "protected_basis_messages": [[1, 0, 0, 0, 1, 1], [0, 1, 0, 1, 0, 1], [0, 0, 1, 1, 1, 0]], "suffix": [[0, 0, 1, 1, 0, 0], [1, 1, 0, 0, 0, 0], [1, 1, 1, 1, 0, 0], [2, 2, 0, 0, 1, 1], [3, 3, 1, 1, 1, 1], [3, 3, 0, 0, 1, 1]]}
+{"n": 9, "k": 4, "parent_distance": 5, "maximum_eligible_distance": 9, "status": "verified_maximum_extension", "output": [17, 4, 9], "protected_basis_messages": [[1, 1, 1, 1]], "suffix": [[0, 0, 1, 1, 0, 0, 1, 1], [1, 1, 0, 0, 1, 1, 0, 0], [0, 0, 0, 0, 3, 3, 1, 1], [1, 1, 1, 1, 2, 2, 0, 0]]}
+{"n": 9, "k": 5, "parent_distance": 4, "maximum_eligible_distance": 7, "status": "verified_maximum_extension", "output": [17, 5, 7], "protected_basis_messages": [[1, 0, 3, 0, 1], [0, 1, 2, 1, 0]], "suffix": [[0, 0, 1, 1, 0, 0, 1, 1], [1, 1, 3, 3, 1, 1, 0, 0], [3, 3, 2, 2, 0, 0, 1, 1], [0, 0, 0, 0, 1, 1, 2, 2], [2, 2, 0, 0, 0, 0, 2, 2]]}
+{"n": 9, "k": 6, "parent_distance": 3, "maximum_eligible_distance": 6, "status": "verified_maximum_extension", "output": [16, 6, 6], "protected_basis_messages": [[1, 0, 0, 0, 2, 1], [0, 1, 0, 2, 1, 1], [0, 0, 1, 1, 1, 0]], "suffix": [[0, 1, 1, 1, 1, 0, 0], [1, 2, 2, 0, 0, 0, 0], [0, 0, 0, 2, 2, 1, 1], [1, 3, 3, 0, 0, 3, 3], [1, 3, 3, 2, 2, 2, 2], [2, 0, 0, 2, 2, 3, 3]]}
+{"n": 10, "k": 4, "parent_distance": 6, "maximum_eligible_distance": 10, "status": "verified_maximum_extension", "output": [18, 4, 10], "protected_basis_messages": [[1, 3, 1, 1]], "suffix": [[0, 0, 0, 0, 1, 1, 1, 1], [1, 1, 0, 0, 1, 1, 0, 0], [0, 0, 1, 1, 1, 1, 0, 0], [3, 3, 1, 1, 3, 3, 1, 1]]}
+{"n": 10, "k": 5, "parent_distance": 5, "maximum_eligible_distance": 8, "status": "verified_maximum_extension", "output": [17, 5, 8], "protected_basis_messages": [[1, 0, 2, 1, 2], [0, 1, 1, 2, 0]], "suffix": [[1, 1, 1, 1, 1, 0, 0], [0, 2, 2, 1, 1, 0, 0], [0, 0, 0, 2, 2, 1, 1], [0, 1, 1, 2, 2, 3, 3], [3, 0, 0, 0, 0, 3, 3]]}
+{"n": 10, "k": 6, "parent_distance": 4, "maximum_eligible_distance": 6, "status": "verified_maximum_extension", "output": [16, 6, 6], "protected_basis_messages": [[1, 0, 0, 2, 1, 1], [0, 1, 0, 1, 2, 0], [0, 0, 1, 1, 0, 0]], "suffix": [[0, 0, 0, 0, 1, 1], [1, 1, 0, 0, 0, 0], [1, 1, 1, 1, 0, 0], [1, 1, 1, 1, 0, 0], [0, 0, 3, 3, 0, 0], [2, 2, 1, 1, 1, 1]]}
+{"n": 11, "k": 4, "parent_distance": 6, "maximum_eligible_distance": 10, "status": "verified_maximum_extension", "output": [19, 4, 10], "protected_basis_messages": [[1, 1, 2, 1]], "suffix": [[0, 0, 1, 1, 0, 0, 1, 1], [0, 0, 3, 3, 1, 1, 0, 0], [1, 1, 3, 3, 2, 2, 0, 0], [2, 2, 3, 3, 2, 2, 1, 1]]}
+{"n": 11, "k": 5, "parent_distance": 6, "maximum_eligible_distance": 8, "status": "verified_maximum_extension", "output": [17, 5, 8], "protected_basis_messages": [[1, 0, 2, 0, 1], [0, 1, 1, 1, 0]], "suffix": [[0, 0, 1, 1, 0, 0], [0, 0, 3, 3, 1, 1], [1, 1, 0, 0, 0, 0], [1, 1, 3, 3, 1, 1], [2, 2, 1, 1, 0, 0]]}
+{"n": 11, "k": 6, "parent_distance": 5, "maximum_eligible_distance": 7, "status": "verified_maximum_extension", "output": [17, 6, 7], "protected_basis_messages": [[1, 0, 0, 2, 2, 1], [0, 1, 0, 0, 1, 1], [0, 0, 1, 1, 0, 0]], "suffix": [[0, 0, 1, 1, 0, 0], [0, 0, 0, 0, 1, 1], [1, 1, 0, 0, 0, 0], [1, 1, 0, 0, 0, 0], [3, 3, 2, 2, 2, 2], [3, 3, 2, 2, 3, 3]]}
+{"n": 12, "k": 4, "parent_distance": 7, "maximum_eligible_distance": 11, "status": "verified_maximum_extension", "output": [19, 4, 11], "protected_basis_messages": [[1, 2, 1, 0]], "suffix": [[1, 0, 0, 1, 1, 1, 1], [0, 1, 0, 2, 2, 1, 1], [1, 2, 0, 2, 2, 3, 3], [0, 0, 1, 2, 2, 2, 2]]}
+{"n": 12, "k": 5, "parent_distance": 6, "maximum_eligible_distance": 8, "status": "verified_maximum_extension", "output": [18, 5, 8], "protected_basis_messages": [[1, 0, 2, 1, 0], [0, 1, 2, 0, 0]], "suffix": [[0, 0, 1, 1, 0, 0], [1, 1, 0, 0, 0, 0], [3, 3, 0, 0, 0, 0], [1, 1, 1, 1, 0, 0], [2, 2, 2, 2, 1, 1]]}
+{"n": 12, "k": 6, "parent_distance": 6, "maximum_eligible_distance": 8, "status": "verified_maximum_extension", "output": [19, 6, 8], "protected_basis_messages": [[1, 0, 0, 2, 1, 2], [0, 1, 0, 1, 3, 0], [0, 0, 1, 0, 1, 0]], "suffix": [[1, 0, 0, 0, 0, 1, 1], [0, 1, 1, 0, 0, 0, 0], [0, 0, 0, 1, 1, 0, 0], [0, 1, 1, 3, 3, 0, 0], [0, 0, 0, 1, 1, 0, 0], [3, 1, 1, 0, 0, 3, 3]]}
+{"n": 13, "k": 4, "status": "hull_too_large"}
+{"n": 13, "k": 5, "status": "hull_too_large"}
+{"n": 13, "k": 6, "parent_distance": 6, "maximum_eligible_distance": 9, "status": "verified_maximum_extension", "output": [21, 6, 9], "protected_basis_messages": [[1, 0, 0, 1, 1, 2], [0, 1, 0, 2, 1, 1], [0, 0, 1, 1, 1, 0]], "suffix": [[1, 1, 0, 0, 1, 1, 0, 0], [0, 0, 1, 1, 0, 0, 1, 1], [2, 2, 0, 0, 0, 0, 1, 1], [0, 0, 2, 2, 1, 1, 1, 1], [2, 2, 2, 2, 1, 1, 0, 0], [2, 2, 0, 0, 3, 3, 3, 3]]}
+{"n": 14, "k": 4, "parent_distance": 9, "maximum_eligible_distance": 14, "status": "verified_maximum_extension", "output": [23, 4, 14], "protected_basis_messages": [[1, 1, 3, 1]], "suffix": [[1, 0, 0, 1, 1, 0, 0, 1, 1], [0, 1, 1, 3, 3, 0, 0, 1, 1], [0, 2, 2, 1, 1, 1, 1, 0, 0], [1, 0, 0, 1, 1, 3, 3, 0, 0]]}
+{"n": 14, "k": 5, "status": "hull_too_large"}
+{"n": 14, "k": 6, "status": "hull_too_large"}
+{"n": 15, "k": 4, "parent_distance": 10, "maximum_eligible_distance": 15, "status": "verified_maximum_extension", "output": [25, 4, 15], "protected_basis_messages": [[1, 1, 3, 1]], "suffix": [[1, 0, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 0, 3, 3, 1, 1, 1, 1], [0, 0, 1, 1, 1, 1, 3, 3, 0, 0], [1, 1, 3, 3, 1, 1, 2, 2, 1, 1]]}
+{"n": 15, "k": 5, "status": "hull_too_large"}
+{"n": 15, "k": 6, "status": "hull_too_large"}
+{"n": 16, "k": 4, "parent_distance": 11, "maximum_eligible_distance": 15, "status": "verified_maximum_extension", "output": [25, 4, 15], "protected_basis_messages": [[1, 2, 2, 0]], "suffix": [[1, 0, 0, 0, 0, 1, 1, 1, 1], [0, 1, 0, 1, 1, 1, 1, 0, 0], [3, 1, 0, 1, 1, 2, 2, 3, 3], [0, 0, 1, 1, 1, 2, 2, 0, 0]]}
+{"n": 16, "k": 5, "status": "hull_too_large"}
+{"n": 16, "k": 6, "status": "hull_too_large"}
+{"n": 17, "k": 4, "status": "hull_too_large"}
+{"n": 17, "k": 5, "status": "hull_too_large"}
+{"n": 17, "k": 6, "status": "hull_too_large"}
+{"n": 18, "k": 4, "status": "hull_too_large"}
+{"n": 18, "k": 5, "status": "hull_too_large"}
+{"n": 18, "k": 6, "status": "hull_too_large"}
+{"n": 19, "k": 4, "status": "hull_too_large"}
+{"n": 19, "k": 5, "status": "hull_too_large"}
+{"n": 19, "k": 6, "status": "hull_too_large"}
+{"n": 20, "k": 4, "parent_distance": 13, "maximum_eligible_distance": 18, "status": "verified_maximum_extension", "output": [29, 4, 18], "protected_basis_messages": [[1, 2, 1, 1]], "suffix": [[0, 0, 0, 1, 1, 1, 1, 1, 1], [1, 0, 0, 0, 0, 2, 2, 1, 1], [0, 1, 1, 3, 3, 1, 1, 0, 0], [2, 1, 1, 2, 2, 3, 3, 3, 3]]}
+{"n": 20, "k": 5, "status": "hull_too_large"}
+{"n": 20, "k": 6, "status": "hull_too_large"}
+{"n": 21, "k": 4, "parent_distance": 14, "maximum_eligible_distance": 19, "status": "verified_maximum_extension", "output": [31, 4, 19], "protected_basis_messages": [[1, 0, 1, 1]], "suffix": [[1, 0, 0, 0, 0, 0, 1, 1, 1, 1], [0, 1, 1, 1, 0, 0, 2, 2, 0, 0], [0, 0, 1, 1, 1, 1, 1, 1, 0, 0], [1, 0, 1, 1, 1, 1, 0, 0, 1, 1]]}
+{"n": 21, "k": 5, "parent_distance": 13, "maximum_eligible_distance": 15, "status": "verified_maximum_extension", "output": [27, 5, 15], "protected_basis_messages": [[1, 0, 3, 0, 2], [0, 1, 2, 1, 0]], "suffix": [[1, 0, 0, 0, 1, 1], [0, 1, 1, 1, 0, 0], [0, 0, 2, 2, 1, 1], [0, 1, 2, 2, 2, 2], [3, 0, 3, 3, 1, 1]]}
+{"n": 21, "k": 6, "status": "hull_too_large"}
+{"n": 22, "k": 4, "parent_distance": 15, "maximum_eligible_distance": 19, "status": "verified_maximum_extension", "output": [31, 4, 19], "protected_basis_messages": [[1, 2, 3, 0]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 0, 0, 2, 2, 1, 1], [2, 3, 0, 2, 2, 3, 3, 3, 3], [0, 0, 1, 3, 3, 2, 2, 0, 0]]}
+{"n": 22, "k": 5, "parent_distance": 14, "maximum_eligible_distance": 15, "status": "verified_maximum_extension", "output": [25, 5, 15], "protected_basis_messages": [[1, 0, 2, 3, 0], [0, 1, 2, 0, 0]], "suffix": [[1, 0, 0], [0, 1, 0], [0, 3, 0], [2, 2, 0], [0, 0, 1]]}
+{"n": 22, "k": 6, "status": "hull_too_large"}
+{"n": 23, "k": 4, "status": "hull_too_large"}
+{"n": 23, "k": 5, "status": "hull_too_large"}
+{"n": 23, "k": 6, "parent_distance": 13, "maximum_eligible_distance": 16, "status": "verified_maximum_extension", "output": [31, 6, 16], "protected_basis_messages": [[1, 0, 0, 2, 0, 3], [0, 1, 0, 1, 2, 0], [0, 0, 1, 0, 0, 0]], "suffix": [[0, 0, 1, 1, 1, 1, 0, 0], [1, 1, 0, 0, 1, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 1, 1, 1, 1], [1, 1, 2, 2, 0, 0, 3, 3], [2, 2, 0, 0, 1, 1, 3, 3]]}
+{"n": 24, "k": 4, "status": "hull_too_large"}
+{"n": 24, "k": 5, "status": "hull_too_large"}
+{"n": 24, "k": 6, "status": "hull_too_large"}
+{"n": 25, "k": 4, "parent_distance": 17, "maximum_eligible_distance": 25, "status": "verified_maximum_extension", "output": [42, 4, 25], "protected_basis_messages": [[1, 1, 1, 1]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0], [0, 1, 1, 0, 0, 2, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], [0, 1, 1, 1, 1, 3, 3, 0, 0, 3, 3, 0, 0, 1, 1, 1, 1], [1, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 1, 1, 1, 1, 1, 1]]}
+{"n": 25, "k": 5, "status": "hull_too_large"}
+{"n": 25, "k": 6, "status": "hull_too_large"}
+{"n": 26, "k": 4, "parent_distance": 18, "maximum_eligible_distance": 26, "status": "verified_maximum_extension", "output": [42, 4, 26], "protected_basis_messages": [[1, 1, 1, 1]], "suffix": [[1, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0], [0, 1, 0, 0, 1, 1, 1, 1, 3, 3, 0, 0, 1, 1, 0, 0], [0, 0, 1, 1, 0, 0, 1, 1, 2, 2, 3, 3, 0, 0, 1, 1], [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 1, 1, 1, 1]]}
+{"n": 26, "k": 5, "status": "hull_too_large"}
+{"n": 26, "k": 6, "status": "hull_too_large"}
+{"n": 27, "k": 4, "parent_distance": 19, "maximum_eligible_distance": 27, "status": "verified_maximum_extension", "output": [44, 4, 27], "protected_basis_messages": [[1, 1, 1, 1]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0], [0, 1, 0, 0, 0, 1, 1, 1, 1, 2, 2, 1, 1, 0, 0, 0, 0], [0, 0, 1, 1, 1, 0, 0, 1, 1, 3, 3, 1, 1, 1, 1, 1, 1], [1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]]}
+{"n": 27, "k": 5, "parent_distance": 17, "maximum_eligible_distance": 21, "status": "verified_maximum_extension", "output": [35, 5, 21], "protected_basis_messages": [[1, 0, 3, 2, 2], [0, 1, 1, 2, 0]], "suffix": [[1, 1, 1, 1, 1, 1, 0, 0], [1, 1, 1, 1, 0, 0, 1, 1], [3, 3, 1, 1, 2, 2, 0, 0], [1, 1, 0, 0, 1, 1, 3, 3], [3, 3, 1, 1, 1, 1, 3, 3]]}
+{"n": 27, "k": 6, "status": "hull_too_large"}
+{"n": 28, "k": 4, "status": "hull_too_large"}
+{"n": 28, "k": 5, "parent_distance": 18, "maximum_eligible_distance": 22, "status": "verified_maximum_extension", "output": [37, 5, 22], "protected_basis_messages": [[1, 0, 1, 3, 1], [0, 1, 3, 3, 2]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 1, 1, 2, 2, 0, 0], [0, 0, 1, 0, 0, 1, 1, 1, 1], [1, 3, 3, 2, 2, 3, 3, 3, 3], [2, 2, 3, 0, 0, 2, 2, 3, 3]]}
+{"n": 28, "k": 6, "parent_distance": 17, "maximum_eligible_distance": 20, "status": "verified_maximum_extension", "output": [36, 6, 20], "protected_basis_messages": [[1, 0, 0, 2, 0, 1], [0, 1, 0, 1, 1, 2], [0, 0, 1, 2, 0, 0]], "suffix": [[0, 0, 0, 0, 1, 1, 1, 1], [1, 1, 1, 1, 0, 0, 0, 0], [2, 2, 1, 1, 2, 2, 0, 0], [1, 1, 3, 3, 1, 1, 0, 0], [3, 3, 0, 0, 0, 0, 2, 2], [2, 2, 1, 1, 3, 3, 1, 1]]}
+{"n": 29, "k": 4, "status": "hull_too_large"}
+{"n": 29, "k": 5, "status": "hull_too_large"}
+{"n": 29, "k": 6, "status": "hull_too_large"}
+{"n": 30, "k": 4, "parent_distance": 21, "maximum_eligible_distance": 29, "status": "verified_maximum_extension", "output": [45, 4, 29], "protected_basis_messages": [[1, 2, 3, 3]], "suffix": [[1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0], [0, 1, 0, 1, 1, 0, 0, 2, 2, 2, 2, 1, 1, 0, 0], [0, 0, 1, 3, 3, 1, 1, 0, 0, 3, 3, 3, 3, 1, 1], [2, 3, 1, 0, 0, 3, 3, 3, 3, 0, 0, 2, 2, 1, 1]]}
+{"n": 30, "k": 5, "status": "hull_too_large"}
+{"n": 30, "k": 6, "status": "hull_too_large"}
+{"n": 31, "k": 4, "status": "hull_too_large"}
+{"n": 31, "k": 5, "status": "hull_too_large"}
+{"n": 31, "k": 6, "status": "hull_too_large"}
+{"n": 32, "k": 4, "parent_distance": 22, "maximum_eligible_distance": 30, "status": "verified_maximum_extension", "output": [47, 4, 30], "protected_basis_messages": [[1, 1, 0, 1]], "suffix": [[1, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0], [0, 1, 1, 3, 3, 1, 1, 2, 2, 0, 0, 1, 1, 0, 0], [0, 1, 1, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 1, 1], [1, 1, 1, 2, 2, 1, 1, 3, 3, 1, 1, 0, 0, 0, 0]]}
+{"n": 32, "k": 5, "parent_distance": 21, "maximum_eligible_distance": 25, "status": "verified_maximum_extension", "output": [41, 5, 25], "protected_basis_messages": [[1, 0, 3, 1, 1], [0, 1, 3, 0, 0]], "suffix": [[1, 1, 1, 1, 1, 1, 1, 0, 0], [0, 1, 1, 2, 2, 2, 2, 0, 0], [0, 2, 2, 3, 3, 3, 3, 0, 0], [0, 3, 3, 1, 1, 0, 0, 1, 1], [1, 3, 3, 2, 2, 3, 3, 1, 1]]}
+{"n": 32, "k": 6, "status": "hull_too_large"}
+{"n": 33, "k": 4, "parent_distance": 23, "maximum_eligible_distance": 31, "status": "verified_maximum_extension", "output": [52, 4, 31], "protected_basis_messages": [[1, 2, 2, 0]], "suffix": [[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1], [0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [3, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3], [0, 0, 1, 0, 0, 0, 0, 1, 1, 2, 2, 1, 1, 2, 2, 0, 0, 0, 0]]}
+{"n": 33, "k": 5, "parent_distance": 22, "maximum_eligible_distance": 26, "status": "verified_maximum_extension", "output": [41, 5, 26], "protected_basis_messages": [[1, 0, 3, 1, 1], [0, 1, 3, 0, 0]], "suffix": [[1, 0, 1, 1, 1, 1, 0, 0], [0, 1, 1, 1, 2, 2, 0, 0], [0, 2, 2, 2, 3, 3, 0, 0], [0, 0, 3, 3, 2, 2, 1, 1], [1, 1, 3, 3, 1, 1, 1, 1]]}
+{"n": 33, "k": 6, "status": "hull_too_large"}
+{"n": 34, "k": 4, "status": "hull_too_large"}
+{"n": 34, "k": 5, "status": "hull_too_large"}
+{"n": 34, "k": 6, "status": "hull_too_large"}
+{"n": 35, "k": 4, "parent_distance": 24, "maximum_eligible_distance": 32, "status": "verified_maximum_extension", "output": [51, 4, 32], "protected_basis_messages": [[1, 1, 2, 0]], "suffix": [[1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [3, 3, 3, 3, 1, 1, 0, 0, 0, 0, 2, 2, 1, 1, 0, 0]]}
+{"n": 35, "k": 5, "status": "hull_too_large"}
+{"n": 35, "k": 6, "status": "hull_too_large"}
+{"n": 36, "k": 4, "parent_distance": 25, "maximum_eligible_distance": 33, "status": "verified_maximum_extension", "output": [51, 4, 33], "protected_basis_messages": [[1, 1, 1, 0]], "suffix": [[0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0], [1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1], [0, 0, 0, 3, 3, 2, 2, 3, 3, 2, 2, 0, 0, 0, 0]]}
+{"n": 36, "k": 5, "parent_distance": 24, "maximum_eligible_distance": 28, "status": "verified_maximum_extension", "output": [45, 5, 28], "protected_basis_messages": [[1, 0, 2, 0, 3], [0, 1, 3, 3, 1]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 1, 2, 2, 0, 0, 0, 0], [0, 1, 1, 2, 2, 1, 1, 1, 1], [3, 2, 2, 0, 0, 3, 3, 0, 0], [2, 3, 3, 3, 3, 1, 1, 3, 3]]}
+{"n": 36, "k": 6, "status": "hull_too_large"}
+{"n": 37, "k": 4, "parent_distance": 26, "maximum_eligible_distance": 34, "status": "verified_maximum_extension", "output": [55, 4, 34], "protected_basis_messages": [[1, 2, 1, 2]], "suffix": [[1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0], [0, 1, 1, 1, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1], [3, 1, 1, 1, 3, 3, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3]]}
+{"n": 37, "k": 5, "parent_distance": 25, "maximum_eligible_distance": 29, "status": "verified_maximum_extension", "output": [45, 5, 29], "protected_basis_messages": [[1, 0, 2, 0, 3], [0, 1, 3, 3, 1]], "suffix": [[1, 0, 0, 0, 1, 1, 1, 1], [0, 1, 1, 1, 2, 2, 0, 0], [0, 0, 2, 2, 2, 2, 3, 3], [3, 2, 2, 2, 0, 0, 3, 3], [2, 0, 1, 1, 3, 3, 0, 0]]}
+{"n": 37, "k": 6, "status": "hull_too_large"}
+{"n": 38, "k": 4, "parent_distance": 27, "maximum_eligible_distance": 35, "status": "verified_maximum_extension", "output": [53, 4, 35], "protected_basis_messages": [[1, 3, 2, 1]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0], [0, 1, 0, 1, 1, 3, 3, 1, 1, 2, 2, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 3, 3, 3, 3, 1, 1, 1, 1], [1, 3, 2, 2, 2, 3, 3, 2, 2, 1, 1, 2, 2, 2, 2]]}
+{"n": 38, "k": 5, "parent_distance": 26, "maximum_eligible_distance": 30, "status": "verified_maximum_extension", "output": [47, 5, 30], "protected_basis_messages": [[1, 0, 3, 1, 3], [0, 1, 3, 3, 1]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 3, 3, 2, 2, 0, 0], [0, 0, 1, 2, 2, 3, 3, 1, 1], [2, 1, 2, 2, 2, 1, 1, 2, 2], [1, 2, 2, 3, 3, 3, 3, 2, 2]]}
+{"n": 38, "k": 6, "status": "hull_too_large"}
+{"n": 39, "k": 4, "status": "hull_too_large"}
+{"n": 39, "k": 5, "status": "hull_too_large"}
+{"n": 39, "k": 6, "parent_distance": 25, "maximum_eligible_distance": 29, "status": "verified_maximum_extension", "output": [48, 6, 29], "protected_basis_messages": [[1, 0, 0, 1, 1, 1], [0, 1, 0, 0, 1, 1], [0, 0, 1, 1, 1, 0]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 0, 0, 1, 1, 1, 1], [0, 0, 1, 1, 1, 2, 2, 0, 0], [1, 1, 0, 1, 1, 0, 0, 1, 1], [1, 1, 1, 0, 0, 2, 2, 1, 1], [1, 0, 1, 0, 0, 3, 3, 0, 0]]}
+{"n": 40, "k": 4, "status": "hull_too_large"}
+{"n": 40, "k": 5, "status": "hull_too_large"}
+{"n": 40, "k": 6, "status": "hull_too_large"}
+{"n": 41, "k": 4, "parent_distance": 29, "maximum_eligible_distance": 38, "status": "verified_maximum_extension", "output": [58, 4, 38], "protected_basis_messages": [[1, 3, 1, 2]], "suffix": [[1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0], [0, 2, 2, 2, 2, 0, 0, 0, 0, 1, 1, 3, 3, 1, 1, 0, 0], [0, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 0, 0, 1, 1, 1, 1], [3, 2, 2, 2, 2, 3, 3, 1, 1, 3, 3, 2, 2, 1, 1, 3, 3]]}
+{"n": 41, "k": 5, "status": "hull_too_large"}
+{"n": 41, "k": 6, "status": "hull_too_large"}
+{"n": 42, "k": 4, "parent_distance": 30, "maximum_eligible_distance": 39, "status": "verified_maximum_extension", "output": [60, 4, 39], "protected_basis_messages": [[1, 2, 3, 3]], "suffix": [[1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0], [0, 0, 2, 2, 2, 2, 3, 3, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], [0, 1, 2, 2, 2, 2, 2, 2, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1], [2, 1, 1, 1, 1, 1, 2, 2, 3, 3, 0, 0, 3, 3, 1, 1, 1, 1]]}
+{"n": 42, "k": 5, "parent_distance": 29, "maximum_eligible_distance": 31, "status": "verified_maximum_extension", "output": [48, 5, 31], "protected_basis_messages": [[1, 0, 1, 1, 0], [0, 1, 0, 0, 0]], "suffix": [[1, 0, 1, 1, 0, 0], [0, 0, 0, 0, 0, 0], [0, 1, 1, 1, 0, 0], [1, 1, 0, 0, 0, 0], [0, 0, 2, 2, 1, 1]]}
+{"n": 42, "k": 6, "status": "hull_too_large"}
+{"n": 43, "k": 4, "parent_distance": 31, "maximum_eligible_distance": 39, "status": "verified_maximum_extension", "output": [58, 4, 39], "protected_basis_messages": [[1, 1, 1, 0]], "suffix": [[1, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1], [0, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0], [1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1], [0, 0, 1, 1, 1, 2, 2, 1, 1, 3, 3, 1, 1, 0, 0]]}
+{"n": 43, "k": 5, "parent_distance": 30, "maximum_eligible_distance": 31, "status": "verified_maximum_extension", "output": [46, 5, 31], "protected_basis_messages": [[1, 0, 0, 0, 0], [0, 1, 0, 0, 0]], "suffix": [[0, 0, 0], [0, 0, 0], [1, 0, 0], [0, 1, 0], [0, 0, 1]]}
+{"n": 43, "k": 6, "status": "hull_too_large"}
+{"n": 44, "k": 4, "status": "hull_too_large"}
+{"n": 44, "k": 5, "parent_distance": 30, "maximum_eligible_distance": 34, "status": "verified_maximum_extension", "output": [52, 5, 34], "protected_basis_messages": [[1, 0, 0, 0, 1], [0, 1, 1, 1, 1]], "suffix": [[1, 1, 1, 1, 0, 0, 0, 0], [1, 1, 3, 3, 1, 1, 0, 0], [1, 1, 3, 3, 3, 3, 1, 1], [1, 1, 1, 1, 2, 2, 1, 1], [1, 1, 1, 1, 0, 0, 0, 0]]}
+{"n": 44, "k": 6, "status": "hull_too_large"}
+{"n": 45, "k": 4, "parent_distance": 32, "maximum_eligible_distance": 42, "status": "verified_maximum_extension", "output": [64, 4, 42], "protected_basis_messages": [[1, 2, 3, 3]], "suffix": [[1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0], [0, 2, 2, 2, 2, 0, 0, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 1, 1], [0, 2, 2, 2, 2, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 3, 3, 0, 0], [2, 1, 1, 1, 1, 1, 1, 3, 3, 2, 2, 2, 2, 3, 3, 1, 1, 3, 3]]}
+{"n": 45, "k": 5, "parent_distance": 31, "maximum_eligible_distance": 34, "status": "verified_maximum_extension", "output": [52, 5, 34], "protected_basis_messages": [[1, 0, 0, 2, 3], [0, 1, 1, 0, 0]], "suffix": [[1, 0, 0, 1, 1, 0, 0], [0, 1, 1, 1, 1, 0, 0], [0, 1, 1, 1, 1, 0, 0], [0, 1, 1, 2, 2, 1, 1], [2, 3, 3, 3, 3, 3, 3]]}
+{"n": 45, "k": 6, "status": "hull_too_large"}
+{"n": 46, "k": 4, "parent_distance": 33, "maximum_eligible_distance": 42, "status": "verified_maximum_extension", "output": [65, 4, 42], "protected_basis_messages": [[1, 1, 3, 1]], "suffix": [[1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 2, 2, 1, 1, 1, 1, 1, 1], [0, 1, 1, 1, 1, 0, 0, 1, 1, 2, 2, 3, 3, 0, 0, 0, 0, 0, 0], [1, 3, 3, 3, 3, 1, 1, 2, 2, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1]]}
+{"n": 46, "k": 5, "parent_distance": 32, "maximum_eligible_distance": 34, "status": "verified_maximum_extension", "output": [52, 5, 34], "protected_basis_messages": [[1, 0, 2, 1, 2], [0, 1, 1, 0, 0]], "suffix": [[1, 0, 0, 0, 1, 1], [0, 1, 1, 1, 0, 0], [0, 1, 1, 1, 0, 0], [0, 0, 2, 2, 1, 1], [3, 1, 0, 0, 0, 0]]}
+{"n": 46, "k": 6, "status": "hull_too_large"}
+{"n": 47, "k": 4, "parent_distance": 34, "maximum_eligible_distance": 42, "status": "verified_maximum_extension", "output": [63, 4, 42], "protected_basis_messages": [[1, 2, 0, 0]], "suffix": [[1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1], [3, 0, 0, 0, 3, 3, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3], [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0], [0, 0, 3, 3, 3, 3, 1, 1, 2, 2, 0, 0, 1, 1, 0, 0]]}
+{"n": 47, "k": 5, "status": "hull_too_large"}
+{"n": 47, "k": 6, "status": "hull_too_large"}
+{"n": 48, "k": 4, "parent_distance": 35, "maximum_eligible_distance": 43, "status": "verified_maximum_extension", "output": [65, 4, 43], "protected_basis_messages": [[1, 2, 0, 0]], "suffix": [[1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1], [3, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3], [0, 1, 0, 1, 1, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0], [0, 0, 1, 3, 3, 1, 1, 2, 2, 3, 3, 3, 3, 0, 0, 0, 0]]}
+{"n": 48, "k": 5, "parent_distance": 33, "maximum_eligible_distance": 38, "status": "verified_maximum_extension", "output": [58, 5, 38], "protected_basis_messages": [[1, 0, 0, 2, 1], [0, 1, 1, 0, 0]], "suffix": [[1, 0, 1, 1, 0, 0, 1, 1, 0, 0], [0, 1, 3, 3, 1, 1, 3, 3, 1, 1], [0, 1, 3, 3, 1, 1, 3, 3, 1, 1], [0, 0, 3, 3, 2, 2, 2, 2, 0, 0], [1, 0, 0, 0, 3, 3, 2, 2, 0, 0]]}
+{"n": 48, "k": 6, "status": "hull_too_large"}
+{"n": 49, "k": 4, "status": "hull_too_large"}
+{"n": 49, "k": 5, "parent_distance": 34, "maximum_eligible_distance": 38, "status": "verified_maximum_extension", "output": [58, 5, 38], "protected_basis_messages": [[1, 0, 0, 2, 1], [0, 1, 1, 0, 0]], "suffix": [[1, 0, 0, 0, 0, 1, 1, 1, 1], [0, 1, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 1, 1, 1, 1, 0, 0], [0, 0, 1, 1, 1, 2, 2, 0, 0], [1, 0, 2, 2, 2, 2, 2, 1, 1]]}
+{"n": 49, "k": 6, "status": "hull_too_large"}
+{"n": 50, "k": 4, "status": "hull_too_large"}
+{"n": 50, "k": 5, "status": "hull_too_large"}
+{"n": 50, "k": 6, "parent_distance": 33, "maximum_eligible_distance": 34, "status": "verified_maximum_extension", "output": [53, 6, 34], "protected_basis_messages": [[1, 0, 0, 3, 1, 2], [0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0]], "suffix": [[1, 0, 0], [0, 0, 0], [0, 0, 0], [0, 1, 0], [0, 0, 1], [3, 2, 3]]}
+{"n": 51, "k": 4, "status": "hull_too_large"}
+{"n": 51, "k": 5, "status": "hull_too_large"}
+{"n": 51, "k": 6, "status": "hull_too_large"}
+{"n": 52, "k": 4, "parent_distance": 37, "maximum_eligible_distance": 43, "status": "verified_maximum_extension", "output": [63, 4, 43], "protected_basis_messages": [[1, 3, 3, 0]], "suffix": [[1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1], [0, 1, 1, 1, 1, 3, 3, 0, 0, 0, 0], [2, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2], [0, 2, 2, 3, 3, 0, 0, 2, 2, 0, 0]]}
+{"n": 52, "k": 5, "status": "hull_too_large"}
+{"n": 52, "k": 6, "status": "hull_too_large"}
+{"n": 53, "k": 4, "parent_distance": 38, "maximum_eligible_distance": 43, "status": "verified_maximum_extension", "output": [63, 4, 43], "protected_basis_messages": [[1, 0, 2, 0]], "suffix": [[1, 0, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 1, 1, 1, 1, 1, 1, 0, 0], [3, 0, 0, 0, 3, 3, 3, 3, 0, 0], [0, 0, 3, 3, 3, 3, 1, 1, 1, 1]]}
+{"n": 53, "k": 5, "parent_distance": 37, "maximum_eligible_distance": 41, "status": "verified_maximum_extension", "output": [61, 5, 41], "protected_basis_messages": [[1, 0, 2, 3, 1], [0, 1, 3, 1, 0]], "suffix": [[1, 0, 1, 1, 1, 1, 0, 0], [0, 1, 3, 3, 1, 1, 0, 0], [0, 0, 0, 0, 3, 3, 1, 1], [0, 1, 3, 3, 3, 3, 3, 3], [1, 3, 3, 3, 2, 2, 0, 0]]}
+{"n": 53, "k": 6, "status": "hull_too_large"}
+{"n": 54, "k": 4, "parent_distance": 39, "maximum_eligible_distance": 43, "status": "verified_maximum_extension", "output": [63, 4, 43], "protected_basis_messages": [[1, 0, 0, 0]], "suffix": [[0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 0, 0, 1, 1, 1, 1], [0, 0, 1, 2, 2, 2, 2, 1, 1]]}
+{"n": 54, "k": 5, "parent_distance": 38, "maximum_eligible_distance": 42, "status": "verified_maximum_extension", "output": [63, 5, 42], "protected_basis_messages": [[1, 0, 1, 1, 2], [0, 1, 2, 3, 0]], "suffix": [[1, 0, 0, 0, 0, 1, 1, 1, 1], [0, 1, 0, 1, 1, 1, 1, 0, 0], [0, 0, 1, 3, 3, 2, 2, 0, 0], [0, 2, 3, 0, 0, 3, 3, 0, 0], [3, 1, 1, 2, 2, 0, 0, 3, 3]]}
+{"n": 54, "k": 6, "status": "hull_too_large"}
+{"n": 55, "k": 4, "status": "hull_too_large"}
+{"n": 55, "k": 5, "status": "hull_too_large"}
+{"n": 55, "k": 6, "parent_distance": 36, "maximum_eligible_distance": 41, "status": "verified_maximum_extension", "output": [65, 6, 41], "protected_basis_messages": [[1, 0, 0, 1, 0, 2], [0, 1, 0, 2, 2, 0], [0, 0, 1, 1, 1, 1]], "suffix": [[1, 1, 1, 1, 0, 0, 1, 1, 0, 0], [2, 2, 1, 1, 1, 1, 1, 1, 1, 1], [2, 2, 1, 1, 3, 3, 2, 2, 0, 0], [0, 0, 2, 2, 0, 0, 3, 3, 1, 1], [1, 1, 1, 1, 3, 3, 0, 0, 2, 2], [3, 3, 2, 2, 0, 0, 1, 1, 3, 3]]}
+{"n": 56, "k": 4, "status": "hull_too_large"}
+{"n": 56, "k": 5, "status": "hull_too_large"}
+{"n": 56, "k": 6, "parent_distance": 37, "maximum_eligible_distance": 42, "status": "verified_maximum_extension", "output": [66, 6, 42], "protected_basis_messages": [[1, 0, 0, 3, 2, 1], [0, 1, 0, 3, 0, 1], [0, 0, 1, 1, 0, 3]], "suffix": [[0, 0, 0, 0, 1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 2, 2, 1, 1, 1, 1], [2, 2, 0, 0, 2, 2, 0, 0, 1, 1], [2, 2, 1, 1, 1, 1, 1, 1, 3, 3], [3, 3, 3, 3, 2, 2, 0, 0, 0, 0], [0, 0, 2, 2, 1, 1, 2, 2, 3, 3]]}
+{"n": 57, "k": 4, "parent_distance": 41, "maximum_eligible_distance": 57, "status": "verified_maximum_extension", "output": [94, 4, 57], "protected_basis_messages": [[1, 2, 3, 3]], "suffix": [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 2, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 2, 2, 3, 3, 3, 3, 1, 1, 2, 2, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]]}
+{"n": 57, "k": 5, "status": "hull_too_large"}
+{"n": 57, "k": 6, "parent_distance": 38, "maximum_eligible_distance": 42, "status": "verified_maximum_extension", "output": [65, 6, 42], "protected_basis_messages": [[1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 3, 2], [0, 0, 1, 2, 1, 0]], "suffix": [[0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 1, 1, 0, 0], [0, 0, 3, 3, 0, 0, 1, 1], [1, 1, 3, 3, 3, 3, 1, 1], [2, 2, 2, 2, 1, 1, 3, 3], [3, 3, 0, 0, 1, 1, 1, 1]]}
+{"n": 58, "k": 4, "parent_distance": 42, "maximum_eligible_distance": 58, "status": "verified_maximum_extension", "output": [98, 4, 58], "protected_basis_messages": [[1, 2, 3, 3]], "suffix": [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]]}
+{"n": 58, "k": 5, "parent_distance": 40, "maximum_eligible_distance": 46, "status": "verified_maximum_extension", "output": [69, 5, 46], "protected_basis_messages": [[1, 0, 1, 1, 1], [0, 1, 1, 1, 2]], "suffix": [[0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0], [1, 0, 0, 3, 3, 2, 2, 0, 0, 1, 1], [0, 3, 3, 1, 1, 3, 3, 1, 1, 1, 1], [2, 0, 0, 3, 3, 3, 3, 1, 1, 3, 3], [2, 2, 2, 3, 3, 1, 1, 0, 0, 2, 2]]}
+{"n": 58, "k": 6, "parent_distance": 39, "maximum_eligible_distance": 43, "status": "verified_maximum_extension", "output": [67, 6, 43], "protected_basis_messages": [[1, 0, 0, 0, 3, 1], [0, 1, 0, 2, 0, 0], [0, 0, 1, 2, 0, 1]], "suffix": [[0, 1, 1, 1, 1, 0, 0, 0, 0], [0, 2, 2, 1, 1, 1, 1, 0, 0], [1, 3, 3, 0, 0, 0, 0, 1, 1], [0, 1, 1, 3, 3, 3, 3, 0, 0], [2, 0, 0, 0, 0, 2, 2, 2, 2], [1, 1, 1, 1, 1, 1, 1, 1, 1]]}
+{"n": 59, "k": 4, "parent_distance": 43, "maximum_eligible_distance": 59, "status": "verified_maximum_extension", "output": [98, 4, 59], "protected_basis_messages": [[1, 2, 3, 3]], "suffix": [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 1, 1, 0, 0, 2, 2, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2]]}
+{"n": 59, "k": 5, "parent_distance": 41, "maximum_eligible_distance": 46, "status": "verified_maximum_extension", "output": [69, 5, 46], "protected_basis_messages": [[1, 0, 3, 1, 2], [0, 1, 2, 1, 0]], "suffix": [[1, 0, 1, 1, 1, 1, 1, 1, 0, 0], [0, 1, 2, 2, 2, 2, 0, 0, 0, 0], [0, 0, 3, 3, 1, 1, 2, 2, 1, 1], [0, 1, 3, 3, 0, 0, 3, 3, 2, 2], [3, 3, 0, 0, 1, 1, 2, 2, 3, 3]]}
+{"n": 59, "k": 6, "parent_distance": 40, "maximum_eligible_distance": 44, "status": "verified_maximum_extension", "output": [67, 6, 44], "protected_basis_messages": [[1, 0, 0, 1, 0, 1], [0, 1, 0, 1, 3, 0], [0, 0, 1, 2, 1, 0]], "suffix": [[1, 0, 1, 1, 1, 1, 0, 0], [0, 1, 3, 3, 1, 1, 0, 0], [0, 2, 1, 1, 2, 2, 0, 0], [0, 0, 0, 0, 1, 1, 1, 1], [0, 2, 1, 1, 0, 0, 2, 2], [1, 0, 1, 1, 0, 0, 1, 1]]}
+{"n": 60, "k": 4, "parent_distance": 44, "maximum_eligible_distance": 60, "status": "verified_maximum_extension", "output": [94, 4, 60], "protected_basis_messages": [[1, 2, 3, 3]], "suffix": [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 2, 2, 0, 0, 0, 0], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 0, 0, 1, 1, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 3, 3, 2, 2, 2, 2]]}
+{"n": 60, "k": 5, "parent_distance": 42, "maximum_eligible_distance": 46, "status": "verified_maximum_extension", "output": [69, 5, 46], "protected_basis_messages": [[1, 0, 2, 2, 0], [0, 1, 1, 1, 0]], "suffix": [[1, 0, 0, 0, 0, 1, 1, 1, 1], [3, 0, 0, 0, 0, 3, 3, 3, 3], [0, 1, 0, 1, 1, 1, 1, 0, 0], [3, 1, 0, 1, 1, 2, 2, 3, 3], [0, 0, 1, 2, 2, 1, 1, 0, 0]]}
+{"n": 60, "k": 6, "parent_distance": 41, "maximum_eligible_distance": 45, "status": "verified_maximum_extension", "output": [69, 6, 45], "protected_basis_messages": [[1, 0, 0, 1, 2, 0], [0, 1, 0, 2, 0, 2], [0, 0, 1, 2, 1, 0]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 3, 3, 2, 2, 0, 0], [0, 0, 1, 3, 3, 1, 1, 1, 1], [3, 0, 1, 0, 0, 2, 2, 1, 1], [1, 0, 3, 3, 3, 2, 2, 3, 3], [3, 3, 1, 2, 2, 3, 3, 1, 1]]}
+{"n": 61, "k": 4, "parent_distance": 45, "maximum_eligible_distance": 61, "status": "verified_maximum_extension", "output": [102, 4, 61], "protected_basis_messages": [[1, 2, 3, 3]], "suffix": [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 2, 2, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]]}
+{"n": 61, "k": 5, "status": "hull_too_large"}
+{"n": 61, "k": 6, "status": "hull_too_large"}
+{"n": 62, "k": 4, "parent_distance": 46, "maximum_eligible_distance": 62, "status": "verified_maximum_extension", "output": [104, 4, 62], "protected_basis_messages": [[1, 2, 3, 3]], "suffix": [[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]]}
+{"n": 62, "k": 5, "status": "hull_too_large"}
+{"n": 62, "k": 6, "status": "hull_too_large"}
+{"n": 63, "k": 4, "parent_distance": 47, "maximum_eligible_distance": 63, "status": "verified_maximum_extension", "output": [106, 4, 63], "protected_basis_messages": [[1, 2, 3, 3]], "suffix": [[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]]}
+{"n": 63, "k": 5, "status": "hull_too_large"}
+{"n": 63, "k": 6, "status": "hull_too_large"}
+{"n": 64, "k": 4, "status": "hull_too_large"}
+{"n": 64, "k": 5, "parent_distance": 45, "maximum_eligible_distance": 49, "status": "verified_maximum_extension", "output": [72, 5, 49], "protected_basis_messages": [[1, 0, 3, 2, 1], [0, 1, 0, 0, 0]], "suffix": [[1, 0, 1, 1, 1, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 1, 1, 1], [0, 1, 3, 3, 1, 1, 0, 0], [1, 2, 0, 0, 0, 0, 3, 3]]}
+{"n": 64, "k": 6, "status": "hull_too_large"}
+{"n": 65, "k": 4, "status": "hull_too_large"}
+{"n": 65, "k": 5, "parent_distance": 46, "maximum_eligible_distance": 50, "status": "verified_maximum_extension", "output": [74, 5, 50], "protected_basis_messages": [[1, 0, 3, 2, 1], [0, 1, 0, 0, 0]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 1, 1, 1, 1], [0, 0, 1, 3, 3, 2, 2, 0, 0], [1, 3, 2, 0, 0, 1, 1, 3, 3]]}
+{"n": 65, "k": 6, "status": "hull_too_large"}
+{"n": 66, "k": 4, "status": "hull_too_large"}
+{"n": 66, "k": 5, "status": "hull_too_large"}
+{"n": 66, "k": 6, "status": "hull_too_large"}
+{"n": 67, "k": 4, "parent_distance": 49, "maximum_eligible_distance": 55, "status": "verified_maximum_extension", "output": [78, 4, 55], "protected_basis_messages": [[1, 3, 1, 2]], "suffix": [[1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0], [0, 1, 1, 2, 2, 3, 3, 2, 2, 0, 0], [0, 0, 0, 3, 3, 0, 0, 2, 2, 1, 1], [3, 1, 1, 2, 2, 2, 2, 1, 1, 3, 3]]}
+{"n": 67, "k": 5, "status": "hull_too_large"}
+{"n": 67, "k": 6, "status": "hull_too_large"}
+{"n": 68, "k": 4, "parent_distance": 50, "maximum_eligible_distance": 55, "status": "verified_maximum_extension", "output": [76, 4, 55], "protected_basis_messages": [[1, 3, 0, 0]], "suffix": [[1, 0, 1, 1, 0, 0, 1, 1], [2, 0, 2, 2, 0, 0, 2, 2], [0, 1, 1, 1, 1, 1, 2, 2], [0, 0, 3, 3, 3, 3, 1, 1]]}
+{"n": 68, "k": 5, "status": "hull_too_large"}
+{"n": 68, "k": 6, "status": "hull_too_large"}
+{"n": 69, "k": 4, "parent_distance": 51, "maximum_eligible_distance": 55, "status": "verified_maximum_extension", "output": [78, 4, 55], "protected_basis_messages": [[1, 1, 1, 0]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 3, 3, 1, 1, 0, 0], [1, 1, 0, 2, 2, 0, 0, 0, 0], [0, 0, 1, 0, 0, 3, 3, 1, 1]]}
+{"n": 69, "k": 5, "status": "hull_too_large"}
+{"n": 69, "k": 6, "status": "hull_too_large"}
+{"n": 70, "k": 4, "status": "hull_too_large"}
+{"n": 70, "k": 5, "status": "hull_too_large"}
+{"n": 70, "k": 6, "status": "hull_too_large"}
+{"n": 71, "k": 4, "parent_distance": 52, "maximum_eligible_distance": 58, "status": "verified_maximum_extension", "output": [81, 4, 58], "protected_basis_messages": [[1, 1, 0, 0]], "suffix": [[1, 1, 1, 1, 1, 1, 0, 0, 0, 0], [1, 1, 1, 1, 1, 1, 0, 0, 0, 0], [1, 1, 2, 2, 0, 0, 1, 1, 0, 0], [1, 1, 2, 2, 2, 2, 3, 3, 1, 1]]}
+{"n": 71, "k": 5, "status": "hull_too_large"}
+{"n": 71, "k": 6, "parent_distance": 49, "maximum_eligible_distance": 52, "status": "verified_maximum_extension", "output": [77, 6, 52], "protected_basis_messages": [[1, 0, 0, 0, 0, 0], [0, 1, 0, 1, 0, 1], [0, 0, 1, 2, 1, 0]], "suffix": [[0, 0, 0, 0, 0, 0], [1, 1, 0, 0, 0, 0], [3, 3, 1, 1, 0, 0], [1, 1, 1, 1, 1, 1], [1, 1, 3, 3, 2, 2], [0, 0, 1, 1, 1, 1]]}
+{"n": 72, "k": 4, "parent_distance": 53, "maximum_eligible_distance": 59, "status": "verified_maximum_extension", "output": [83, 4, 59], "protected_basis_messages": [[0, 0, 1, 1]], "suffix": [[1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [0, 1, 1, 2, 2, 1, 1, 3, 3, 0, 0], [0, 1, 1, 2, 2, 1, 1, 3, 3, 0, 0]]}
+{"n": 72, "k": 5, "status": "hull_too_large"}
+{"n": 72, "k": 6, "parent_distance": 50, "maximum_eligible_distance": 53, "status": "verified_maximum_extension", "output": [78, 6, 53], "protected_basis_messages": [[1, 0, 0, 0, 0, 0], [0, 1, 0, 1, 0, 1], [0, 0, 1, 2, 1, 0]], "suffix": [[0, 0, 0, 0, 0, 0], [1, 1, 0, 0, 0, 0], [3, 3, 1, 1, 0, 0], [0, 0, 1, 1, 1, 1], [3, 3, 3, 3, 2, 2], [1, 1, 1, 1, 1, 1]]}
+{"n": 73, "k": 4, "parent_distance": 54, "maximum_eligible_distance": 59, "status": "verified_maximum_extension", "output": [83, 4, 59], "protected_basis_messages": [[1, 2, 1, 2]], "suffix": [[1, 0, 1, 1, 1, 1, 0, 0, 0, 0], [0, 1, 1, 1, 1, 1, 0, 0, 0, 0], [0, 0, 2, 2, 0, 0, 1, 1, 1, 1], [3, 1, 3, 3, 2, 2, 3, 3, 3, 3]]}
+{"n": 73, "k": 5, "parent_distance": 52, "maximum_eligible_distance": 54, "status": "verified_maximum_extension", "output": [80, 5, 54], "protected_basis_messages": [[1, 0, 2, 3, 1], [0, 1, 0, 0, 0]], "suffix": [[1, 1, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 3, 3, 0, 0, 1, 1], [0, 2, 2, 1, 1, 0, 0], [1, 1, 1, 3, 3, 2, 2]]}
+{"n": 73, "k": 6, "parent_distance": 51, "maximum_eligible_distance": 53, "status": "verified_maximum_extension", "output": [78, 6, 53], "protected_basis_messages": [[1, 0, 0, 1, 2, 0], [0, 1, 0, 3, 1, 0], [0, 0, 1, 1, 0, 0]], "suffix": [[1, 1, 1, 0, 0], [3, 3, 3, 0, 0], [0, 1, 1, 0, 0], [0, 1, 1, 0, 0], [3, 0, 0, 0, 0], [0, 0, 0, 1, 1]]}
+{"n": 74, "k": 4, "parent_distance": 55, "maximum_eligible_distance": 59, "status": "verified_maximum_extension", "output": [83, 4, 59], "protected_basis_messages": [[1, 1, 0, 0]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 0, 0, 1, 1, 1, 1], [0, 0, 1, 2, 2, 1, 1, 0, 0]]}
+{"n": 74, "k": 5, "parent_distance": 53, "maximum_eligible_distance": 55, "status": "verified_maximum_extension", "output": [78, 5, 55], "protected_basis_messages": [[1, 0, 3, 2, 0], [0, 1, 2, 2, 1]], "suffix": [[1, 0, 1, 1], [0, 1, 2, 2], [0, 0, 3, 3], [3, 0, 2, 2], [1, 1, 0, 0]]}
+{"n": 74, "k": 6, "parent_distance": 52, "maximum_eligible_distance": 53, "status": "verified_maximum_extension", "output": [78, 6, 53], "protected_basis_messages": [[1, 0, 0, 2, 0, 0], [0, 1, 0, 1, 0, 0], [0, 0, 1, 0, 0, 0]], "suffix": [[1, 0, 0, 0], [3, 0, 0, 0], [0, 0, 0, 0], [3, 0, 0, 0], [0, 0, 1, 1], [0, 1, 0, 0]]}
+{"n": 75, "k": 4, "status": "hull_too_large"}
+{"n": 75, "k": 5, "parent_distance": 54, "maximum_eligible_distance": 55, "status": "verified_maximum_extension", "output": [78, 5, 55], "protected_basis_messages": [[1, 0, 1, 1, 1], [0, 1, 3, 0, 0]], "suffix": [[1, 0, 0], [0, 1, 0], [0, 2, 0], [0, 0, 1], [1, 2, 1]]}
+{"n": 75, "k": 6, "parent_distance": 53, "maximum_eligible_distance": 54, "status": "verified_maximum_extension", "output": [78, 6, 54], "protected_basis_messages": [[1, 0, 0, 2, 1, 1], [0, 1, 0, 3, 3, 2], [0, 0, 1, 1, 0, 0]], "suffix": [[1, 0, 0], [0, 1, 0], [0, 0, 1], [0, 0, 1], [2, 1, 0], [3, 1, 2]]}
+{"n": 76, "k": 4, "status": "hull_too_large"}
+{"n": 76, "k": 5, "status": "hull_too_large"}
+{"n": 76, "k": 6, "status": "hull_too_large"}
+{"n": 77, "k": 4, "parent_distance": 57, "maximum_eligible_distance": 63, "status": "verified_maximum_extension", "output": [86, 4, 63], "protected_basis_messages": [[0, 1, 0, 1]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 1, 1, 1, 2, 2, 1, 1], [0, 2, 2, 1, 1, 0, 0, 3, 3], [0, 1, 1, 1, 1, 2, 2, 1, 1]]}
+{"n": 77, "k": 5, "status": "hull_too_large"}
+{"n": 77, "k": 6, "status": "hull_too_large"}
+{"n": 78, "k": 4, "parent_distance": 58, "maximum_eligible_distance": 62, "status": "verified_maximum_extension", "output": [86, 4, 62], "protected_basis_messages": [[1, 3, 2, 0]], "suffix": [[1, 0, 1, 1, 0, 0, 1, 1], [0, 1, 1, 1, 1, 1, 0, 0], [3, 2, 1, 1, 2, 2, 3, 3], [0, 0, 1, 1, 1, 1, 0, 0]]}
+{"n": 78, "k": 5, "status": "hull_too_large"}
+{"n": 78, "k": 6, "status": "hull_too_large"}
+{"n": 79, "k": 4, "parent_distance": 59, "maximum_eligible_distance": 63, "status": "verified_maximum_extension", "output": [88, 4, 63], "protected_basis_messages": [[1, 3, 2, 0]], "suffix": [[1, 0, 0, 0, 0, 1, 1, 1, 1], [0, 1, 0, 1, 1, 1, 1, 0, 0], [3, 2, 0, 2, 2, 1, 1, 3, 3], [0, 0, 1, 1, 1, 1, 1, 0, 0]]}
+{"n": 79, "k": 5, "status": "hull_too_large"}
+{"n": 79, "k": 6, "status": "hull_too_large"}
+{"n": 80, "k": 4, "status": "hull_too_large"}
+{"n": 80, "k": 5, "parent_distance": 57, "maximum_eligible_distance": 60, "status": "verified_maximum_extension", "output": [88, 5, 60], "protected_basis_messages": [[1, 0, 0, 1, 2], [0, 1, 3, 0, 0]], "suffix": [[0, 0, 1, 1, 1, 1, 0, 0], [1, 1, 0, 0, 0, 0, 1, 1], [2, 2, 0, 0, 0, 0, 2, 2], [1, 1, 1, 1, 3, 3, 0, 0], [3, 3, 0, 0, 1, 1, 0, 0]]}
+{"n": 80, "k": 6, "status": "hull_too_large"}
+{"n": 81, "k": 4, "parent_distance": 60, "maximum_eligible_distance": 63, "status": "verified_maximum_extension", "output": [87, 4, 63], "protected_basis_messages": [[1, 3, 0, 1]], "suffix": [[1, 1, 1, 1, 0, 0], [1, 1, 1, 1, 1, 1], [2, 2, 3, 3, 0, 0], [2, 2, 2, 2, 3, 3]]}
+{"n": 81, "k": 5, "parent_distance": 58, "maximum_eligible_distance": 62, "status": "verified_maximum_extension", "output": [90, 5, 62], "protected_basis_messages": [[1, 0, 0, 1, 3], [0, 1, 3, 2, 0]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 3, 3, 1, 1, 0, 0], [0, 0, 1, 0, 0, 3, 3, 1, 1], [0, 3, 2, 2, 2, 2, 2, 2, 2], [2, 1, 3, 1, 1, 1, 1, 3, 3]]}
+{"n": 81, "k": 6, "parent_distance": 56, "maximum_eligible_distance": 60, "status": "verified_maximum_extension", "output": [89, 6, 60], "protected_basis_messages": [[1, 0, 0, 1, 0, 2], [0, 1, 0, 0, 1, 1], [0, 0, 1, 1, 0, 0]], "suffix": [[1, 0, 1, 1, 1, 1, 0, 0], [0, 1, 1, 1, 0, 0, 1, 1], [0, 0, 0, 0, 2, 2, 1, 1], [0, 0, 0, 0, 2, 2, 1, 1], [3, 1, 2, 2, 2, 2, 2, 2], [3, 0, 3, 3, 2, 2, 3, 3]]}
+{"n": 82, "k": 4, "parent_distance": 61, "maximum_eligible_distance": 63, "status": "verified_maximum_extension", "output": [87, 4, 63], "protected_basis_messages": [[1, 1, 0, 0]], "suffix": [[1, 1, 1, 0, 0], [1, 1, 1, 0, 0], [0, 2, 2, 0, 0], [0, 2, 2, 1, 1]]}
+{"n": 82, "k": 5, "status": "hull_too_large"}
+{"n": 82, "k": 6, "parent_distance": 57, "maximum_eligible_distance": 61, "status": "verified_maximum_extension", "output": [91, 6, 61], "protected_basis_messages": [[1, 0, 0, 1, 0, 2], [0, 1, 0, 0, 1, 1], [0, 0, 1, 1, 0, 0]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 0, 0, 2, 2, 1, 1], [0, 0, 1, 2, 2, 1, 1, 0, 0], [0, 0, 1, 2, 2, 1, 1, 0, 0], [3, 1, 3, 2, 2, 2, 2, 1, 1], [3, 0, 3, 2, 2, 0, 0, 0, 0]]}
+{"n": 83, "k": 4, "parent_distance": 62, "maximum_eligible_distance": 63, "status": "verified_maximum_extension", "output": [87, 4, 63], "protected_basis_messages": [[1, 1, 0, 0]], "suffix": [[1, 0, 0, 0], [1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 1]]}
+{"n": 83, "k": 5, "status": "hull_too_large"}
+{"n": 83, "k": 6, "status": "hull_too_large"}
+{"n": 84, "k": 4, "parent_distance": 63, "maximum_eligible_distance": 63, "status": "no_eligible_distance_gain"}
+{"n": 84, "k": 5, "status": "hull_too_large"}
+{"n": 84, "k": 6, "status": "hull_too_large"}
+{"n": 85, "k": 4, "status": "hull_too_large"}
+{"n": 85, "k": 5, "parent_distance": 61, "maximum_eligible_distance": 66, "status": "verified_maximum_extension", "output": [95, 5, 66], "protected_basis_messages": [[1, 0, 0, 0, 1], [0, 1, 1, 3, 1]], "suffix": [[1, 0, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 1, 1, 1, 1, 2, 2, 0, 0], [0, 0, 2, 2, 2, 2, 1, 1, 1, 1], [2, 2, 1, 1, 3, 3, 3, 3, 2, 2], [1, 0, 0, 0, 1, 1, 1, 1, 0, 0]]}
+{"n": 85, "k": 6, "status": "hull_too_large"}
+{"n": 86, "k": 4, "status": "hull_too_large"}
+{"n": 86, "k": 5, "parent_distance": 62, "maximum_eligible_distance": 67, "status": "verified_maximum_extension", "output": [97, 5, 67], "protected_basis_messages": [[1, 0, 1, 0, 2], [0, 1, 0, 3, 2]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0], [0, 1, 0, 2, 2, 1, 1, 1, 1, 0, 0], [0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1], [2, 2, 2, 1, 1, 0, 0, 0, 0, 2, 2], [3, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3]]}
+{"n": 86, "k": 6, "status": "hull_too_large"}
+{"n": 87, "k": 4, "status": "hull_too_large"}
+{"n": 87, "k": 5, "status": "hull_too_large"}
+{"n": 87, "k": 6, "status": "hull_too_large"}
+{"n": 88, "k": 4, "status": "hull_too_large"}
+{"n": 88, "k": 5, "status": "hull_too_large"}
+{"n": 88, "k": 6, "status": "hull_too_large"}
+{"n": 89, "k": 4, "parent_distance": 65, "maximum_eligible_distance": 74, "status": "verified_maximum_extension", "output": [104, 4, 74], "protected_basis_messages": [[1, 2, 1, 2]], "suffix": [[0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0], [1, 1, 1, 3, 3, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0], [0, 3, 3, 0, 0, 1, 1, 3, 3, 0, 0, 1, 1, 1, 1], [1, 0, 0, 0, 0, 1, 1, 3, 3, 2, 2, 3, 3, 3, 3]]}
+{"n": 89, "k": 5, "status": "hull_too_large"}
+{"n": 89, "k": 6, "status": "hull_too_large"}
+{"n": 90, "k": 4, "parent_distance": 66, "maximum_eligible_distance": 75, "status": "verified_maximum_extension", "output": [106, 4, 75], "protected_basis_messages": [[1, 2, 1, 2]], "suffix": [[1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0], [0, 1, 3, 3, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0], [0, 0, 0, 0, 3, 3, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1], [3, 1, 0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 2, 2, 3, 3]]}
+{"n": 90, "k": 5, "status": "hull_too_large"}
+{"n": 90, "k": 6, "status": "hull_too_large"}
+{"n": 91, "k": 4, "parent_distance": 67, "maximum_eligible_distance": 75, "status": "verified_maximum_extension", "output": [104, 4, 75], "protected_basis_messages": [[1, 2, 2, 0]], "suffix": [[1, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1], [0, 1, 0, 0, 0, 1, 1, 1, 1, 2, 2, 1, 1], [3, 1, 0, 3, 3, 1, 1, 2, 2, 1, 1, 2, 2], [0, 0, 1, 3, 3, 1, 1, 2, 2, 1, 1, 0, 0]]}
+{"n": 91, "k": 5, "parent_distance": 65, "maximum_eligible_distance": 70, "status": "verified_maximum_extension", "output": [101, 5, 70], "protected_basis_messages": [[1, 0, 1, 0, 2], [0, 1, 0, 3, 2]], "suffix": [[1, 0, 1, 1, 0, 0, 1, 1, 0, 0], [0, 1, 3, 3, 1, 1, 0, 0, 0, 0], [0, 0, 0, 0, 2, 2, 3, 3, 1, 1], [2, 2, 3, 3, 1, 1, 3, 3, 2, 2], [3, 0, 3, 3, 1, 1, 1, 1, 3, 3]]}
+{"n": 91, "k": 6, "status": "hull_too_large"}
+{"n": 92, "k": 4, "status": "hull_too_large"}
+{"n": 92, "k": 5, "parent_distance": 66, "maximum_eligible_distance": 71, "status": "verified_maximum_extension", "output": [101, 5, 71], "protected_basis_messages": [[1, 0, 1, 0, 2], [0, 1, 0, 3, 2]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 3, 3, 2, 2, 1, 1], [0, 0, 1, 0, 0, 1, 1, 2, 2], [2, 2, 2, 3, 3, 3, 3, 1, 1], [3, 0, 3, 3, 3, 0, 0, 1, 1]]}
+{"n": 92, "k": 6, "status": "hull_too_large"}
+{"n": 93, "k": 4, "status": "hull_too_large"}
+{"n": 93, "k": 5, "status": "hull_too_large"}
+{"n": 93, "k": 6, "parent_distance": 64, "maximum_eligible_distance": 69, "status": "verified_maximum_extension", "output": [103, 6, 69], "protected_basis_messages": [[1, 0, 0, 2, 0, 3], [0, 1, 0, 2, 1, 2], [0, 0, 1, 1, 0, 0]], "suffix": [[1, 0, 1, 1, 1, 1, 1, 1, 0, 0], [0, 1, 2, 2, 2, 2, 0, 0, 0, 0], [0, 0, 2, 2, 1, 1, 3, 3, 1, 1], [0, 0, 2, 2, 1, 1, 3, 3, 1, 1], [3, 1, 0, 0, 2, 2, 1, 1, 3, 3], [2, 0, 3, 3, 1, 1, 0, 0, 3, 3]]}
+{"n": 94, "k": 4, "parent_distance": 69, "maximum_eligible_distance": 77, "status": "verified_maximum_extension", "output": [107, 4, 77], "protected_basis_messages": [[1, 1, 2, 2]], "suffix": [[1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0], [0, 1, 1, 0, 0, 3, 3, 1, 1, 3, 3, 1, 1], [0, 1, 1, 3, 3, 2, 2, 2, 2, 0, 0, 0, 0], [3, 1, 1, 0, 0, 3, 3, 1, 1, 1, 1, 3, 3]]}
+{"n": 94, "k": 5, "status": "hull_too_large"}
+{"n": 94, "k": 6, "parent_distance": 65, "maximum_eligible_distance": 70, "status": "verified_maximum_extension", "output": [104, 6, 70], "protected_basis_messages": [[1, 0, 0, 2, 0, 3], [0, 1, 0, 2, 1, 2], [0, 0, 1, 1, 0, 0]], "suffix": [[1, 0, 1, 1, 1, 1, 1, 1, 0, 0], [0, 1, 2, 2, 2, 2, 0, 0, 0, 0], [0, 0, 2, 2, 1, 1, 3, 3, 1, 1], [0, 0, 2, 2, 1, 1, 3, 3, 1, 1], [3, 1, 0, 0, 2, 2, 1, 1, 3, 3], [2, 0, 3, 3, 1, 1, 0, 0, 3, 3]]}
+{"n": 95, "k": 4, "parent_distance": 70, "maximum_eligible_distance": 78, "status": "verified_maximum_extension", "output": [109, 4, 78], "protected_basis_messages": [[1, 1, 2, 2]], "suffix": [[1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0], [0, 1, 1, 1, 0, 0, 0, 0, 3, 3, 1, 1, 1, 1], [0, 0, 1, 1, 3, 3, 1, 1, 2, 2, 2, 2, 1, 1], [3, 3, 1, 1, 0, 0, 2, 2, 3, 3, 1, 1, 2, 2]]}
+{"n": 95, "k": 5, "parent_distance": 68, "maximum_eligible_distance": 74, "status": "verified_maximum_extension", "output": [106, 5, 74], "protected_basis_messages": [[1, 0, 2, 2, 3], [0, 1, 0, 3, 0]], "suffix": [[1, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1], [0, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1], [0, 0, 1, 1, 1, 3, 3, 1, 1, 1, 1], [0, 2, 0, 0, 0, 2, 2, 2, 2, 2, 2], [2, 1, 3, 1, 1, 1, 1, 2, 2, 0, 0]]}
+{"n": 95, "k": 6, "parent_distance": 66, "maximum_eligible_distance": 70, "status": "verified_maximum_extension", "output": [103, 6, 70], "protected_basis_messages": [[1, 0, 0, 1, 0, 2], [0, 1, 0, 0, 1, 1], [0, 0, 1, 1, 0, 0]], "suffix": [[1, 0, 1, 1, 1, 1, 0, 0], [0, 1, 0, 0, 1, 1, 1, 1], [0, 0, 2, 2, 1, 1, 2, 2], [0, 0, 2, 2, 1, 1, 2, 2], [3, 1, 2, 2, 1, 1, 0, 0], [3, 0, 2, 2, 0, 0, 1, 1]]}
+{"n": 96, "k": 4, "parent_distance": 71, "maximum_eligible_distance": 79, "status": "verified_maximum_extension", "output": [109, 4, 79], "protected_basis_messages": [[1, 1, 2, 2]], "suffix": [[1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1], [0, 1, 0, 1, 1, 0, 0, 3, 3, 1, 1, 1, 1], [0, 0, 1, 2, 2, 3, 3, 2, 2, 1, 1, 0, 0], [3, 3, 1, 1, 1, 0, 0, 3, 3, 1, 1, 0, 0]]}
+{"n": 96, "k": 5, "status": "hull_too_large"}
+{"n": 96, "k": 6, "status": "hull_too_large"}
+{"n": 97, "k": 4, "status": "hull_too_large"}
+{"n": 97, "k": 5, "status": "hull_too_large"}
+{"n": 97, "k": 6, "status": "hull_too_large"}
+{"n": 98, "k": 4, "parent_distance": 72, "maximum_eligible_distance": 78, "status": "verified_maximum_extension", "output": [110, 4, 78], "protected_basis_messages": [[1, 2, 2, 0]], "suffix": [[1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0], [1, 1, 1, 1, 3, 3, 0, 0, 0, 0, 0, 0], [2, 2, 1, 1, 0, 0, 3, 3, 0, 0, 0, 0], [2, 2, 2, 2, 3, 3, 2, 2, 1, 1, 1, 1]]}
+{"n": 98, "k": 5, "status": "hull_too_large"}
+{"n": 98, "k": 6, "status": "hull_too_large"}
+{"n": 99, "k": 4, "parent_distance": 73, "maximum_eligible_distance": 79, "status": "verified_maximum_extension", "output": [110, 4, 79], "protected_basis_messages": [[1, 1, 2, 2]], "suffix": [[0, 1, 1, 1, 1, 0, 0, 1, 1, 0, 0], [1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0], [0, 0, 0, 2, 2, 2, 2, 1, 1, 1, 1], [3, 3, 3, 2, 2, 1, 1, 2, 2, 1, 1]]}
+{"n": 99, "k": 5, "status": "hull_too_large"}
+{"n": 99, "k": 6, "status": "hull_too_large"}
+{"n": 100, "k": 4, "parent_distance": 74, "maximum_eligible_distance": 79, "status": "verified_maximum_extension", "output": [110, 4, 79], "protected_basis_messages": [[1, 0, 1, 1]], "suffix": [[1, 0, 1, 1, 1, 1, 0, 0, 0, 0], [0, 1, 1, 1, 2, 2, 0, 0, 1, 1], [0, 0, 3, 3, 1, 1, 1, 1, 0, 0], [1, 0, 2, 2, 0, 0, 1, 1, 0, 0]]}
+{"n": 100, "k": 5, "status": "hull_too_large"}
+{"n": 100, "k": 6, "status": "hull_too_large"}
