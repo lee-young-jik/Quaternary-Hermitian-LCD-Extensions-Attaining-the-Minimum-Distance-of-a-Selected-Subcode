@@ -81,6 +81,59 @@ section
 variable {K I J R : Type} [Field K] [StarRing K] [CharP K 2] [DecidableEq K]
   [Fintype I] [DecidableEq I] [Fintype J] [Fintype R]
 
+/-- The paired construction for an arbitrary protected kernel, including
+the zero kernel. The length uses the number of columns of V. -/
+theorem paired_target_length (G : Matrix I J K) (V : Matrix I R K)
+    (d D : ℕ) (gain : d < D)
+    (parentMin : ∀ u : I → K, u ≠ 0 → d ≤ wordWeight (G.vecMul u))
+    (disj : ∀ u ∈ messageHull G, V.vecMul u = 0 → u = 0)
+    (prot : ∀ u : I → K, u ≠ 0 → V.vecMul u = 0 → D ≤ wordWeight (G.vecMul u)) :
+    ∃ (S : Type) (_ : Fintype S) (A : Matrix I S K),
+      Fintype.card S = Module.finrank K (messageHull G) + 2 * Fintype.card R * ((D-d+1)/2) ∧
+      (∀ u, A.vecMul u = 0 ↔ V.vecMul u = 0) ∧
+      messageHull (Matrix.fromCols G A) = ⊥ ∧
+      ∀ u : I → K, u ≠ 0 → D ≤ wordWeight ((Matrix.fromCols G A).vecMul u) := by
+    classical
+    obtain ⟨N,ann,basis,hr⟩ := parent_hull_basis G V disj
+    obtain ⟨p,hp⟩ := choose_pivot_columns (N*V) (by simpa using hr)
+    let W := V.submatrix id p
+    let m := (D-d+1)/2
+    let P := copies V m
+    let A := Matrix.fromCols W (Matrix.fromCols P P)
+    have hu : IsUnit (N*W) := hp
+    have hd : IsUnit (N*W).conjTranspose := by
+      rw [Matrix.isUnit_iff_isUnit_det,Matrix.det_conjTranspose]
+      exact ((Matrix.isUnit_iff_isUnit_det _).mp hu).star
+    have det := gram_repair (G*G.conjTranspose) N W ann basis
+      (Matrix.mulVec_injective_iff_isUnit.mpr hu) (Matrix.mulVec_injective_iff_isUnit.mpr hd)
+    have pm : 0 < m := by dsimp [m]; omega
+    refine ⟨_,inferInstance,A,?_,?_,?_,?_⟩
+    · simp [Fintype.card_sum,Fintype.card_prod,m]; ring
+    · intro u
+      constructor
+      · intro h
+        ext j
+        have h0 := congrFun h (Sum.inr (Sum.inl ((⟨0,pm⟩ : Fin m),j)))
+        exact h0
+      · intro h
+        ext j
+        rcases j with j | j
+        · exact congrFun h (p j)
+        · rcases j with j | j <;> exact congrFun h j.2
+    · rw [lcd_iff_det]
+      dsimp only [A]
+      rw [appended_gram,appended_gram,theorem_3_4_paired_gram,add_zero]
+      exact det
+    · intro u h
+      simp only [A,P,appended_weight,copies_weight]
+      by_cases hv : V.vecMul u = 0
+      · have := prot u h hv
+        omega
+      · have hw := weight_pos hv
+        have hparent := parentMin u h
+        have hgain : D ≤ d + 2*m := by dsimp [m]; omega
+        nlinarith
+
 /-- For positive gain, the parent test is both necessary and sufficient.
 The witnessing appended block kills precisely the protected messages. -/
 theorem unrestricted_target_iff (G : Matrix I J K) (V : Matrix I R K)
@@ -109,44 +162,8 @@ theorem unrestricted_target_iff (G : Matrix I J K) (V : Matrix I R K)
       rw [appended_weight, (ha u).2 hv] at he
       simpa [wordWeight] using he
   · rintro ⟨disj,prot⟩
-    obtain ⟨N,ann,basis,hr⟩ := parent_hull_basis G V disj
-    obtain ⟨p,hp⟩ := choose_pivot_columns (N*V) (by simpa using hr)
-    let W := V.submatrix id p
-    let m := (D-d+1)/2
-    let P := copies V m
-    let A := Matrix.fromCols W (Matrix.fromCols P P)
-    have hu : IsUnit (N*W) := hp
-    have hd : IsUnit (N*W).conjTranspose := by
-      rw [Matrix.isUnit_iff_isUnit_det,Matrix.det_conjTranspose]
-      exact ((Matrix.isUnit_iff_isUnit_det _).mp hu).star
-    have det := gram_repair (G*G.conjTranspose) N W ann basis
-      (Matrix.mulVec_injective_iff_isUnit.mpr hu) (Matrix.mulVec_injective_iff_isUnit.mpr hd)
-    have pm : 0 < m := by dsimp [m]; omega
-    refine ⟨_,inferInstance,A,?_,?_,?_⟩
-    · intro u
-      constructor
-      · intro h
-        ext j
-        have h0 := congrFun h (Sum.inr (Sum.inl ((⟨0,pm⟩ : Fin m),j)))
-        exact h0
-      · intro h
-        ext j
-        rcases j with j | j
-        · exact congrFun h (p j)
-        · rcases j with j | j <;> exact congrFun h j.2
-    · rw [lcd_iff_det]
-      dsimp only [A]
-      rw [appended_gram,appended_gram,theorem_3_4_paired_gram,add_zero]
-      exact det
-    · intro u h
-      simp only [A,P,appended_weight,copies_weight]
-      by_cases hv : V.vecMul u = 0
-      · have := prot u h hv
-        omega
-      · have hw := weight_pos hv
-        have hparent := parentMin u h
-        have hgain : D ≤ d + 2*m := by dsimp [m]; omega
-        nlinarith
+    obtain ⟨S,inst,A,_,ker,lcd,bound⟩ := paired_target_length G V d D gain parentMin disj prot
+    exact ⟨S,inst,A,ker,lcd,bound⟩
 
 /-- Full message rank leaves no protected nonzero words. Every threshold
 is therefore reached by some Hermitian LCD extension. -/

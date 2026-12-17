@@ -1,4 +1,7 @@
+'HermitianLCD.suffix_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HermitianLCD.rank_extension_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'HermitianLCD.adapted_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HermitianLCD.prescribed_rank_length' depends on axioms: [propext, Classical.choice, Quot.sound]
 'HermitianLCD.maximizing_parent_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
 'HermitianLCD.auxiliary_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
 'HermitianLCD.auxiliary_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -12,5 +15,3 @@
 'HermitianLCD.lcd_to_eaqecc' depends on axioms: [propext, Classical.choice, Quot.sound]
 'HermitianLCD.hull_kernel_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
 'HermitianLCD.minimum_word_must_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
-'HermitianLCD.suffix_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
-'HermitianLCD.rank_extension_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

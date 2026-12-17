@@ -5,7 +5,10 @@ import Quantum
 open HermitianLCD
 
 -- Theorems 3.1 and 3.2
+#print axioms suffix_rank
+#print axioms rank_extension_iff
 #print axioms adapted_coordinates
+#print axioms prescribed_rank_length
 #print axioms maximizing_parent_extension
 -- Corollary 3.3
 #print axioms auxiliary_blocks
@@ -25,5 +28,3 @@ open HermitianLCD
 -- Necessary conditions for an LCD extension of larger distance
 #print axioms hull_kernel_trivial
 #print axioms minimum_word_must_gain
-#print axioms suffix_rank
-#print axioms rank_extension_iff

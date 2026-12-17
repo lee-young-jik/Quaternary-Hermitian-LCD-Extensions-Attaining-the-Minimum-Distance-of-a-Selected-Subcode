@@ -1,6 +1,6 @@
-import Hermitian.Hull
+import Hermitian.RankCriterion
 
-/-! Theorem 3.2. Pivot selection and the maximizing extension. -/
+/-! Theorem 3.2. Paired extensions of prescribed rank and the rank-three specialization. -/
 
 namespace HermitianLCD
 open Matrix
@@ -72,6 +72,28 @@ namespace HermitianLCD
 open Matrix
 variable {K I J : Type} [Field K] [StarRing K] [CharP K 2] [Fintype K]
   [DecidableEq K] [Fintype I] [DecidableEq I] [Fintype J]
+
+omit [Fintype K] in
+/-- Theorem 3.2. Realize any positive target gain allowed by B, using
+exactly h + 2 r ceil((D-d)/2) columns. No minimum word of B is required. -/
+theorem prescribed_rank_length (G : Matrix I J K) (B : Submodule K (I → K))
+    (r d D : ℕ) (gain : d < D) (full : G.rank = Fintype.card I)
+    (codim : Module.finrank K ((I → K) ⧸ B) = r)
+    (disj : Disjoint B (messageHull G))
+    (lower : ∀ u : I → K, u ≠ 0 → d ≤ wordWeight (G.vecMul u))
+    (bound : ∀ u ∈ B, u ≠ 0 → D ≤ wordWeight (G.vecMul u)) :
+    ∃ (S : Type) (_ : Fintype S) (A : Matrix I S K),
+      Fintype.card S = Module.finrank K (messageHull G) + 2*r*((D-d+1)/2) ∧
+      A.rank = r ∧ (∀ u, A.vecMul u = 0 ↔ u ∈ B) ∧
+      (fromCols G A).rank = Fintype.card I ∧ messageHull (fromCols G A) = ⊥ ∧
+      ∀ u : I → K, u ≠ 0 → D ≤ wordWeight ((fromCols G A).vecMul u) := by
+  obtain ⟨V,_,ker⟩ := subcode_projection B r codim
+  obtain ⟨S,inst,A,len,same,lcd,dist⟩ := paired_target_length G V d D gain lower
+    (fun u hh hz => Submodule.disjoint_def.mp disj u ((ker u).mp hz) hh)
+    (fun u hn hz => bound u ((ker u).mp hz) hn)
+  have hk : ∀ u, A.vecMul u = 0 ↔ u ∈ B := fun u => (same u).trans (ker u)
+  exact ⟨S,inst,A,by simpa using len,(suffix_rank A B hk).trans codim,hk,
+    (extension_parameters_rank G A full).2,lcd,dist⟩
 
 def admissibleSubspace (G : Matrix I J K) (B : Submodule K (I → K)) : Prop :=
   Module.finrank K ((I → K) ⧸ B) = 3 ∧ B ≠ ⊥ ∧ Disjoint B (messageHull G)
