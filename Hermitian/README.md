@@ -2,12 +2,13 @@
 
 Run `lake build` from the [Lean project](../). To check one result and its dependencies, run `lake build Hermitian.Theorem31`, replacing the module name as needed. [Proof index](../ProofIndex.lean) · [Finite checks](../Checks/)
 
-- [Corollary 3.6. A criterion for a prescribed rank](RankCriterion.lean)
+- [Corollary 3.7. A criterion for a prescribed rank](RankCriterion.lean)
 - [Theorem 3.1. Adapted coordinates and the parent criterion](Theorem31.lean)
 - [Theorem 3.2. Pivot selection and the maximizing extension](Theorem32.lean)
-- [Proposition 3.3. Projective normalization and column multiplicities](Proposition33.lean)
-- [Theorem 3.4. Lower bounds on the number of appended columns](Theorem34.lean)
-- [Theorem 3.5. Attainable distances and shortest length](Theorem35.lean)
+- [Corollary 3.3. Shorter self-orthogonal construction](Corollary33.lean) and [the two quaternary blocks](QuaternaryBlocks.lean)
+- [Proposition 3.4. Projective normalization and column multiplicities](Proposition33.lean)
+- [Theorem 3.5. Lower bounds on the number of appended columns](Theorem34.lean)
+- [Theorem 3.6. Attainable distances and shortest length](Theorem35.lean)
 - [Coset minima and the distance of an extension](Distance.lean)
 - [Generator rank, appended weights and Hermitian Gram matrices](Generator.lean)
 - [Paired columns and the protected subcode](PairedColumns.lean)

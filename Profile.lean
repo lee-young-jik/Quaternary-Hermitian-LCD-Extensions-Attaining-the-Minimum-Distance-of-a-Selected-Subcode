@@ -6,6 +6,7 @@ import Hermitian.PairedColumns
 import Hermitian.Hull
 import Hermitian.Theorem31
 import Hermitian.Theorem32
+import Hermitian.Corollary33
 import Hermitian.Proposition33
 import Hermitian.Theorem34
 import Hermitian.Theorem35

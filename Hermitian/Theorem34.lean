@@ -1,6 +1,6 @@
 import Hermitian.Generator
 
-/-! Theorem 3.4. Lower bounds on the number of appended columns. -/
+/-! Theorem 3.5. Lower bounds on the number of appended columns. -/
 
 namespace HermitianLCD
 

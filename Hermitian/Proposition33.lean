@@ -1,6 +1,6 @@
 import Hermitian.Hull
 
-/-! Proposition 3.3. Projective normalization and column multiplicities. -/
+/-! Proposition 3.4. Projective normalization and column multiplicities. -/
 
 namespace HermitianLCD
 

@@ -1,7 +1,7 @@
 import Hermitian.Theorem31
 import Hermitian.Proposition33
 
-/-! Theorem 3.5. Attainable distances and shortest length. -/
+/-! Theorem 3.6. Attainable distances and shortest length. -/
 
 namespace HermitianLCD
 open Matrix
